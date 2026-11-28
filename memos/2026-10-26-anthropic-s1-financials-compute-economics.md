@@ -191,6 +191,28 @@ file-updated-at:: 2026-11-28
 	- Anthropic applied to list Class A shares on Nasdaq under **ANT**, but the initial filing leaves the share count, price range, proceeds, and therefore IPO valuation blank.
 	- A single non-economic Class F share held by the seven-co-founder Founder LLC will carry **50.1% of general voting power**. Separately, the Long-Term Benefit Trust's Class T stock generally elects a majority of the authorized board, leaving public Class A investors with economics but limited governance influence.
 
+- ## Anthropic's Definition of "Powerful AI" (S-1, added 2026-11-28)
+	- **Source**: the S-1 text supplied by the user. Anthropic says it believes "Powerful AI," "a highly capable and impactful form of frontier intelligence," "will become widely available **within a few years**."
+	- **Five defining capabilities**:
+		- | # | Capability | What it means in practice |
+		  | --- | --- | --- |
+		  | 1 | **Expert-level cognition**: "matching or exceeding those of top human experts across most professional and scientific disciplines" | Breadth across disciplines, not narrow benchmark wins |
+		  | 2 | **Every virtual interface**: "the ability to navigate all interfaces available to a human working virtually, including text, audio, video, and direct computer control" | Computer use as a full remote worker |
+		  | 3 | **Long-horizon autonomy**: reasoning through complex tasks "autonomously over extended periods—lasting hours, days, or weeks—and seek[ing] clarification and feedback when needed" | Agents that run for days and know when to ask |
+		  | 4 | **Multi-agent coordination**: coordinating "across multiple instances" and collaborating "with both humans and other systems" | Teams of agents, and agents working alongside people |
+		  | 5 | **Physical-world interface**: "controlling laboratory equipment, robotic systems, and other machines through digital connections" | Lab automation and robotics through software, not embodiment |
+	- **What Anthropic says becomes possible**, if Powerful AI "is directed at solving humanity's hardest problems and the risks are managed responsibly":
+		- **Science**: compressing decades of scientific progress into years.
+		- **Health**: faster drug discovery, disease detection and delivery of personalized therapy.
+		- **Services**: individually tailored education, and expert financial and legal advice.
+		- **Energy**: better power grids and battery design, for efficiency and reliability.
+		- **Development**: extending to the developing world capabilities that took wealthy nations generations to build.
+	- **Memo's reading**:
+		- **The timeline justifies the spending**: "within a few years" is the premise behind \$900.9B of compute commitments, half of them before 2031 (see "Compute Strategy and Disclosed Commitments"). It also underpins the compute bets the S-1 says "may seem irresponsibly large at first glance" (see the next section).
+		- **The capabilities map to product classes**: chatbots became viable around 2022 and coding agents around 2025, and the S-1 says agents for knowledge work and science are becoming viable in 2026. Capabilities 3 and 4 (long-horizon autonomy, multi-agent coordination) extend coding agents to general work. Capability 5 (lab and robotics control) is the path to scientific discovery.
+		- **Where returns are contested**: an infographic in the repo argues returns fall sharply beyond coding, especially in biopharma, where wet-lab cycles and small replaceable labor pools cap value ([[2026-11-23-frontier-model-rd-nonlinear-returns-coding-sweet-spot]]). Capability 5 is the S-1's answer: AI that runs lab equipment directly would remove the bottleneck that analysis treats as fixed.
+		- **Not a disclosure**: Powerful AI is a forward-looking belief, with no date or metric attached. "Within a few years" and "widely available" are Anthropic's expectations, not commitments.
+
 - ## Where Anthropic's Decisions May Not Meet Investors' Expectations (added 2026-11-28)
 	- **Source**: Anthropic's S-1, from a letter section supplied by the user as screenshots. Anthropic says AI, "and Anthropic in particular," is "one of the greatest economic opportunities in history," but that it wants to "state clearly the ways in which our decision-making may run counter to investors' expectations." It sorts these into **two categories**.
 	- | Category | What Anthropic commits to | What investors should expect |
