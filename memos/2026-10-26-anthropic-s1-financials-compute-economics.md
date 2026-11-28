@@ -105,10 +105,38 @@ file-updated-at:: 2026-11-28
 		- **Trend**: the serving share rose from 6% to 41% through 9M 2025, then fell to 26% in 9M 2026 as total compute grew about 4.3× YoY (\$4.4B to \$18.8B).
 		- **Consistency with this memo**: the FY totals match the compute build above (\$0.433B, \$2.522B and \$7.326B). The 9M 2026 split of 74% / 26% is close to the screenshot's H1 2026 estimate of about 70% R&D compute and 27% cost-of-revenue compute.
 		- **Independent read (user-provided, Nov 18, 2026)**: "Anthropic's S-1 showed it pointing about three-quarters of its fleet at research, training and the free tier," consistent with Altimeter's 74%.
+- ## Compute Strategy and Disclosed Commitments (S-1 "Our Approach to Compute", added 2026-11-28)
+	- **Source**: the S-1's "Our Approach to Compute" section (user-provided text). The earlier filing left the aggregate commitment amounts blank; this text fills them in.
+	- **How Anthropic runs compute**:
+		- **One fungible pool**: Anthropic manages compute as **a single, fungible pool from multiple strategic partners**. It "dynamically direct[s] available compute between workloads based on where the marginal unit is expected to be most productive at any given time."
+		- **Four claimed payoffs**: better models, more customers served, more productivity from compute spending, and compute efficiency that supports frontier research, customer demand and **internal usage of Claude**.
+		- **Multi-chip architecture**: **AWS Trainium, Google TPUs, NVIDIA GPUs and AMD GPUs**, orchestrated "to optimize for price and performance." Anthropic credits "research breakthroughs" plus this architecture. See "Compute Advantages: Multi-Chip Fleet and Compute Multipliers" above.
+		- **Investment intent**: Anthropic continues "to invest at scale" for research, model development, customer demand and internal usage.
+	- **Disclosed commitments**: "As of and subsequent to September 30, 2026," purchase commitments and lease agreements (including short-term commitments and leases not yet commenced) total about **\$900.9B** of committed spend, "substantially all of which is related to compute and infrastructure."
+		- | Timeline | Committed spend | Share of total (memo calculation) | Average per year (memo calculation) |
+		  | --- | --- | --- | --- |
+		  | Due in the **12 months after September 30, 2026** (about Q4 2026 to Q3 2027) | **\$70.7B** | 7.8% | \$70.7B |
+		  | Expected to be incurred **before December 31, 2030** (includes the 12-month amount) | **\$451.6B** | 50.1% | About \$106B a year over the ~4.25 years from Oct 2026 to Dec 2030 |
+		  | &nbsp;&nbsp;of which October 2027 to December 2030 (memo calculation) | About \$380.9B | 42.3% | About \$117B a year over ~3.25 years |
+		  | **2031–2045** ("substantially all of the remainder") | About **\$449.3B** (memo calculation: \$900.9B − \$451.6B) | 49.9% | About \$30B a year over 15 years |
+		  | **Total** | **\$900.9B** | 100% | |
+		- **Where the details are**: the S-1 points to "Management's Discussion and Analysis… Liquidity and Capital Resources—Contractual Obligations." The excerpt doesn't include that breakdown by counterparty or year.
+	- *Memo calculations: scale against current spending and revenue*:
+		- **Against spending**: the next-12-month commitment of **\$70.7B** is about **2.8×** the annualized 9M 2026 compute spend (\$18.8B over nine months, about \$25B a year).
+		- **Against revenue**: it is about **1.5×** annualized Q2 2026 revenue (\$46.2B), and about **82%** of Altimeter's Q4 2026E ARR of \$86B (see "Altimeter's Read" above).
+		- **Shape of the commitments**: half the \$900.9B falls before 2031. The 2031–2045 tail averages only about \$30B a year, consistent with long-dated data-center and equipment **leases** rather than chip purchases.
+	- **Reconciliation with the reconstructed stack below**:
+		- **Total**: the disclosed **\$900.9B** is about **\$46B (5%) above** the reconstructed ~\$855B.
+		- **A notable match**: the reconstruction's three non-cancelable categories (cloud minimums \$269.4B + Broadcom equipment leases \$161.2B + short-term \$21.0B) sum to **exactly \$451.6B**, the amount the S-1 says will be incurred **before 2031**. That suggests those three categories make up the pre-2031 tranche. The contingent and cancelable items (Nscale and Lambda, SpaceXAI, the unallocated remainder) then sit mostly in the 2031–2045 tail. This is an inference; the S-1 excerpt doesn't map categories to years.
+	- **Memo's reading**:
+		- **Fungible compute is the hedge**: a single pool across four chip families lets Anthropic move capacity from training to serving (or the reverse) as demand changes. That is the operational basis for the "bold but sane" stance in "Where Anthropic's Decisions May Not Meet Investors' Expectations" below.
+		- **2027 is the stress point**: the first-year commitment is \$70.7B against about \$25B of 2026 compute spend. Revenue has to keep compounding through 2027, or capacity has to be offloaded (as with the reported H200 non-renewal at SpaceX), for these commitments to be absorbed without margin pressure.
+
 - ## Compute Commitment Stack
 
 	- **Estimated total**: Approximately **\$855B**, derived by summing disclosed or identified commitment categories. The figure is not locked in stone: categories may overlap, some obligations arise only when capacity or equipment is accepted, and the SpaceXAI component is cancelable.
 	- **What the public filing actually says**: Most compute is procured under multi-year commitments signed well before deployment, and some contracts require payment regardless of utilization. The S-1 leaves the aggregate commitment amounts blank, while stating that a portion runs through 2030 and substantially all of the remainder runs from 2031 through 2045. The \$855B figure is therefore a reconstruction around redacted totals, not a reported contractual-obligations subtotal.
+		- **Update (2026-11-28)**: the filing now discloses **\$900.9B** of total commitments. \$451.6B is due before 2031 and \$70.7B in the 12 months after September 30, 2026. See "Compute Strategy and Disclosed Commitments" above.
 	- | Counterparty or category | Estimated commitment | Contract character and timing |
 	  | --- | --- | --- |
 	  | AWS, Google, and Microsoft cloud spend | **\$269.4B**: Amazon \$110.0B, Google \$114.5B, Microsoft \$44.9B | Non-cancelable minimum cloud spend, paid "regardless of actual usage" |
