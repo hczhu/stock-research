@@ -151,6 +151,31 @@ file-updated-at:: 2026-11-28
 	- **The unknown bucket is material**: Approximately **\$197B**, or **23%** of the reconstructed total, is not mapped to a named commitment. This prevents precise counterparty, duration, and cash-timing analysis and is the main reason to treat \$855B as an order-of-magnitude estimate rather than a single liability figure.
 	- **Scale relative to current revenue is enormous**: Q2 2026 revenue annualizes to approximately **\$46.2B**, making the \$855B headline stack about **18.5x** that run rate and the \$451.6B non-cancelable floor about **9.8x**. Those ratios are not debt metrics because the commitments span multiple years and Anthropic is growing rapidly, but they show how much future utilization is already embedded in the strategy.
 	- **Economic exposure arrives in stages**: These are not all current balance-sheet liabilities or immediately payable debt. Cloud minimums, equipment availability, capacity acceptance, and cancellation terms determine when commitments become expenses and cash outflows; utilization and revenue growth determine whether they create operating leverage or stranded capacity.
+- ## Relationship with the Cloud Providers (S-1, added 2026-11-28)
+	- **What the S-1 says**:
+		- **Availability**: Claude is available on **all three major clouds**: AWS, Google Cloud (GCP) and Microsoft Azure.
+		- **Joint go-to-market**: Anthropic runs a **joint go-to-market approach** with these cloud service providers (CSPs). It "establish[es] **direct contractual relationships with our customers** while **paying a fee to each CSP**."
+		- **Anthropic's stated benefits**: the structure lets it:
+			- **Foster stronger commercial alignment** with the CSPs.
+			- **Avoid channel conflict**.
+			- **Set pricing**.
+			- **Realize the financial benefits of ongoing compute efficiency improvements**.
+	- **Each cloud plays several roles** (pulled together from data elsewhere in this memo):
+		- | CSP | Sales channel for Claude | Minimum cloud commitment | Chips Anthropic uses | Equity link |
+		  | --- | --- | --- | --- | --- |
+		  | **AWS** | Amazon Bedrock | **\$110.0B** | Trainium | Convertible notes: \$6.2B principal carried at \$108.6B fair value at June 30 |
+		  | **Google Cloud** | Gemini Enterprise Agent Platform | **\$114.5B** | TPUs | Up to 14.99% ownership, plus an option to buy another \$10B of stock at the IPO price |
+		  | **Microsoft Azure** | Microsoft Foundry | **\$44.9B** | Not specified here | Not given in this memo |
+		- **The channel's economics**:
+			- **Share of revenue**: CSP marketplaces generated **48% of H1 2026 revenue**, up from 11% in 2023, 32% in 2024 and 47% in 2025.
+			- **Fees**: about **35% of marketplace revenue** in 2026, up from about 16% in 2025. They are booked in sales and marketing, not cost of revenue.
+			- **Revenue is reported gross**, because Anthropic holds the customer contract and sets the price. See "Channel-Adjusted Margin" and "Four Ways the Hyperscalers Make Money from Anthropic."
+	- **Memo's reading**:
+		- **The direct contract is the key term**: Anthropic, not the cloud, owns the customer relationship and the price. That is why it can book marketplace sales gross and why, per the S-1, compute-efficiency gains flow to Anthropic. When serving costs fall, Anthropic captures the margin; the CSP's fee doesn't automatically take it.
+		- **The trade-off is the fee**: the CSP fee rose from about 16% to about 35% of marketplace revenue as the channel grew to nearly half of revenue. "Commercial alignment" has a rising price, and it sits below gross margin, so the 85% reported gross margin overstates channel-adjusted economics.
+		- **Avoiding channel conflict matters because the CSPs are also rivals**: Google sells Gemini, and AWS and Microsoft have their own models and agent platforms. Selling through all three, with Anthropic holding the contracts, keeps Claude neutral across clouds and stops any one CSP from controlling access to its customers.
+		- **The ties run in every direction**: each CSP is at once a sales channel, a compute supplier with a minimum commitment, and, for Amazon and Google, a major shareholder. That aligns incentives but concentrates dependence. The three account for \$269.4B of non-cancelable cloud commitments and nearly half of revenue.
+
 - ## Four Ways the Hyperscalers Make Money from Anthropic (commentary, added 2026-11-19)
 	- **Source**: user-provided commentary on the S-1 (author not given). The compute bill is only one of four ways the hyperscalers profit.
 	- | Way | How it works | Size |
