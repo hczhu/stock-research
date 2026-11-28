@@ -1,6 +1,6 @@
 tags:: [[$ANT]], [[Anthropic]], [[AI]], [[AI-labs]], [[IPO]], [[compute]], [[inference]], [[profitability]], [[compute-multipliers]], [[multi-chip]], [[$AMD]], [[$NVDA]], [[$AMZN]], [[$GOOGL]], [[Trainium]], [[TPU]], [[Altimeter]], [[SemiAnalysis]]
 file-created-at:: 2026-10-26
-file-updated-at:: 2026-11-19
+file-updated-at:: 2026-11-28
 
 - ## Anthropic S-1: Hypergrowth Converts Compute Into Operating Leverage
 
@@ -162,3 +162,40 @@ file-updated-at:: 2026-11-19
 
 	- Anthropic applied to list Class A shares on Nasdaq under **ANT**, but the initial filing leaves the share count, price range, proceeds, and therefore IPO valuation blank.
 	- A single non-economic Class F share held by the seven-co-founder Founder LLC will carry **50.1% of general voting power**. Separately, the Long-Term Benefit Trust's Class T stock generally elects a majority of the authorized board, leaving public Class A investors with economics but limited governance influence.
+
+- ## Where Anthropic's Decisions May Not Meet Investors' Expectations (added 2026-11-28)
+	- **Source**: Anthropic's S-1, from a letter section supplied by the user as screenshots. Anthropic says AI, "and Anthropic in particular," is "one of the greatest economic opportunities in history," but that it wants to "state clearly the ways in which our decision-making may run counter to investors' expectations." It sorts these into **two categories**.
+	- | Category | What Anthropic commits to | What investors should expect |
+	  |---|---|---|
+	  | **1. Unorthodox business bets** driven by AI's "wild exponential trajectory" | **Forward investments, especially in compute, "that may seem irresponsibly large at first glance"**, and constant **reinvention** of the product line | Spending ahead of revenue, and less effort defending current products |
+	  | **2. Departures from profit maximization** to "appropriately balance the public good" | Standing by its values "at critical points, even when this is costly for us commercially" | Revenue given up deliberately, such as delayed launches and no advertising |
+	- ### Category 1: bets that look strange in isolation
+		- **Compute ahead of demand**:
+			- **Why**: based on the scaling laws, Anthropic believes AI's economic value is on an exponential curve, so "the expected near-future economic value of our products will therefore be much larger than the current value." It must therefore "invest more aggressively than would a business that operates in a more slowly changing technological regime."
+			- **The pharma analogy**: "very large upfront investments are often required for research and development, and those investments only make sense later in light of the returns from successful drugs. At Anthropic, a similar process is occurring much faster and on a much larger scale."
+		- **Downside protection, within limits**: Anthropic "will always be willing to forgo *some* upside in exchange for downside protection." Its examples:
+			- **Offloading excess compute** if demand is overestimated.
+			- **Improving compute and operating efficiency** to raise its tolerance for error.
+			- **Raising capital** to insulate against temporary demand slowdowns.
+			- But "some level of risk is inherent to the extreme upside possibilities." The stated stance is to be "**bold but sane**" and to "win trust with a track record of successful bets."
+		- **Reinvention over entrenchment**: Anthropic will keep "releasing new classes of products whose aim is to dwarf the economic value of our existing ones." Each new class became viable at a different time:
+			- | Product class | Viable from |
+			  |---|---|
+			  | AI chatbots | About 2022 |
+			  | AI coding agents | About 2025 |
+			  | Agents for general knowledge work and scientific discovery | "Gradually becoming viable in 2026" |
+			- Compared with a typical business, Anthropic "will generally devote less effort to entrenching our current products and business models, and more effort to defining new ones."
+	- ### Category 2: departures from profit maximization
+		- **Claude Mythos Preview was held back**: Anthropic judged that its cybersecurity abilities had advanced to the point where a wide release without new safeguards "would have carried significant risk."
+			- It wasn't made generally available. Its capabilities reached the public as **Claude Fable 5** only after more safeguards were built.
+			- The delay meant "forgoing substantial revenue and ceding ground to competitors." Anthropic also gave away about **\$100 million in Claude credits** to cyber defenders.
+			- Anthropic expects "to face similar decisions again as our models grow more capable."
+		- **No advertising in Claude**:
+			- Advertising "would likely be a large source of revenue for us," but "we want Claude's only incentive to be giving them a helpful answer."
+			- "Once advertising becomes part of a company's revenue targets, the pressure to optimize for engagement tends to grow. We have chosen not to introduce that pressure into Claude."
+	- ### Memo's reading
+		- **Governance backs the warning**: the Founder LLC's Class F share holds **50.1%** of general voting power, and the Long-Term Benefit Trust elects a majority of the board (see "Offering and Control Structure"). Public shareholders can't force a reversal of these choices. The letter tells investors in advance where that control will be used.
+		- **Compute risk is the main financial exposure**: compute purchase commitments far exceed current revenue (see "Compute Commitment Stack"). The letter's hedges (offloading compute, efficiency, raising capital) are the practical safety valves. A recent example: Anthropic reportedly **not renewing a ~50K-H200 cluster** at SpaceX, which fits "offloading" older capacity ([[2026-11-25-spacex-blackwell-spot-price-cut-gpu-rental-cooldown]]).
+		- **The pharma analogy**: Anthropic frames large compute spending as an R&D bet that pays off in later "drugs." An infographic in the repo argues the opposite for the next generation: returns are an inverted U, peaking at coding, with a \$100B generation aimed at frontier science returning less than its cost ([[2026-11-23-frontier-model-rd-nonlinear-returns-coding-sweet-spot]]). Anthropic's framing implies it expects knowledge-work and science agents to prove that view wrong.
+		- **Giving up ad revenue is a real cost**: OpenAI is building ChatGPT advertising toward a reported **~\$100B by 2030** ([[2026-11-19-OpenAI-numbers]]). Anthropic's no-ads pledge cedes that pool and keeps it dependent on subscriptions, API and enterprise revenue. That is consistent with its current mix, where it leads proprietary-model spend at the gateways ([[2026-11-25-ai-gateway-model-mix-spend-vs-tokens-databricks-vercel-openrouter]]).
+		- **Safety delays cut both ways**: the Mythos episode shows Anthropic will forgo revenue and cede ground at capability jumps. Competitors are at or near the frontier: Google's Neon and OpenAI's 6.2 Astra both lead some GDPx domains ([[2026-11-27-semianalysis-gdpx-gemini-neon-behavior-not-intelligence-caching]]). So each future delay could hand share to rivals. Investors should treat it as a recurring cost, not a one-off.
