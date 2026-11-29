@@ -40,6 +40,7 @@ file-updated-at:: 2026-11-29
 	  | SpaceXAI | Up to \$120.5B | Cancelable with 90 days' notice from 2027 |
 	- **A notable match**: the three non-cancelable cloud and equipment categories plus short-term sum to **exactly \$451.6B**, the S-1's pre-2031 amount. That suggests the firm commitments sit before 2031, with the contingent and cancelable items in the later tail. This is an inference; the excerpt doesn't map categories to years.
 	- **Different measures**: the reconstructed stack totaled about \$855B, about \$46B below the disclosed \$900.9B.
+	- **Update from the final prospectus (2026-11-29)**: the disclosed amounts now give **Microsoft at least \$47.2B (up to \$49.2B)**, **Google hosting at least ~\$121.3B**, and **Broadcom \$161.2B** across all equipment leases. They also add Google's **\$125–150B of additional TPU compute** (2028–2031) and **AMD's more than \$20B**, both outside the \$900.9B. The full deal-by-deal table, with dates, terms, deal types and cancellation terms, is under "Compute Commitment Stack" in [[2026-10-26-anthropic-s1-notes]].
 
 - ## What it means for AI compute demand (memo's reading)
 	- **Committed demand, not forecasts**: unlike capex guidance, these are signed obligations, many non-cancelable. They support multi-year demand for Google TPUs, AWS Trainium, Nvidia and AMD GPUs, Broadcom-built equipment, and the data-center and power chain behind them.
