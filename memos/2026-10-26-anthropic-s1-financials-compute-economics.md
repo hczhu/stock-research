@@ -146,6 +146,24 @@ file-updated-at:: 2026-11-29
 	  | SpaceXAI capacity | **Up to \$120.5B** | Cancelable with 90 days' notice beginning in 2027 |
 	  | Unallocated remainder | **~\$197.0B** | Catch-all for unidentified commitments and possible estimation differences |
 	  | Reconstructed total | **~\$855.0B** | May contain overlap; mixes firm, contingent, and cancelable obligations |
+	- **The Broadcom 2026 Lease Arrangement** (S-1, added 2026-11-29):
+		- | Term | Disclosure |
+		  | --- | --- |
+		  | **Rent** | About **\$125.2B** in aggregate over the **five-year equipment lease**, excluding interest |
+		  | **Payment schedule** | **Quarterly installments**. Payments typically start when the AI infrastructure equipment is "**ready for service**" at the applicable data center |
+		  | **Cancelability** | **Non-cancelable** by either party during the lease period, **except in a default** |
+		  | **Restricted cash for Broadcom** | Anthropic deposited cash into a **restricted account in April 2026 for Broadcom's benefit** to secure compute capacity. The cash may be **released or applied** to lease obligations once specified conditions are met. Under certain circumstances Anthropic **may have to deposit more** for future amounts due |
+		  | **Default and acceleration** | After certain **uncured events of default**, such as payment or performance failures, **a substantial portion of the obligations would be accelerated** |
+		  | **Financing backstop** | An **Infrastructure Partner 2026 NPA** (note purchase agreement), signed alongside the lease, gives potential financing capacity through **convertible promissory notes**. In a default, Anthropic **may not be permitted** to issue those notes to fund the accelerated obligations. Anthropic says it has multiple sources of capital and **doesn't depend** on this financing |
+		- *Memo calculations*:
+			- \$125.2B over five years is about **\$25B a year**, or about **\$6.3B a quarter** once all equipment is ready for service.
+			- That is about **35%** of the \$70.7B due in the next 12 months, if fully commenced. Because payments start only at "ready for service," the actual first-year amount depends on the deployment schedule.
+		- *Memo's reading*:
+			- **Firm once delivered**: like a debt obligation, the lease can't be cancelled except in default, and default accelerates it. This is the most debt-like piece of Anthropic's commitment stack.
+			- **Timing risk sits with Broadcom's delivery**: payments start only when equipment is ready, so Anthropic doesn't pay for capacity that isn't live. But each delivered tranche locks in five years of rent regardless of demand.
+			- **Buyer prepayment in reverse**: the restricted cash means **Anthropic, the buyer, is posting collateral to secure capacity**. That is the opposite of the memory market, where buyers' deposits protect sellers ([[2026-11-26-samsung-sk-hynix-lta-advance-payments-contract-liabilities]]), and a sign of how scarce custom AI compute is.
+			- **The convertible-note facility is a contingent lifeline**: it isn't available exactly when it would matter most, in a default. Anthropic's liquidity outside this facility is what protects against acceleration.
+			- **Reconciliation**: the reconstructed stack's Broadcom figure (\$161.2B) exceeds the \$125.2B of rent. The difference likely reflects interest and other lease-related amounts. The S-1's \$125.2B excludes interest.
 	- **The firm floor is lower than the headline total**: The three explicitly non-cancelable categories sum to **\$451.6B**, or roughly **53%** of the reconstructed total. Adding Nscale and Lambda capacity upon acceptance raises the identified committed or acceptance-triggered stack to **\$537.5B**, about **63%** of the total.
 	- **Flexibility is concentrated in one large contract**: The maximum SpaceXAI commitment represents approximately **14%** of the headline total and can be canceled with 90 days' notice starting in 2027. Treating the full amount like an unconditional liability would overstate the fixed burden.
 	- **The unknown bucket is material**: Approximately **\$197B**, or **23%** of the reconstructed total, is not mapped to a named commitment. This prevents precise counterparty, duration, and cash-timing analysis and is the main reason to treat \$855B as an order-of-magnitude estimate rather than a single liability figure.
