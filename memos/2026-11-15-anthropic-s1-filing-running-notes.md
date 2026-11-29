@@ -3,7 +3,7 @@ file-created-at:: 2026-11-15
 file-updated-at:: 2026-11-15
 
 - ## Anthropic S-1 Filing: Running Notes
-	- **Scope**: a running memo on Anthropic, PBC's [Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) (publicly filed Monday, October 26, 2026), extended as new commentary arrives. The core financial and compute analysis is in [[2026-10-26-anthropic-s1-financials-compute-economics]]. Demand and moat field notes are in [[2026-10-28-anthropic-s1-hacker-news-demand-product-moat-field-notes]], and the Q3 slowdown read is in [[2026-11-10-circuit-anthropic-s1-q3-slowdown-compute-constraint]].
+	- **Scope**: a running memo on Anthropic, PBC's [Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) (publicly filed Monday, October 26, 2026), extended as new commentary arrives. The core financial and compute analysis is in [[2026-10-26-anthropic-s1-notes]]. Demand and moat field notes are in [[2026-10-28-anthropic-s1-hacker-news-demand-product-moat-field-notes]], and the Q3 slowdown read is in [[2026-11-10-circuit-anthropic-s1-q3-slowdown-compute-constraint]].
 	- **Sources so far**:
 		- Matt Levine, *Money Stuff* (Bloomberg), early November 2026 (exact date not given in the excerpt). Levine quotes Jonathan Weil's *Wall Street Journal* column, written the week the S-1 went public.
 - ## The \$80.7B H1 Loss Is a Mark-to-Market Artifact (Money Stuff)
@@ -12,7 +12,7 @@ file-updated-at:: 2026-11-15
 	  | GAAP net loss | **\$80.7B** (\$80.748B in the S-1) | Flows through the income statement |
 	  | Excluded fair-value losses | **About \$72B** (\$72.388B in the S-1) | Marking convertible notes, derivative liabilities and SAFEs to market |
 	  | Adjusted net income | **\$2.7B profit** | Anthropic's non-GAAP metric, which excludes those marks |
-	  | Operating cash flow | **+\$3.929B** | From [[2026-10-26-anthropic-s1-financials-compute-economics]], for comparison |
+	  | Operating cash flow | **+\$3.929B** | From [[2026-10-26-anthropic-s1-notes]], for comparison |
 	- **The mechanism, in Levine's framing**:
 		- Anthropic previously sold stock-like instruments, largely to Google and Amazon: convertible notes, preferred stock and purchase agreements.
 		- Some of their provisions make them partly **"derivative liabilities"** under US GAAP, so they must be marked to market.

@@ -139,7 +139,7 @@ file-updated-at:: 2026-11-23
 	  | AI-drug commercial returns stay at upfront payments of tens to hundreds of millions of dollars, without a jump in clinical success rates or royalties at scale | Breakthroughs in architecture and hardware efficiency bring annual growth in next-generation frontier training cost **below 1.5×** |
 
 - ## How this fits other repo data (memo's reading)
-	- **Coding as the revenue engine**: consistent with Anthropic's S-1, where Claude Code and API coding use drive growth ([[2026-10-26-anthropic-s1-financials-compute-economics]]), and with CodeRabbit's per-engineer AI coding spend ([[2026-11-18-coderabbit-ai-coding-spend-per-engineer-agent-built-ci]]).
+	- **Coding as the revenue engine**: consistent with Anthropic's S-1, where Claude Code and API coding use drive growth ([[2026-10-26-anthropic-s1-notes]]), and with CodeRabbit's per-engineer AI coding spend ([[2026-11-18-coderabbit-ai-coding-spend-per-engineer-agent-built-ci]]).
 	- **Margin decay vs. reported margins**:
 		- The claim that model margins fall to 15–25% after catch-up conflicts with Anthropic's reported **85% gross margin** on serving models. It also conflicts with the argument that cache reads make agentic inference unusually profitable ([[2026-11-20-kv-cache-reads-llm-inference-gross-margin]]).
 		- The 15% post-catch-up margin in the infographic's model is an assumption. Reported results haven't shown it so far.

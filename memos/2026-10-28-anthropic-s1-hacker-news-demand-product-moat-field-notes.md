@@ -4,7 +4,7 @@ file-updated-at:: 2026-10-28
 
 - ## Anthropic S-1 Hacker News Field Notes: Real Demand, Uneven Pricing Power
 
-	- **Source**: User-provided export of Hacker News discussions following Anthropic's October 2026 S-1 filing. Filing figures are cross-referenced against the existing [[2026-10-26-anthropic-s1-financials-compute-economics]] memo. Hacker News identities, employment claims, usage levels, and product comparisons are anonymous and unverified; they are useful as field signals rather than representative survey data.
+	- **Source**: User-provided export of Hacker News discussions following Anthropic's October 2026 S-1 filing. Filing figures are cross-referenced against the existing [[2026-10-26-anthropic-s1-notes]] memo. Hacker News identities, employment claims, usage levels, and product comparisons are anonymous and unverified; they are useful as field signals rather than representative survey data.
 	- **Thesis**: The comments support real and sometimes extraordinary demand for Claude, especially among software developers, but do not establish a durable model moat. Anthropic's premium appears strongest when reliability determines whether an agent can complete complex work autonomously; it compresses sharply for ordinary assisted tasks where cheaper models are “good enough.” Enterprise value may accrue as much to integrated distribution, governance, and workflow context as to the underlying model, leaving Anthropic exposed to hyperscalers and low switching costs while it carries unusually large fixed compute commitments.
 - ## Demand Is Real, but Concentrated in Developer Workflows
 

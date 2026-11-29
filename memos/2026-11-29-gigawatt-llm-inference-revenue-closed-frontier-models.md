@@ -107,7 +107,7 @@ file-updated-at:: 2026-11-29
 		- | Estimate | Revenue per GW per year | Source |
 		  | --- | --- | --- |
 		  | Claude (Anthropic) | About **\$84B** | MBI ([[2026-11-18-mbi-google-tpu-gigawatt-cost-vs-nvidia]]) |
-		  | Anthropic ARR per GW of inference capacity | About **\$56B (Q2 2026) to \$76B (Q4 2026E)** | Altimeter ([[2026-10-26-anthropic-s1-financials-compute-economics]]) |
+		  | Anthropic ARR per GW of inference capacity | About **\$56B (Q2 2026) to \$76B (Q4 2026E)** | Altimeter ([[2026-10-26-anthropic-s1-notes]]) |
 		  | Anthropic API vs. subscriptions | About **\$84B** API vs. **\$34B** subscriptions | Same memo |
 		  | Gemini | About **\$32B** | MBI |
 		  | Renting the GW out as compute | About **\$22B** (Google TPU) | MBI |

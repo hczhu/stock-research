@@ -5,7 +5,7 @@ file-updated-at:: 2026-11-17
 - ## Who Will Own Anthropic After Its IPO
 	- **Source**: an ownership breakdown supplied by the user on Nov 17, 2026, with no publisher named. I checked it against the share-class and ownership sections of Anthropic's [Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm). The S-1 leaves the offering size, price and post-IPO percentages blank, so the breakdown can't be fully reconciled with it.
 	- **Thesis (from the breakdown)**: After the IPO, financial investors will own about a third of Anthropic, Amazon and Google together over a quarter, and public IPO buyers only about 6%. The seven co-founders will own 13% of the equity but **61.3% of the vote**.
-	- Related: [[2026-10-26-anthropic-s1-financials-compute-economics]] and [[2026-11-15-anthropic-s1-filing-running-notes]].
+	- Related: [[2026-10-26-anthropic-s1-notes]] and [[2026-11-15-anthropic-s1-filing-running-notes]].
 - ## Post-IPO Ownership
 	- | Holder | Economic stake | Note |
 	  | --- | --- | --- |
