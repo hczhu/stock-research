@@ -1,6 +1,6 @@
 tags:: [[$ANT]], [[Anthropic]], [[AI]], [[AI-labs]], [[IPO]], [[compute]], [[inference]], [[profitability]], [[compute-multipliers]], [[multi-chip]], [[$AMD]], [[$NVDA]], [[$AMZN]], [[$GOOGL]], [[Trainium]], [[TPU]], [[Altimeter]], [[SemiAnalysis]]
 file-created-at:: 2026-10-26
-file-updated-at:: 2026-11-28
+file-updated-at:: 2026-11-29
 
 - ## Anthropic S-1: Hypergrowth Converts Compute Into Operating Leverage
 
@@ -207,6 +207,22 @@ file-updated-at:: 2026-11-28
 
 	- Remaining performance obligations were **\$10.8B** at June 30, 2026, with approximately **75%** expected to be recognized over the following 12 months. This provides some visibility but remains small relative to the H1 revenue run rate because much consumption is usage-based or cancellable.
 	- No customer represented more than 10% of revenue in the first nine months of 2026, but the top five represented approximately **25%**. Many large customers lack long-term contracts or can reduce usage, so rapid growth does not equal fully contracted durability.
+	- **Customer concentration, nine months to September 30, 2026** (S-1 risk factor, user-provided, added 2026-11-29): "A substantial portion of our revenue is driven by a limited number of customers. While no single customer represented more than 10% of our revenue for the nine months ended September 30, 2026, our top five customers represented approximately 25% of our revenue."
+		- *Memo calculation, average spend per top customer*:
+			- | Item | Value | Basis |
+			  | --- | --- | --- |
+			  | 9M 2026 revenue | **About \$33.1B** | H1 2026 \$16.286B + Q3 2026 \$16.8B |
+			  | Top five customers combined, 9M 2026 | **About \$8.3B** | 25% × \$33.1B |
+			  | **Average per top-five customer, 9M 2026** | **About \$1.65B** | \$8.3B ÷ 5. About \$2.2B annualized |
+			  | Ceiling for any single customer, 9M 2026 | Under \$3.3B | Below 10% of revenue |
+			  | Customers 6 to 10 | Not disclosed | Each spent no more than customer No. 5, so at most about \$1.65B each |
+			- **No top-10 figure**: the S-1 gives the top five only. Customers 6–10 each spend no more than the fifth-largest. So the top ten made up somewhere between 25% and about 50% of 9M revenue, an average of about \$0.8–1.65B per customer. That range is only a bound.
+		- *Memo calculation, consistency checks against the quarterly data below*:
+			- **Q1 2026**: revenue was about \$4.73B (H1 \$16.286B − Q2 \$11.555B). At a 36% top-five share, that is about \$1.70B.
+			- **Q2 2026**: subtracting Q1 from the H1 top-five spend of \$4.8B leaves about **\$3.1B**, roughly the reported +80% QoQ.
+			- **Q3 2026**: 21% of \$16.8B is about **\$3.5B**, close to the reported +20% QoQ.
+			- **Total**: about \$1.7B + \$3.1B + \$3.5B ≈ **\$8.3B**, matching 25% of 9M revenue. The pieces reconcile.
+			- **Largest customer**: its H1 spend of \$1.8B is about 11% of H1 revenue. To stay under 10% for the nine months, its Q3 spend must have been below about \$1.5B, consistent with concentration falling in Q3.
 	- **Top-five customer detail** (X post by @modestproposal1, user-provided screenshot, Nov 19, 2026):
 		- | Customer | H1 2026 spend with Anthropic | Context |
 		  | --- | --- | --- |
