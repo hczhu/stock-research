@@ -178,6 +178,12 @@ file-updated-at:: 2026-11-29
 				- *Memo calculation*: 9M marketplace revenue of about \$14.6B minus H1's about \$7.8B leaves about **\$6.7B in Q3**. That is about **40% of Q3 revenue** (\$16.8B), so the marketplace share **fell in Q3** after peaking around 48% in H1. Direct sales grew faster than the cloud channel in Q3.
 			- **Fees**: about **35% of marketplace revenue** in 2026, up from about 16% in 2025. They are booked in sales and marketing, not cost of revenue.
 			- **Revenue is reported gross**, because Anthropic holds the customer contract and sets the price. See "Channel-Adjusted Margin" and "Four Ways the Hyperscalers Make Money from Anthropic."
+				- **Before or after fees?** CSP marketplace revenue is recorded **before** platform and other fees. Anthropic books the full amount the customer pays and shows the cloud provider's cut separately, as an expense in **sales and marketing**, not cost of revenue. A \$100 Claude purchase through Bedrock counts as \$100 of Anthropic revenue.
+				- **Cash vs. revenue**: the cash is net. The CSPs remit collections to Anthropic after deducting their fees, so revenue is gross while cash received is net.
+				- **What it means for the numbers**:
+					- The fee sits below gross margin, so the reported **85.4%** H1 2026 gross margin excludes it.
+					- H1 2026 channel-partner fees rose **\\$2.7B** YoY. That is about 35% of roughly \\$7.8B of H1 marketplace revenue, consistent with the S-1's fee increase.
+					- Net of fees, H1 2026 revenue is about **\\$13.5–14.3B**, against \\$16.3B reported. See "Channel-Adjusted Margin."
 		- **Receivables and collection** (S-1, added 2026-11-29):
 			- | As of | CSP marketplace share of net accounts receivable |
 			  | --- | --- |
