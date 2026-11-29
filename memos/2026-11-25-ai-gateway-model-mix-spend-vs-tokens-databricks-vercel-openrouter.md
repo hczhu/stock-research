@@ -54,7 +54,7 @@ file-updated-at:: 2026-11-25
 - ## How it fits earlier repo data
 	- **Vercel's open-weight share**: the KV-cache memo cited Vercel AI Gateway data with open-weight models rising from about **11% of tokens in April 2026 to about 36% in July**, and from about **3% to 9% of spend** ([[2026-11-20-kv-cache-reads-llm-inference-gross-margin]]). This chart has Vercel's "open-weight & other" at **47% of tokens and 12.4% of spend** in late July. The gap is probably definitional: "other" here also includes non-frontier proprietary models outside Anthropic, OpenAI, Google and xAI. On both measures the trend is sharply upward.
 	- **Commoditization at the token level**: consistent with [[2026-07-16-kimi-k3-open-weight-frontier-commoditization]] and [[2026-07-13-benedict-evans-token-pricing-commodity-infrastructure]].
-	- **Anthropic's revenue concentration in coding and premium use**: [[2026-10-26-anthropic-s1-financials-compute-economics]].
+	- **Anthropic's revenue concentration in coding and premium use**: [[2026-10-26-anthropic-s1-notes]].
 
 - ## Memo's reading
 	- **Tokens commoditize while spend stays concentrated**: high-volume, low-value tokens (background tasks, classification, cheap agents) move to open-weight models. The work customers pay most for stays with frontier models. That supports frontier labs' revenue and gross margins even as token share erodes.

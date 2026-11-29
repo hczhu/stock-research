@@ -12,7 +12,7 @@ file-updated-at:: 2026-11-29
 	  | End of 2026 | **More than 3.5 GW expected** | Latest fleet-wide figure found, from the November NYT report. The earlier August SemiAnalysis forecast was **above 5 GW**. Neither is a verified count of live capacity. |
 	  | End of 2027 | **Roughly 7 GW targeted** | Implied by the NYT report that Anthropic aimed to roughly double its 2026 year-end capacity. |
 	  | Multi-year agreements, September 2026 tally | **At least 14.8 GW** | The Information's count of capacity Anthropic could tap over several years. An August vendor ledger tallied **~14.5 GW**, including roughly 3 GW of estimated Nvidia capacity ([[2026-08-28-aws-15gw-base-capacity-doubling-by-2027]]). These are separate estimates, not additional capacity on top of each other or on top of the 2027 target. |
-	- **Inference is only part of the fleet.** Altimeter put Q4 2026 inference capacity at **1.13 GW**, up from **1.03 GW** in Q2 2026. The underlying SemiAnalysis model inferred capacity from revenue and an assumed revenue-per-GW ceiling; it did not measure live power or include training and other R&D compute. See [[2026-10-26-anthropic-s1-financials-compute-economics]].
+	- **Inference is only part of the fleet.** Altimeter put Q4 2026 inference capacity at **1.13 GW**, up from **1.03 GW** in Q2 2026. The underlying SemiAnalysis model inferred capacity from revenue and an assumed revenue-per-GW ceiling; it did not measure live power or include training and other R&D compute. See [[2026-10-26-anthropic-s1-notes]].
 - ## Disclosed and reported compute deals
 	- | Supplier or program | Capacity | Deployment and scope |
 	  | --- | --- | --- |
