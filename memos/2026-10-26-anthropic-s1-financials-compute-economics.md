@@ -253,6 +253,9 @@ file-updated-at:: 2026-11-29
 			- **Q3 2026**: 21% of \$16.8B is about **\$3.5B**, close to the reported +20% QoQ.
 			- **Total**: about \$1.7B + \$3.1B + \$3.5B ≈ **\$8.3B**, matching 25% of 9M revenue. The pieces reconcile.
 			- **Largest customer**: its H1 spend of \$1.8B is about 11% of H1 revenue. To stay under 10% for the nine months, its Q3 spend must have been below about \$1.5B, consistent with concentration falling in Q3.
+	- **Government revenue is small** (S-1, added 2026-11-29): "Revenue from government agency contracts represented, in aggregate, **less than 2%** of our revenue in each of the periods presented in this prospectus."
+		- *Memo calculation*: under 2% of about \$33.1B of 9M 2026 revenue is **under about \$0.66B**.
+		- *Memo's reading*: Anthropic's revenue is commercial. Government contracts, a source of policy and political exposure (see [[2026-11-18-stratechery-tech-independence-government-nvidia-bank-standard]]), are not a material revenue driver or concentration risk.
 	- **Top-five customer detail** (X post by @modestproposal1, user-provided screenshot, Nov 19, 2026):
 		- | Customer | H1 2026 spend with Anthropic | Context |
 		  | --- | --- | --- |
