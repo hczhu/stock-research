@@ -374,6 +374,8 @@ file-updated-at:: 2026-11-29
 		  | Top five combined | **\$4.8B** (memo calculation) | About **29% of H1 revenue** of \$16.286B (memo calculation), in line with the ~25% top-five share for the first nine months |
 		- **Growth is slowing**: the top five grew their spend **80% QoQ in Q2** but only **20% QoQ in Q3**. Anthropic's total revenue grew about 45% QoQ in Q3 ([[2026-10-17-anthropic-q3-revenue-ipo-valuation-compute-commitments]]), so concentration in the top five fell in Q3 (memo calculation).
 		- **Concentration confirmed falling** (user-provided, Nov 19, 2026): **79% of Q3 2026 revenue came from outside the top five customers, up from 64% in Q1 2026**. The top-five share therefore fell from about 36% to about 21% in two quarters (memo calculation).
+			- **Confirmed by the S-1** (added 2026-11-29): "Approximately **79%** of our revenue came from customers outside of our top five customers for the three months ended September 30, 2026, up from approximately **64%** for the three months ended March 31, 2026." The S-1 also says "no single customer represented more than 10% of our revenue for the nine months ended September 30, 2026," and calls adoption "broad-based."
+			- **But the top five are still growing**: "For the three months ended September 30, 2026, our revenue from **each of our top five customers reached a record high**." Their share fell because everyone else grew faster, not because they cut spending. That matches the +20% QoQ top-five growth above.
 		- **Implied size of the largest customer** (memo calculation): \$1.8B at 1.5% of revenue implies about **\$120B of H1 revenue**, and at 5% of cash opex about **\$36B of H1 cash opex**. A repo anecdote says Meta is very likely Anthropic's largest customer ([[Meta-META-thesis]]). That is consistent with the implied size, but neither source confirms it.
 		- **Penetration even at the top**: the largest customer's spend is 5% of its cash opex. The Fortune 500 figures below use a different base, total expenses, so the two are not directly comparable.
 	- CSP marketplaces generated **48% of H1 2026 revenue**, up from **11% in 2023**, **32% in 2024**, and **47% in 2025**. These channels accelerate enterprise distribution but create platform concentration and revenue-sharing costs.
@@ -381,11 +383,13 @@ file-updated-at:: 2026-11-29
 	- **Expansion headroom and go-to-market** (user-provided, Nov 19, 2026, including Q3 2026 figures):
 		- **Agents drive consumption**: Claude Code shows how fast spending grows once agents take over more of a developer's work. The **top 5% of enterprise Claude Code users spent 20× the average**.
 		- **Repeating the playbook beyond coding**: first-party apps and industry-specific offerings let Anthropic extend the same agent-led consumption model across other enterprise functions. The platform also offers tools for customers and partners to build their own agents.
-		- **Penetration of large customers is low**:
+		- **Penetration of large customers is low** (confirmed in the S-1, added 2026-11-29):
 			- | Customer group | Anthropic revenue as a share of the customer's total expenses, Q3 2026 |
 			  | --- | --- |
-			  | Fortune 500 customers, average | **Less than 0.1%** |
-			  | Top 10 Fortune 500 customers | **Below 1%** |
+			  | Fortune 500 customers with \$100K+ of TTM revenue, average | **Less than 0.1%** |
+			  | Top 10 Fortune 500 customers, average | **Less than 1%**, "**over eight times** the average" of the group above |
+			- **Context (S-1)**: as of September 30, 2026, **over 50% of the Fortune 500** and **over 30% of the Global 2000** were customers with \$100,000 or more of TTM revenue. The S-1 calls its top 10 Fortune 500 customers "further along in their adoption of AI." It says the gap "reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude."
+			- *Memo calculation*: both figures are upper bounds, so the 8× ratio is the firmer number. If the Fortune 500 average is close to 0.1%, the top 10 are at about 0.8% or more of total expenses. Raising the average Fortune 500 customer to the top-10 level would mean about **8× more revenue** from that group, other things equal.
 		- **Distribution**: Anthropic reaches customers through joint go-to-market partnerships with the top three clouds while keeping direct customer relationships. This is the channel behind the 48% of H1 revenue from cloud marketplaces above.
 		- **Lower cost per task**: the latest Opus release cut customers' **cost per task by about 40% while preserving Anthropic's margins**. The source says this could unlock more adoption in Q4 2026.
 - ## Offering and Control Structure
