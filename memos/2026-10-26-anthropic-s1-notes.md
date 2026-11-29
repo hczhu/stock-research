@@ -157,7 +157,10 @@ file-updated-at:: 2026-11-29
 		  | &nbsp;&nbsp;of which October 2027 to December 2030 (memo calculation) | About \$380.9B | 42.3% | About \$117B a year over ~3.25 years |
 		  | **2031–2045** ("substantially all of the remainder") | About **\$449.3B** (memo calculation: \$900.9B − \$451.6B) | 49.9% | About \$30B a year over 15 years |
 		  | **Total** | **\$900.9B** | 100% | |
-		- **Where the details are**: the S-1 points to "Management's Discussion and Analysis… Liquidity and Capital Resources—Contractual Obligations." The excerpt doesn't include that breakdown by counterparty or year.
+		- **Where the details are**: the S-1 points to "Management's Discussion and Analysis… Liquidity and Capital Resources—Contractual Obligations." The excerpt doesn't include that breakdown by counterparty or year. The 424B4's breakdown by category is under "Compute Commitment Stack" below.
+		- **Anthropic Direct's share** (S-1 MD&A, added 2026-11-29): "A significant portion of this total committed spend relates to **Anthropic Direct**, and we expect it to represent a growing share of our compute investments over time." The filing gives no dollar amount.
+			- **The stated purpose**: "The flexibility from Anthropic Direct allows us to **backfill the short-term compute** we procure during periods of high demand with more cost-effective, long-term compute as our dedicated infrastructure comes online."
+			- See "Anthropic Direct" below for how the arrangements work, and "Revenue per dollar of compute" above for the cost of the Q3 short-term compute.
 	- *Memo calculations: scale against current spending and revenue*:
 		- **Against spending**: the next-12-month commitment of **\$70.7B** is about **2.8×** the annualized 9M 2026 compute spend (\$18.8B over nine months, about \$25B a year).
 		- **Against revenue**: it is about **1.5×** annualized Q2 2026 revenue (\$46.2B), and about **82%** of Altimeter's Q4 2026E ARR of \$86B (see "Altimeter's Read" above).
