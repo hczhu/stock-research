@@ -79,6 +79,34 @@ file-updated-at:: 2026-11-29
 - ## Financial Line Item Definitions (S-1, added 2026-11-29)
 	- **Source**: "Components of Results of Operations" in MD&A (user-provided text for compute and infrastructure). The other definitions and the amounts come from the final prospectus ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), November 19, 2026).
 	- **Expenses are presented by nature, not by function**: the income statement groups operating expenses by type of cost (compute, personnel, and so on). It does not show cost of revenue, R&D, or sales and marketing. The functional split (cost of revenue, R&D and others) used in "Financial and Compute Build" above appears only in **Note 8** of the financial statements.
+		- **When it changed (424B4, Note 1)**: in 2025, Anthropic moved from a functional presentation (cost of revenue, gross profit, R&D, sales and marketing, G&A) to one "based on the nature of expenses." Prior periods were recast. The change affects presentation only, not total operating loss, net loss or cash flows.
+		- **Mixed functions in each line**: because of this, each line mixes cost of revenue with operating expenses.
+			- **Compute and infrastructure**: covers serving, research, model development, internal usage and free access.
+			- **Personnel**: covers all employees.
+			- **Other operating and administrative**: mixes donations, R&D data vendors and G&A.
+		- **Capex isn't in any line**: equipment and the Anthropic Direct build-out are capitalized. They reach compute and infrastructure over time as depreciation, finance-lease amortization and lease costs.
+	- **Gross margin from Note 8** (added 2026-11-29): Note 8, "Supplemental Operating Expense Information," regroups the same total operating expenses by function.
+		- | Period | Revenue | Cost of revenue | Gross margin (memo calculation) | R&D | Sales and marketing | G&A | Bartz | Total opex |
+		  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+		  | 2023 | \$41M | \$26M | 36.6% | \$422M | \$76M | \$68M | — | \$592M |
+		  | 2024 | \$386M | \$752M | (94.8%) | \$2,275M | \$163M | \$176M | — | \$3,366M |
+		  | 2025 | \$4,585M | \$2,773M | 39.5% | \$6,338M | \$911M | \$1,123M | \$1,500M | \$12,645M |
+		  | 9M 2025 | \$2,545M | \$1,796M | 29.4% | \$3,594M | \$530M | \$349M | \$1,500M | \$7,769M |
+		  | **9M 2026** | **\$33,242M** | **\$4,812M** | **85.5%** | **\$19,240M** (57.9% of revenue) | \$6,619M (19.9%) | \$3,831M (11.5%) | — | \$34,502M |
+		  | Q3 2026 (memo calculation: 9M − H1) | About \$16,956M | About \$2,432M | **About 85.7%** | | | | | |
+		- **What each functional line contains (Note 8)**:
+			- **Cost of revenue**: "substantially all" compute and infrastructure for **customer-serving** workloads, plus some personnel and allocated overhead.
+			- **R&D**: compute for **model development, research and internal usage**, plus personnel, software and overhead.
+			- **Sales and marketing**: **channel-partner costs**, marketing and advertising, personnel, and **compute for free access** to Claude.
+			- **G&A**: the **donation matching obligation**, personnel, facilities, overhead, legal fees and non-income taxes.
+		- *Memo calculations*:
+			- **Non-serving compute**: of 9M 2026 compute and infrastructure of \$18,808M, at most \$4,812M is in cost of revenue. At least about **\$14.0B** of compute sits in R&D and sales and marketing.
+			- **After channel fees**: subtracting at least \$4.8B of channel-partner fees, which sit in sales and marketing, leaves a 9M 2026 margin of **at most about 71%**.
+			- **After all compute**: revenue less total compute and infrastructure is **about 43%** of 9M 2026 revenue, compared with about 45% for H1 in "Financial and Compute Build."
+		- *Memo's reading*:
+			- **Gross margin depends on an allocation**: Anthropic runs compute as one shared pool, planned and assessed "on a total basis rather than by individual workload." The split between serving compute (cost of revenue) and research compute (R&D) is therefore management's allocation, not a separately contracted cost. The 85% is real under that allocation but is not comparable to a software company's gross margin.
+			- **Two leaks below gross profit**: revenue is recorded before marketplace fees, and free-tier compute is in sales and marketing. Both push costs of delivering revenue below the gross profit line.
+			- **The more robust measure**: revenue after all compute (about 43%) and after channel fees as well doesn't depend on the allocation. Anthropic's own presentation, compute at 56.6% of revenue, also points to this measure.
 	- **Compute and Infrastructure**:
 		- **Definition (S-1)**: "costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including **research, model development, serving customers, and internal usage of Claude**." The costs include:
 			- **Cloud compute fees** paid to CSPs under committed and on-demand arrangements, including storage, networking, connectivity and related support.
