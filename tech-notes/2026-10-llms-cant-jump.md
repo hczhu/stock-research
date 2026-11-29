@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-25
+file-updated-at:: 2026-11-12
 
 - **Source**: Tom Zahavy, Google DeepMind, *LLMs can’t jump*, January 27, 2026. Position paper; supplied PDF: `llms-cant-jump.pdf`.
 - **One-liner**: Deriving consequences from given premises is different from inventing better premises; the paper proposes counterfactual world models as a bridge to scientific invention.

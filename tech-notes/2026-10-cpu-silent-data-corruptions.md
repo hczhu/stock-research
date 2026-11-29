@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-18
+file-updated-at:: 2026-10-21
 
 - **Source**: Shaobu Wang and Guangyan Zhang, *Revisiting CPU Silent Data Corruptions in Modern Datacenters*, Communications of the ACM, July 31, 2026. Based on the supplied PDF, which synthesizes production incidents and prior studies rather than reporting one new experiment.
 - **One-liner**: CPU silent data corruption is a fleet-scale correctness problem with structured, condition-dependent failure patterns; practical protection requires broad testing plus targeted safeguards across hardware, software, and operations.
