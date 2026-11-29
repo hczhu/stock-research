@@ -169,6 +169,34 @@ file-updated-at:: 2026-11-29
 		- **Fungible compute is the hedge**: a single pool across four chip families lets Anthropic move capacity from training to serving (or the reverse) as demand changes. That is the operational basis for the "bold but sane" stance in "Where Anthropic's Decisions May Not Meet Investors' Expectations" below.
 		- **2027 is the stress point**: the first-year commitment is \$70.7B against about \$25B of 2026 compute spend. Revenue has to keep compounding through 2027, or capacity has to be offloaded (as with the reported H200 non-renewal at SpaceX), for these commitments to be absorbed without margin pressure.
 
+- ## Anthropic Direct: Leasing Chips and Data Centers Directly (S-1, added 2026-11-29)
+	- **Source**: the final prospectus ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), filed November 19, 2026): "Our Data Center Strategy" (Business), the compute discussion in MD&A, and risk factors.
+	- **What it is**: Anthropic has moved from "sourcing compute solely through fixed-term cloud agreements to a hybrid model." Alongside cloud compute, it now "procure[s] specialized accelerators directly and operate[s] this hardware in dedicated data center facilities leased and operated on our behalf, to our specification." The S-1 calls this source of compute **Anthropic Direct**. "Our first data center facility became operational this year."
+	- **The building blocks**:
+		- | Piece | How it works | Example in the S-1 |
+		  | --- | --- | --- |
+		  | **Chips and related hardware** | Accelerators, CPUs and HBM obtained through **master equipment leases**, then deployed in dedicated facilities run by others | The **Broadcom 2026 Lease Arrangement**: about \$125.2B over five years, excluding interest, non-cancelable (see "Compute Commitment Stack") |
+		  | **Data centers** | Partners buy the real estate, power and buildings. Anthropic **leases capacity** and contracts with specialist operators to run the facilities. It has also signed data center leases directly "and expect[s] to do so increasingly over time" | A colocation and services agreement with **Fluidstack**, which develops and operates data centers for Anthropic |
+		  | **Lease guarantees** | For some projects, "financing sources or partners" **guarantee the lease obligations**, where the facility will host that partner's chips | Counterparties not named |
+		  | **Electrical power** | Separate utility contracts, or **behind-the-meter** generation that bypasses the grid. Both need long lead times and early commitments | Projects are mainly in the **US**; Anthropic is pursuing capacity abroad |
+	- **Why Anthropic is doing it (S-1)**:
+		- **Scale and cost**: the change is driven by the scale of Anthropic's compute needs and "the potential long-term economic advantages of direct infrastructure leasing and hosting."
+		- **Separate commitments for buildings and chips**: data centers "require longer lead times but represent a smaller fraction of total compute costs." Anthropic can secure capacity early and defer "larger accelerator investments until our specific compute needs are more certain."
+		- **Replacing short-term compute**: Anthropic Direct "allows us to backfill the short-term compute we procure during periods of high demand with more cost-effective, long-term compute as our dedicated infrastructure comes online." This ties it to the Q3 decline in revenue per dollar of compute, which was driven by short-term compute (see "Revenue per dollar of compute" above).
+		- **Share of commitments**: "A significant portion" of the \$900.9B total commitments relates to Anthropic Direct, and Anthropic expects it to be "a growing share of our compute investments over time." No dollar amount is given.
+	- **Cash flow effect (S-1)**: an "increasing portion" of investment goes to building Anthropic's own infrastructure and "vertically integrating across the compute supply chain." These capital expenditures and lease commitments come "well in advance of the related compute becoming operational." Anthropic expects this to "change the cash flow profile of our business" and to be a significant use of cash "for the foreseeable future."
+	- **Risks the S-1 flags**:
+		- **Operators**: some have limited operating histories. Some are "trained or supervised by our chip partners" but aren't affiliates of them.
+		- **Facilities**: they may have less geographic redundancy, failover capacity or operational tooling than large clouds. One equipment, cooling or network failure "could affect a meaningful portion of our available capacity."
+		- **Build-out**: there is "no assurance" it finishes on time or on budget, or that it offsets the advantages of vertically integrated competitors.
+		- **Funding**: future expansion may depend on "a limited number of CSPs, partners, and financing sources."
+	- *Memo's reading*:
+		- **Sizing (inference)**: the S-1 doesn't size Anthropic Direct. Two parts of the \$900.9B breakdown fit it:
+			- **Broadcom**: the equipment lease (\$125.2B excluding interest) is Anthropic Direct by definition.
+			- **Leases not yet started**: the **\$451.2B** begins in 2026–2028, with terms of up to 20 years and about 10 years on average. That looks like data center leases, not cloud contracts. It would also explain why about half of the total falls in the 2031–2045 tail.
+		- **From customer to semi-integrated operator**: Anthropic is moving toward the Google and Meta model, controlling chips, facility design and power without owning the buildings. Over time, part of its compute spending moves from cloud margins (see "Four Ways the Hyperscalers Make Money from Anthropic") to chip lessors (Broadcom), data center developers and operators (Fluidstack) and power providers.
+		- **More fixed obligations**: cloud minimum-spend contracts are already non-cancelable. Equipment leases are also accelerated on default, and Anthropic posted restricted cash to secure Broadcom capacity. Margins become more sensitive to utilization as Anthropic Direct grows.
+		- **The margin trade-off**: Anthropic expects Anthropic Direct to replace expensive short-term compute. In the meantime, it adds lead time, operating risk and cash outflow before the cost savings arrive.
 - ## Compute Commitment Stack
 
 	- **Estimated total**: Approximately **\$855B**, derived by summing disclosed or identified commitment categories. The figure is not locked in stone: categories may overlap, some obligations arise only when capacity or equipment is accepted, and the SpaceXAI component is cancelable.
