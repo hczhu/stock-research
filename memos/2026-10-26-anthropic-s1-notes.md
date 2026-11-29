@@ -43,7 +43,7 @@ file-updated-at:: 2026-11-29
 	- **Why the 85% gross margin is so high**:
 		- Inference efficiency improved enormously over the last 18 months, across the whole industry.
 		- The explosive product-market fit in software development lets Anthropic "more or less name its price" during a severe compute shortage. The author compares this with oil companies, which also post high gross margins in a shortage.
-	- **Models depreciate fast**: Anthropic spent about **60% of H1 revenue on R&D**, mostly training the next model. That matches the \$9.741B of R&D on \$16.286B of revenue above. The filing also says **80% of Q3 revenue came from models trained in Q2 and Q3**. The author cites the line that frontier models are "the most expensive and fastest depreciating asset ever created."
+	- **Models depreciate fast**: Anthropic spent about **60% of H1 revenue on R&D**, mostly training the next model. That matches the \$9.741B of R&D on \$16.286B of revenue above. The filing also says **80% of Q3 revenue came from models trained in Q2 and Q3**. The S-1's exact wording is that model versions **released** in the six months to September 30, 2026 made up **over 80%** of Q3 revenue; see "Customer Usage Patterns" below. The author cites the line that frontier models are "the most expensive and fastest depreciating asset ever created."
 	- **Margin stack**:
 		- | Level | Margin | What it covers |
 		  | --- | --- | --- |
@@ -58,6 +58,19 @@ file-updated-at:: 2026-11-29
 	- Q2 2026 produced **\$0.974B of GAAP operating income**, an **8% margin**, after a **\$1.667B operating loss** in Q1. Anthropic's adjusted measure, which excludes stock compensation and certain noncash items, reached **\$2.235B**, or **19%**, in Q2.
 	- H1 2026 still recorded a **\$0.693B GAAP operating loss**, or roughly **4% of revenue**, but adjusted operating income was **\$1.618B**, or **10%**. The filing therefore shows a sharp quarterly inflection rather than a long record of profitability.
 	- The scale driver was broader enterprise usage: customers generating at least **\$100,000 of trailing-12-month revenue** increased from approximately **400 in March 2025 to more than 6,000 in June 2026**, a greater-than-15x expansion.
+	- **Customer Usage Patterns** (S-1 MD&A, user-provided, added 2026-11-29):
+		- **What drives usage**: revenue "is influenced by customer usage patterns, which are impacted by the frequency and capability of **new model version releases**, as well as **seasonal trends**." Both can make results vary from period to period.
+		- **New models carry the revenue**: "The continuous and overlapping cadence of new model version releases is inherent to remaining at the frontier of AI development." Model versions **released in the six months to September 30, 2026** accounted for **over 80% of Q3 2026 revenue**.
+			- The S-1 says successive releases have kept revenue growing, because "new capabilities unlock additional use cases," bringing in new customers and expanding existing ones.
+			- Releases in that period include Mythos 5, Fable 5 and Opus 5 (see "Revenue per dollar of compute" above).
+		- **Seasonality** (the next paragraph of the 424B4): usage slows around summer and winter holidays, for example during companies' holiday code freezes.
+			- In the **two weeks ended January 2, 2026**, total customer spend fell about **20%** from the two weeks ended December 19, 2025.
+			- The S-1 warns that "our historical growth rates may mask the impact of seasonal trends." It calls these dynamics "inherent aspects of a pay-for-intelligence revenue model."
+		- *Memo calculation*: Q3 2026 revenue was about \$17.0B, so models released from April to September 2026 earned **more than about \$13.6B** in the quarter. Models released earlier earned **less than about \$3.4B**.
+		- *Memo's reading*:
+			- **Product life is short**: within two quarters, new releases took over most revenue. This supports the commentary above that frontier models depreciate unusually fast. Each model's revenue window is short, so R&D spending on the next model can't slow without putting revenue at risk.
+			- **Customers move quickly**: most usage is metered, and customers switch to newer versions fast. Being at the frontier drives revenue directly, but a competitor's better release could shift usage just as fast. Compare the gateway model-switching data in [[2026-11-25-ai-gateway-model-mix-spend-vs-tokens-databricks-vercel-openrouter]].
+			- **Watch Q4 and Q1**: the late-December drop suggests seasonality can show up in Q4 and Q1 results once growth slows. Release timing will also move quarter-to-quarter growth.
 - ## Cash Flow and Accounting Context
 
 	- Anthropic's **\$80.748B H1 2026 net loss** is not a measure of operating cash burn. It includes a **\$72.388B noncash fair-value expense** on convertible notes, derivative liabilities, and SAFEs, primarily caused by the increase in Anthropic's enterprise value.
@@ -272,8 +285,8 @@ file-updated-at:: 2026-11-29
 				- **Cash vs. revenue**: the cash is net. The CSPs remit collections to Anthropic after deducting their fees, so revenue is gross while cash received is net.
 				- **What it means for the numbers**:
 					- The fee sits below gross margin, so the reported **85.4%** H1 2026 gross margin excludes it.
-					- H1 2026 channel-partner fees rose **\\$2.7B** YoY. That is about 35% of roughly \\$7.8B of H1 marketplace revenue, consistent with the S-1's fee increase.
-					- Net of fees, H1 2026 revenue is about **\\$13.5–14.3B**, against \\$16.3B reported. See "Channel-Adjusted Margin."
+					- H1 2026 channel-partner fees rose **\$2.7B** YoY. That is about 35% of roughly \$7.8B of H1 marketplace revenue, consistent with the S-1's fee increase.
+					- Net of fees, H1 2026 revenue is about **\$13.5–14.3B**, against \$16.3B reported. See "Channel-Adjusted Margin."
 		- **Receivables and collection** (S-1, added 2026-11-29):
 			- | As of | CSP marketplace share of net accounts receivable |
 			  | --- | --- |
