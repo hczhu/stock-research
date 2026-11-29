@@ -1,4 +1,5 @@
 file-created-at:: 2026-07-01
+file-updated-at:: 2026-07-01
 
 - | Feature / Dimension | NVLink (Nvidia) | Compute Express Link (CXL) | InfiniBand (Quantum) | AI-Optimized Ethernet (Spectrum-X)|
   |---|---|---|---|---|

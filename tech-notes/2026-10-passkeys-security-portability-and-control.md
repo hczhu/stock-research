@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-29
+file-updated-at:: 2026-11-12
 
 - **Source**: The Hack, “Passkeys are a trap. Do not use them.”, *Non-Functional*, October 10, 2026; supplied article text, including its corrections and addenda. Technical claims checked against the primary references linked below on October 29, 2026.
 - **Takeaway**: Passkeys improve phishing resistance, but “supports passkeys” does not tell you who stores your keys, whether you can move them, or how you recover access. Evaluate those details rather than treating every implementation as identical.

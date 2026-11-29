@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-24
+file-updated-at:: 2026-11-12
 
 - **Source**: Bent Flyvbjerg and Dan Gardner, *How Big Things Get Done: The Surprising Factors That Determine the Fate of Every Project, from Home Renovations to Space Exploration and Everything In Between* (Currency, 2023).
 - **One-liner**: **Think slow, act fast.** Do the slow, cheap thinking (planning) up front, so the expensive, risky part (delivery) can run quickly before things go wrong.

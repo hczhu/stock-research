@@ -1,4 +1,5 @@
 file-created-at:: 2026-09-25
+file-updated-at:: 2026-09-25
 
 - **Source**: Grady Hillhouse, [“How Do Traffic Signals Work?”](https://practical.engineering/blog/2019/5/11/how-do-traffic-signals-work), *Practical Engineering*, May 14, 2019.
 - **One-liner**: Traffic signals increase intersection throughput by allocating right-of-way among conflicting movements; increasingly sophisticated control uses live and network-wide data, but every design still trades efficiency against safety, cost, predictability, and induced demand.

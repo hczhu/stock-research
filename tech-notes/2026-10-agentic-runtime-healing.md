@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-17
+file-updated-at:: 2026-10-17
 
 - **Source**: Zhensu Sun, Haotian Zhu, Bowen Xu, Xiaoning Du, Li Li, and David Lo, *Toward Agentic Runtime Healing*, Communications of the ACM, September 25, 2026. Based on the supplied PDF. [Research artifacts](https://github.com/v587su/Healer).
 - **One-liner**: LLMs can generate context-specific recovery code for unexpected runtime errors, but keeping a program running is much easier than preserving its intended behavior.

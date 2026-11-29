@@ -1,4 +1,5 @@
 file-created-at:: 2026-07-26
+file-updated-at:: 2026-07-26
 
 - **Source**: Nassim Nicholas Taleb, *Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets* (first published 2001).
 - ## Kelly Criterion

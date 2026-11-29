@@ -1,4 +1,5 @@
 file-created-at:: 2026-10-18
+file-updated-at:: 2026-10-18
 
 - **Source**: Michael Genesereth, *General Game Playing*, Communications of the ACM, April 2026, Vol. 69, No. 4, pp. 72–79. [DOI: 10.1145/3747852](https://doi.org/10.1145/3747852). Based on the supplied photographs.
 - **One-liner**: General intelligence requires turning unfamiliar rules into effective behavior; analyzing and restructuring a problem can matter as much as searching harder.

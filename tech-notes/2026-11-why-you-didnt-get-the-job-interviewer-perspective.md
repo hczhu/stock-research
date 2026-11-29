@@ -1,5 +1,6 @@
 tags:: [[interviewing]], [[career]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-15
+file-updated-at:: 2026-11-15
 
 - **Source**: "Why you didn't get the job, even though the interview went well (interviewer perspective)", an anonymous post by someone who regularly sits on hiring panels. The user pasted the text on 2026-11-15; the author, venue, and date weren't provided.
 - **One-liner**: A rejection after a good-feeling interview usually isn't proof that you messed up, or that the process was fake. Hiring is a **relative, multi-person decision against partly hidden criteria**, and most of the factors that decide it are outside the candidate's control.
