@@ -93,7 +93,36 @@ file-updated-at:: 2026-11-29
 			- **Shared pool**: compute is planned and assessed "on a total basis rather than by individual workload," so its share of revenue depends on how revenue scales against the committed cost base.
 			- **Outlook**: Anthropic expects it to stay the largest operating expense. Part of it may go to public-benefit access programs.
 		- **Why Anthropic treats all compute as revenue-generating**: it describes a cycle in which model development produces more capable and efficient models, the efficiency frees compute to serve customers, and serving customers informs research. It therefore views compute costs "as critical to our ability to generate revenue within a short time of incurring such costs." This supports presenting compute as one line rather than splitting it into cost of revenue and R&D.
-	- **The other lines**:
+	- **Sales, Marketing, and Partnerships** (S-1, user-provided, added 2026-11-29):
+		- **Definition**: "primarily consist of **fees paid to channel partners** and marketing and advertising costs, including media and public relations spend."
+		- **Outlook**: Anthropic expects it to rise in dollars as it works to "drive continued adoption and expanded usage of our models." As a share of revenue it may fluctuate with the timing of marketing campaigns, "changes in the terms of our channel partner distribution arrangements and the cost to deliver our intelligence service."
+		- **9M 2026 driver (424B4)**: up **\$5.2B (+1,617%)** to \$5,529M, "primarily driven by a **\$4.8 billion increase in fees paid to channel partners**."
+		- *Memo calculations*:
+			- **Mostly channel fees**: 9M 2026 channel fees were at least \$4.8B, so they make up at least **~87%** of the line. There is no salesforce cost in this line; salespeople sit in Personnel.
+			- **Fee rate**: CSP marketplace sales were 44% of 9M 2026 revenue, about \$14.6B. Fees of at least \$4.8B are **at least ~33%** of that, consistent with the ~35% H1 estimate under "Channel-Adjusted Margin." That compares with Reuters' ~16% estimate for 2025. Some fees may go to channel partners other than the CSPs.
+	- **Personnel** (S-1, user-provided, added 2026-11-29):
+		- **Definition**: "primarily consist of **stock-based compensation**, including expense related to stock options, RSUs, and restricted stock awards (“RSAs”), cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes."
+		- **Everyone's pay is here**: the line covers all employees, including researchers, engineers and salespeople. The functional split is in Note 8.
+		- **Outlook (424B4)**: it rises with headcount, and more stock-based compensation comes with the IPO, including RSUs whose performance condition was met when the registration became effective. It may fluctuate as a share of revenue with the timing of stock compensation and hiring.
+		- **9M 2026 driver (424B4)**: up **\$3.8B (+374%)** to \$4,863M, driven by a **\$2.7B increase in stock-based compensation** and an **\$891M increase in cash compensation**, both from headcount growth. Q3 2026 personnel expense fell from Q2 because some option awards became fully vested.
+		- *Memo calculation*: personnel fell from about **40%** of revenue in 9M 2025 to **14.6%** in 9M 2026. Stock compensation accounts for about 70% of the increase.
+	- **Other Operating and Administrative** (S-1, user-provided, added 2026-11-29):
+		- **Definition**: "primarily consist of **charitable donations expense related to our donation matching program**, vendor costs related to **data quality and performance evaluation services**, information technology and cloud software costs, **payment processing and platform fees**, facility and occupancy costs, non-income taxes, professional services costs, bad debt expense, and depreciation and amortization related to non-data center assets."
+		- **Outlook (424B4)**: it rises with growth and public-company costs. It will also vary as Anthropic "significantly scale[s]" public-benefit initiatives: access for underserved communities, more donation matching, and possible foundations.
+		- **9M 2026 drivers (424B4)**: up **\$4.8B (+884%)** to \$5,302M.
+			- | Driver | Increase |
+			  | --- | --- |
+			  | Non-cash donation-matching charges | **\$2.1B** |
+			  | Data quality and performance evaluation vendors | \$757M |
+			  | Payment processing fees | \$435M |
+			  | Professional services | \$428M |
+			  | IT and cloud software | \$407M |
+			  | **Named drivers, total** (memo calculation) | **About \$4.1B** of the \$4.8B |
+		- *Memo's reading*:
+			- **Data vendors are an R&D cost here**: vendors for data quality and evaluation (data labeling and model evaluation, \$757M more) are a model-development cost, but they sit in this line, not with compute.
+			- **Payment processing grows with direct sales**: it follows Anthropic's own billing, mainly subscriptions and direct API customers, not the cloud marketplaces, whose fees sit in sales and marketing.
+			- **Donation matching is the swing item**: it was about half the 9M increase. It is non-cash and excluded from Adjusted Operating Income, but it is a real GAAP cost that Anthropic plans to grow.
+	- **All line items, 9M 2026**:
 		- | Line item | What it includes (S-1) | 9M 2026 | % of 9M revenue (memo calculation) |
 		  | --- | --- | --- | --- |
 		  | **Revenue** | Usage-based revenue recognized as tokens are consumed. Subscriptions (prepaid monthly or annually, with usage limits that reset over short periods) are recognized evenly over the term, generally 12 months or less | **\$33,242M** | 100% |
