@@ -76,6 +76,45 @@ file-updated-at:: 2026-11-29
 	- Anthropic's **\$80.748B H1 2026 net loss** is not a measure of operating cash burn. It includes a **\$72.388B noncash fair-value expense** on convertible notes, derivative liabilities, and SAFEs, primarily caused by the increase in Anthropic's enterprise value.
 	- Operating cash flow was **positive \$3.929B** in H1 2026 versus **negative \$1.513B** a year earlier. Purchases of property and equipment were **\$0.482B**, leaving approximately **\$3.447B** of operating cash flow after those purchases before investment-portfolio activity.
 	- Anthropic had raised **\$141.1B** of capital by June 30, 2026 and held **\$112.4B of cash and cash equivalents plus \$19.3B of short-term investments**. That liquidity can fund the near-term build, but it is small relative to the multi-year commitments reconstructed below.
+- ## Financial Line Item Definitions (S-1, added 2026-11-29)
+	- **Source**: "Components of Results of Operations" in MD&A (user-provided text for compute and infrastructure). The other definitions and the amounts come from the final prospectus ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), November 19, 2026).
+	- **Expenses are presented by nature, not by function**: the income statement groups operating expenses by type of cost (compute, personnel, and so on). It does not show cost of revenue, R&D, or sales and marketing. The functional split (cost of revenue, R&D and others) used in "Financial and Compute Build" above appears only in **Note 8** of the financial statements.
+	- **Compute and Infrastructure**:
+		- **Definition (S-1)**: "costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including **research, model development, serving customers, and internal usage of Claude**." The costs include:
+			- **Cloud compute fees** paid to CSPs under committed and on-demand arrangements, including storage, networking, connectivity and related support.
+			- **Partner-channel serving**: infrastructure costs of serving customer workloads through partner channels.
+			- **Anthropic Direct costs**: colocation facility costs, equipment leases and committed power costs for Anthropic's data center operations.
+			- **Software**: third-party application infrastructure software costs directly related to compute operations.
+		- **New from 2026**: as compute and infrastructure leases start, the line also includes operating lease costs, amortization of finance lease assets, variable lease costs, and depreciation and amortization of owned servers, networking equipment and related data center assets. This is how Anthropic Direct and the Broadcom lease reach the income statement.
+		- **Link to cost of revenue**: in Note 8's functional presentation, "substantially all of the cost of revenue consists of compute and infrastructure expenses associated with customer-serving workloads," plus some personnel and allocated overhead costs. Compute used for research, model development and internal usage sits in R&D.
+		- **How it behaves**:
+			- **Timing**: it is recognized "as compute becomes available to us, rather than when committed." It is mostly fixed in the near term, because compute is contracted 12–18 months ahead.
+			- **Short-term compute**: it costs "significantly more" than compute bought under multi-year commitments.
+			- **Shared pool**: compute is planned and assessed "on a total basis rather than by individual workload," so its share of revenue depends on how revenue scales against the committed cost base.
+			- **Outlook**: Anthropic expects it to stay the largest operating expense. Part of it may go to public-benefit access programs.
+		- **Why Anthropic treats all compute as revenue-generating**: it describes a cycle in which model development produces more capable and efficient models, the efficiency frees compute to serve customers, and serving customers informs research. It therefore views compute costs "as critical to our ability to generate revenue within a short time of incurring such costs." This supports presenting compute as one line rather than splitting it into cost of revenue and R&D.
+	- **The other lines**:
+		- | Line item | What it includes (S-1) | 9M 2026 | % of 9M revenue (memo calculation) |
+		  | --- | --- | --- | --- |
+		  | **Revenue** | Usage-based revenue recognized as tokens are consumed. Subscriptions (prepaid monthly or annually, with usage limits that reset over short periods) are recognized evenly over the term, generally 12 months or less | **\$33,242M** | 100% |
+		  | **Compute and infrastructure** | As above | **\$18,808M** | **56.6%** |
+		  | **Personnel** | Stock-based compensation (options, RSUs, RSAs), cash pay and bonuses, benefits, employer payroll taxes. More stock compensation follows the IPO, including RSUs whose performance condition was met when the registration became effective | \$4,863M | 14.6% |
+		  | **Sales, marketing, and partnerships** | Mainly **fees paid to channel partners** (cloud marketplaces) plus marketing and advertising, including media and PR | \$5,529M | 16.6% |
+		  | **Other operating and administrative** | Charitable donations under the **donation matching program**, data-quality and evaluation vendors, IT and cloud software, payment processing and platform fees, facilities, non-income taxes, professional services, bad debt, and depreciation of non-data-center assets | \$5,302M | 15.9% |
+		  | **Bartz settlement** | The 2025 charge to settle the Bartz copyright litigation | \$0 (2025: \$1,500M) | — |
+		  | **Operating loss** | | **(\$1,260M)** | (3.8%) |
+		  | Interest income | Interest on cash, cash equivalents and short-term investments (Treasuries, agency securities, corporate debt, commercial paper) | \$2,359M | 7.1% |
+		  | Change in fair value of convertible notes, derivative liabilities and SAFEs | Mark-to-market gains and losses on these instruments. A **rising valuation raises this expense** until the notes convert, are repaid or are settled | | |
+		  | Other income (expense), net | Fair-value changes in strategic investments and financial instruments, derivatives from a December 2025 acquisition, **interest expense on finance leases**, and FX | | |
+		  | Provision for income taxes | Federal, state, local and foreign taxes. The rate depends on the valuation allowance, non-deductible fair-value changes on derivatives, and the foreign vs. domestic income mix | | |
+		- **Adjusted Operating Income (Loss)**: operating loss excluding (i) stock-based compensation, (ii) **non-cash charitable contributions** and (iii) the Bartz settlement. **Adjusted Operating Margin** is that figure divided by revenue.
+	- **Revenue from customers who break the rules**: the S-1 says revenue includes amounts from customers later found to be using Claude "in violation of our usage policy or commercial terms." That revenue is recognized when the service is provided, before access is restricted or terminated.
+		- Anthropic estimates it at about **5% to 7% of 9M 2026 revenue**, about **\$1.7–2.3B** (memo calculation). It expects the share to fall after stepping up detection and enforcement in **August and September 2026**, but the effect on revenue growth is uncertain.
+	- *Memo's reading*:
+		- **Gross margin isn't on the face of the income statement**: the 85% H1 2026 gross margin in "Financial and Compute Build" comes from Note 8's functional view. The income statement itself shows compute at about 57% of 9M 2026 revenue, the more complete measure of compute cost.
+		- **Channel fees sit in "sales, marketing, and partnerships"**: these are costs of delivering revenue, but they don't reduce gross margin. This is why "Channel-Adjusted Margin" makes the adjustment.
+		- **Donations are a real cost**: donation matching sits in other operating and administrative. Q3 2026 included \$2.0B of non-cash donation-matching charges. Adjusted Operating Income excludes the non-cash part, so the adjusted figures look better than GAAP for that reason too.
+		- **The 5–7% of revenue from rule-breaking customers** is a quality-of-revenue risk not covered elsewhere in this memo. If enforcement works, a few points of revenue growth will come off in coming quarters.
 - ## Compute Advantages: Multi-Chip Fleet and Compute Multipliers
 
 	- **Source**: an excerpt of Anthropic management remarks supplied by the user on Nov 17, 2026 (speaker and venue not given), read against the S-1's "Compute Efficiency" (MD&A) and "Our Approach to Compute" (Business) sections. Related: [[2026-11-10-circuit-anthropic-s1-q3-slowdown-compute-constraint]].
