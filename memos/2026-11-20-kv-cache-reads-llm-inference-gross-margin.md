@@ -72,6 +72,6 @@ file-updated-at:: 2026-11-20
 	- **Advice to agent builders**: measure the cache hit rate and the number of tool calls. Tool-call count matters more than tokens per call.
 
 - ## Related in the repo
-	- **Anthropic's margins**: Anthropic reports **85% gross margin** on serving models, while commentary notes R&D makes fixed costs behave like marginal costs ([[2026-10-26-anthropic-s1-financials-compute-economics]]). This memo explains one mechanism behind the high serving margin.
+	- **Anthropic's margins**: Anthropic reports **85% gross margin** on serving models, while commentary notes R&D makes fixed costs behave like marginal costs ([[2026-10-26-anthropic-s1-notes]]). This memo explains one mechanism behind the high serving margin.
 	- **Decode is limited by memory bandwidth**: [[2026-11-18-gpu-inference-interactivity-vs-throughput-tradeoff]] and [[2026-11-18-speculative-decoding-idle-compute-dedicated-inference]].
 	- **KV cache as a memory market**: [[2026-07-16-weka-kv-cache-nand-inference-memory-podcast]].

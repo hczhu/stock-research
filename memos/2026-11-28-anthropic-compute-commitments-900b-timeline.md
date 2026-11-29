@@ -3,7 +3,7 @@ file-created-at:: 2026-11-28
 file-updated-at:: 2026-11-28
 
 - ## Anthropic's \$900.9B of compute commitments: half before 2031, \$70.7B in the next 12 months
-	- **Source**: Anthropic's S-1, "Our Approach to Compute" section (user-provided text, November 2026). The full analysis sits in [[2026-10-26-anthropic-s1-financials-compute-economics]].
+	- **Source**: Anthropic's S-1, "Our Approach to Compute" section (user-provided text, November 2026). The full analysis sits in [[2026-10-26-anthropic-s1-notes]].
 	- **Thesis**: as of and after September 30, 2026, Anthropic has signed purchase commitments and leases worth about **\$900.9B**, "substantially all" for compute and infrastructure.
 		- **Before 2031**: about **\$451.6B**, half the total.
 		- **The next 12 months**: **\$70.7B**, about 2.8× Anthropic's current annualized compute spend.

@@ -25,7 +25,7 @@ file-updated-at:: 2026-11-18
 	  | **Serving Claude** (Anthropic) | **About \$84B** (MBI) | \$11.6B (Anthropic blended, MBI) | About 7.2× |
 	- **The model premium** (memo calculation): Gemini adds about \$10B a year per GW over renting the same capacity. Claude earns about 2.6× Gemini per GW, which more than offsets Anthropic's 2.2× higher compute cost per GW.
 	- **What the ratios leave out**: compute cost only. They exclude model training, R&D, sales and serving overhead, so they are not margins. MBI's per-GW revenue figures are its own modeling assumptions.
-	- **Cross-check in the repo**: Altimeter puts Anthropic's ARR per GW of inference capacity at about \$67B for Q3 2026E and \$76B for Q4 2026E ([[2026-10-26-anthropic-s1-financials-compute-economics]]), the same range as MBI's \$84B. An H200-class GW rented at SpaceX–Google contract prices earns about \$100B a year ([[2026-06-05-gpu-cluster-rental-unit-economics-spacex-google-anthropic]]), far above MBI's implied \$22B for a rented TPU GW. That reflects different hardware, pricing and power-denominator assumptions.
+	- **Cross-check in the repo**: Altimeter puts Anthropic's ARR per GW of inference capacity at about \$67B for Q3 2026E and \$76B for Q4 2026E ([[2026-10-26-anthropic-s1-notes]]), the same range as MBI's \$84B. An H200-class GW rented at SpaceX–Google contract prices earns about \$100B a year ([[2026-06-05-gpu-cluster-rental-unit-economics-spacex-google-anthropic]]), far above MBI's implied \$22B for a rented TPU GW. That reflects different hardware, pricing and power-denominator assumptions.
 
 - ## Contrast: Nvidia-based AI data center cost per GW
 	- | Source | Total per GW | Chips, systems and networking | Facility (land, power, shell) |
