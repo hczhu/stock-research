@@ -1,6 +1,6 @@
 tags:: [[ai-compute-demand]], [[Anthropic]], [[$ANT]], [[compute]], [[AI-capex]], [[data-center]], [[$AMZN]], [[$GOOGL]], [[$NVDA]], [[$AMD]], [[$AVGO]], [[Trainium]], [[TPU]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-28
-file-updated-at:: 2026-11-28
+file-updated-at:: 2026-11-29
 
 - ## Anthropic's \$900.9B of compute commitments: half before 2031, \$70.7B in the next 12 months
 	- **Source**: Anthropic's S-1, "Our Approach to Compute" section (user-provided text, November 2026). The full analysis sits in [[2026-10-26-anthropic-s1-notes]].
