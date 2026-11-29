@@ -8,18 +8,15 @@ file-updated-at:: 2026-07-18
 - ## 1. What reasoning models are
 	- A "reasoning model" outputs an **intermediate reasoning trace** (a step-by-step working-out) before the final answer. It doesn't "think" like a human — the term is not literal.
 	- vs. a conventional LLM: a reasoning model shows intermediate reasoning, can **self-correct and backtrack**, and is easier to verify/debug (at the cost of more tokens).
-
 - ## 2. Training vs. inference scaling
 	- Two levers improve reasoning performance: **training-time compute scaling** and **inference-time compute scaling**.
 	- **Training (RLVR)**: DeepSeek-R1 popularized **reinforcement learning with verifiable rewards** — a 0/1 reward signal on verifiable domains (math via SymPy/WolframAlpha; code via compilers/unit tests/LeetCode). Reward = `R_accuracy + R_format`; the **intermediate reasoning trace itself is not used** to update the model (DeepSeek found it unhelpful) — only final-answer correctness + format.
 		- **"Aha" moments**: training on output rewards alone was sufficient for models to *learn* to write intermediate reasoning, backtrack, and self-correct.
 		- **Pure RL works**: DeepSeek-R1-Zero applied RLVR directly to the base model with **no SFT** (weaker than R1, but proved RLVR alone teaches reasoning). Full R1 pipeline is multi-stage (cold-start SFT → RL → distillation into smaller Qwen/Llama variants).
 	- **Inference scaling**: reasoning models already spend more tokens at inference. Additional techniques: **self-consistency** (majority vote over multiple samples), **self-refinement** (sequential iterations). DeepSeekMath-V2 stacked extreme inference-scaling on a math reasoning model for SOTA olympiad performance.
-
 - ## 3. Think tokens are cosmetic
 	- `<think>`/`</think>` tags **do not make the model reason** and aren't required for good performance — you could train the same model without them and reach similar benchmarks. The literal strings aren't special either; any delimiters work.
 	- Their only purpose: **mark where the reasoning trace begins/ends** so the pipeline or UI can separate it from the final answer (and optionally hide it). Implemented via a **format reward** during RLVR that encourages wrapping reasoning in the tags.
-
 - ## 4. Reasoning on/off switches
 	- 1st-gen reasoning models (e.g. R1) were **dedicated** — always verbose, even for "what is 1+1?", with no off switch. Later models (Qwen3, etc.) made it **toggleable** — same model behaves as instruction-tuned OR reasoning on demand. ("Thinking mode" and "reasoning mode" are the same thing.)
 	- **Qwen3 mechanism**: tokenizer flag `enable_thinking=True/False`. Setting `False` prefills an **empty `<think></think>` block** at the start of the assistant response so the model proceeds straight to the answer.
@@ -27,7 +24,6 @@ file-updated-at:: 2026-07-18
 		- `/think`: `<think>{reasoning}</think>{answer}`
 		- `/no_think`: `<think></think>{answer}`
 		- `/think` is default (can be omitted); a later general-RL stage reinforces both. The `/think`–`/no_think` flags are a **"soft" switch**; force-adding the empty tags (`enable_thinking=False`) is a **"hard" switch**.
-
 - ## 5. How "reasoning effort" settings work
 	- Effort is a generalization of the on/off toggle to multiple levels. GPT-5.6 exposes ~6 levels (Light → Medium → High → Extra High → Max → Ultra); OpenAI doesn't disclose the implementation.
 	- **Effort ↔ length ↔ accuracy**: evidence from open-weight `gpt-oss` — effort is set via a **system prompt** ("Reasoning: high") inserted by the chat template into the same model's weights. Higher effort → more CoT+answer tokens → higher accuracy (AIME, GPQA). Effort is directly correlated with token usage, which correlates with accuracy — but with **diminishing returns / saturation** (extra reasoning budget becomes uneconomical; visible on the GPT-5.6 Sol cost curve).
@@ -41,7 +37,6 @@ file-updated-at:: 2026-07-18
 	  $$
 	  where low effort → larger per-token cost (shorter traces), high effort → smaller cost (more tokens). Effort conditioning lives in the **Reasoning RL** stage.
 	- **Two orthogonal knobs**: model size (training scaling) and reasoning effort (inference scaling). Their cost/accuracy curves **overlap** — a smaller model at high effort can match a larger model at low effort. Best combo depends on target accuracy/cost/latency. (In the GPT-5.6 Luna/Terra/Sol chart: moving *along* a curve = inference scaling; moving *across* curves = model/training scaling.)
-
 - ## 6. How six flagship open-weight models implement effort
 	- | Model | Effort control | Disclosed training mechanism | Inference control |
 	  | --- | --- | --- | --- |
@@ -53,7 +48,6 @@ file-updated-at:: 2026-07-18
 	  | **Inkling** | Continuous scalar 0.0–1.0 | Effort-conditioned RL with effort-dependent token cost | Effort value in system message |
 	- **Shared framework across all six**: (1) introduce effort modes via SFT + chat template; (2) a **mode-conditioned RL stage** where context windows/length penalties vary with requested effort (DeepSeek V4, Nemotron, Inkling); (3) **robustness under hard budgets** — train on randomly truncated traces (Nemotron), continue from a forcibly stopped span (Qwen3), or alternate budgeted/unconstrained RL (Kimi) so quality survives when reasoning is cut short.
 	- **Kimi Toggle result**: ~25–30% fewer generated tokens with little benchmark change; transfers from math/code RL to GPQA/MMLU-Pro.
-
 - ## 7. Conclusion & outlook
 	- Same effort *labels* can be backed by very different mechanisms (separate specialists, mixed SFT data, mode-conditioned rewards, hard token budgets, or combinations). No clear "best" — reports omit details for controlled comparison, and the right method may differ for an interactive assistant vs. a long-running coding agent.
 	- The **holy grail is automatic effort selection** (like GPT-5's since-removed "Auto" mode — hard to get right).
