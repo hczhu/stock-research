@@ -1,5 +1,5 @@
 file-created-at:: 2026-09-14
-file-updated-at:: 2026-11-17
+file-updated-at:: 2026-11-29
 
 # AGENTS.md
 
@@ -18,6 +18,14 @@ Plain-text research memo repository for personal stock investing. No build syste
 | `earnings/` | Earnings call notes grouped by ticker, one file per company-quarter (e.g. `earnings/MediaTek/MediaTek-2026-Q1.md`) |
 | `theses/` | Long-form investment theses and thesis templates |
 | `principles/` | The owner's own investing philosophy, frameworks, and durable wisdom — first-party, not third-party research. Use as reference/context when answering investment questions; do not treat as source material to re-extract into memos. |
+| `tech-notes/` | Technical and general learning notes (AI/ML, inference, semiconductors, systems, tools, plus occasional non-technical topics), migrated from the retired `learning-notes` repo. See [Tech Notes](#tech-notes). |
+
+### Tech Notes
+
+- File naming: `tech-notes/YYYY-MM-kebab-case-topic.md` (month granularity; use the source material's date or the creation date, whichever is more meaningful).
+- Include a `- **Source**:` line (author, title, venue, date, URL/DOI) when a note is derived from external material, and lead with a `- **One-liner**:` takeaway where it fits.
+- Extract key insights, facts and data points rather than transcribing; prefer structured bullets and tables. No images in agent-written notes.
+- The same Logseq properties, AI model/effort tags, dual-rendering and dollar-sign rules below apply. Image embeds in older notes point at the Logseq vault's shared assets folder (`../../assets/…`), which is outside this repo, so they don't resolve on GitHub.
 
 ## Before Creating a New Memo
 
