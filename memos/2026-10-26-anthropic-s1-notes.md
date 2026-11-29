@@ -322,6 +322,29 @@ file-updated-at:: 2026-11-29
 	- **Anthropic's largest P&L item is a gain for Amazon**: the rise in the value of Amazon's convertible notes drove most of Anthropic's **\$72.4B H1 2026 fair-value loss** (see Cash Flow and Accounting Context above). In the author's framing, Anthropic's largest expense this year is Amazon's gain.
 - ## Demand Quality and Distribution Economics
 
+	- **Revenue by pricing model: consumption vs. subscription** (S-1, user-provided, added 2026-11-29):
+		- **The two models**:
+			- **"Pay-for-intelligence" (consumption)**: Anthropic's primary model. Customers pay for usage, metered in tokens and priced by model.
+			- **Subscriptions**: a fee for a set level of usage and capabilities, generally for 12 months or less.
+			- **Enterprise contracts**: those with minimum spend commitments mostly produce consumption revenue.
+		- | Period | Consumption-based | % of revenue | Subscription-based | % of revenue | Total revenue |
+		  | --- | --- | --- | --- | --- | --- |
+		  | 2023 | \$39M | ~95% ("substantially all") | \$2M | ~5% | \$41M |
+		  | 2024 | **\$288M** | **75%** | **\$98M** | **25%** | \$386M |
+		  | 2025 | **\$3.8B** (\$3,796M) | **83%** | **\$789M** | **17%** | \$4,585M |
+		  | 9M 2025 | \$2,125M | 83% (memo calculation) | \$420M | 17% (memo calculation) | \$2,545M |
+		  | 9M 2026 | **\$26.3B** (\$26,306M) | **79%** | **\$6.9B** (\$6,936M) | **21%** | \$33,242M |
+		- The 2023 and 9M 2025 dollar amounts come from the revenue table in the 424B4. The S-1 attributes the larger dollar increase in consumption revenue to "the growth in customers with \$100,000 or more of revenue on a TTM basis."
+		- **Outlook (S-1)**: "We expect consumption-based revenue to continue to represent the substantial majority of total revenue for the foreseeable future."
+		- *Memo calculations*:
+			- **2025 vs. 2024**: consumption revenue grew about **13.2×** and subscriptions about **8.1×**. That moved the mix toward consumption, from 75% to 83%.
+			- **9M 2026 vs. 9M 2025**: subscriptions grew faster, **+1,551%** vs. **+1,138%** for consumption and +1,206% in total. That moved the mix back toward subscriptions, from 17% to 21%. Consumption still provided about **79%** of the extra revenue.
+			- **Q3 2026 (approximate)**: subscriptions were 20% of H1 2026 revenue (about \$3.26B). On that basis Q3 subscriptions were about **\$3.7B**, or about **22%** of Q3's roughly \$17.0B of revenue. The 20% is rounded, so this is approximate.
+			- **9M 2026 revenue**: the table's total, **\$33.24B**, is slightly above the about \$33.1B used in the concentration calculation below.
+		- *Memo's reading*:
+			- **Subscriptions are catching up**: their faster growth in 2026 fits the spread of subscription apps: Claude Code, plus new products such as Claude Cowork and Claude Design. This is an inference; the S-1 gives no breakdown by app. The S-1 describes subscribers who hit their usage limits moving to a higher tier or buying more usage directly, "a seamless bridge from subscription to incremental pay-for-intelligence revenue."
+			- **Revenue per unit of compute**: SemiAnalysis's estimate that subscriptions use about 40% of serving compute (see "Altimeter's Read" above) implies they earn less per watt than the API. A rising subscription share would hold back revenue per dollar of compute.
+			- **Visibility**: consumption revenue depends on usage, not contracted fees, so most revenue can move with customer activity. This is why remaining performance obligations (below) are small relative to the revenue run-rate.
 	- Remaining performance obligations were **\$10.8B** at June 30, 2026, with approximately **75%** expected to be recognized over the following 12 months. This provides some visibility but remains small relative to the H1 revenue run rate because much consumption is usage-based or cancellable.
 	- No customer represented more than 10% of revenue in the first nine months of 2026, but the top five represented approximately **25%**. Many large customers lack long-term contracts or can reduce usage, so rapid growth does not equal fully contracted durability.
 	- **Customer concentration, nine months to September 30, 2026** (S-1 risk factor, user-provided, added 2026-11-29): "A substantial portion of our revenue is driven by a limited number of customers. While no single customer represented more than 10% of our revenue for the nine months ended September 30, 2026, our top five customers represented approximately 25% of our revenue."
