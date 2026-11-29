@@ -301,6 +301,60 @@ file-updated-at:: 2026-11-29
 	- Anthropic applied to list Class A shares on Nasdaq under **ANT**, but the initial filing leaves the share count, price range, proceeds, and therefore IPO valuation blank.
 	- A single non-economic Class F share held by the seven-co-founder Founder LLC will carry **50.1% of general voting power**. Separately, the Long-Term Benefit Trust's Class T stock generally elects a majority of the authorized board, leaving public Class A investors with economics but limited governance influence.
 
+- ## Capital Structure After the IPO (S-1, added 2026-11-29)
+	- **Source**: the S-1's share table as of September 30, 2026 (user-provided screenshot), plus the S-1's text on Class N stock. The **assumed IPO price is \$74.00 per share**, the midpoint of the range on the cover. The amended filing now fills in the share counts and price range that the initial filing left blank.
+	- **The share classes**:
+		- | Class | Rights |
+		  | --- | --- |
+		  | **Class A** | Publicly offered, voting |
+		  | **Class N** | **Non-voting**. **Converts into Class A when transferred to an unaffiliated third party**. Holds the strategic investors' stakes |
+		  | **Class T** | 1 share, held by the Long-Term Benefit Trust. Elects a board majority |
+		  | **Class F** | 1 share, held by the Founder LLC. 50.1% of general voting power |
+		- Class E is excluded from the S-1's ownership percentages, and the excerpt doesn't describe it.
+	- **How the share count builds up** (shares):
+		- | Step | Class A | Class N | Preferred | Stock options | RSUs |
+		  | --- | --- | --- | --- | --- | --- |
+		  | Historical, September 30, 2026 | 2,168,788,227 | 30,643,060 | 853,394,043 | 1,774,342,693 | 1,127,993,950 |
+		  | Preferred stock conversion | +4,408,097,245 | +4,153,017,914 | (853,394,043) | | |
+		  | Convertible notes conversion | | +276,827,518 | | | |
+		  | RSU settlement | +49,754,965 | | | | (101,333,940) |
+		  | **Class A sold in the IPO** | **+801,351,354** | | | | |
+		  | **Class N concurrent private placement** | | **+351,351,348** | | | |
+		  | **Pro forma total** | **7,427,991,791** | **4,811,839,840** | — | 1,774,342,693 | 1,026,660,010 |
+		  | RSUs granted after September 30 | | | | | +47,041,287 |
+		  | Options, treasury stock method | | | | (69,774,828) | |
+		  | **Rollover notes** (all Amazon) | | **+1,563,617,444** | | | |
+		  | Acquisition issuances and holdbacks | +2,152,153 | +848,882 | | | |
+		  | Donation matching issuance and vested matching obligation | | +581,433,147 | | | |
+		  | **Initial Public Benefit Issuance** | | **+846,840,960** | | | |
+		  | **Total after additional adjustments** | **7,430,143,944** | **7,804,580,273** | — | 1,704,567,865 | 1,073,701,297 |
+		- **Options**: they carry a weighted-average exercise price of **\$2.91**. Under the treasury stock method, about \$5.2B of exercise proceeds buys back about 69.8M shares at \$74.
+		- **Class N per the S-1 text**: **5,307,329,452** Class N shares are outstanding immediately before the offering, after preferred conversion, notes conversion and the Initial Public Benefit Issuance. That is **44.5%** of outstanding capital stock before the offering and **43.2%** after the IPO and private placement, excluding Class T, F and E.
+			- *Memo calculation*: 30.6M + 4,153.0M + 276.8M + 846.8M = 5,307.3M. Both percentages reproduce: 5,307.3M of 11,934.0M total before, and 5,658.7M of 13,086.7M after.
+	- ### Amazon and Alphabet (Google) stakes
+		- **Both above 5%**: after the preferred and notes conversions, Amazon and Google each hold **more than 5%** of outstanding capital stock, all as **non-voting Class N**.
+		- **Amazon** may receive **1,563,617,444 more Class N shares** when its remaining convertible notes convert. They "cannot convert immediately prior to the completion of this offering without exceeding the applicable ownership cap."
+		- | Holder | Class N shares before the IPO | % of outstanding before (memo calculation) | Class N shares after the IPO and private placement | **% of outstanding after** (memo calculation) | Value at \$74 (memo calculation) |
+		  | --- | --- | --- | --- | --- | --- |
+		  | **Amazon** | 1,920,511,218 | **16.1%** | 1,920,511,218 | **14.7%** | About **\$142.1B** |
+		  | **Alphabet (Google)** | 1,654,463,134 | **13.9%** | 1,789,598,269 | **13.7%** | About **\$132.4B** |
+		  | **Combined** | 3,574,974,352 | 30.0% | 3,710,109,487 | **28.4%** | About \$274.5B |
+		  | Amazon including rollover notes | | | 3,484,128,662 | **23.8%** (if outstanding shares rise by the same 1.56B) | About **\$257.8B** |
+		- **Denominators** (memo calculation): outstanding capital stock excluding Class T, F and E is about **11.93B shares before** and about **13.09B after** the IPO and private placement.
+		- **Other share-count bases** (memo calculation):
+			- On the S-1's "total after additional adjustments" basis (7.43B Class A + 7.80B Class N = **15.23B shares**), Amazon with rollover notes holds about **22.9%** and Google about **11.7%**.
+			- Fully diluted, adding options (net) and RSUs (**18.01B shares**), Amazon is about **19.3%** and Google about **9.9%**.
+		- **Google's private-placement purchase**: Google's Class N count rises by **135,135,135 shares** in the concurrent private placement. At \$74 that is **\$10.0B** (memo calculation), matching the option to buy another \$10B at the IPO price noted under "Four Ways the Hyperscalers Make Money from Anthropic." The other **216,216,213** private-placement shares (about **\$16.0B**) go to buyers the excerpt doesn't name.
+	- ### Offering size and valuation at the midpoint (memo calculations)
+		- **IPO proceeds**: 801,351,354 Class A shares × \$74 is about **\$59.3B gross** to Anthropic. The private placement adds about **\$26.0B**. Together that is about **\$85.3B** of new capital before fees.
+		- **Market value at \$74**: about **\$0.97T** on the 13.09B shares outstanding after the IPO. About **\$1.13T** on the 15.23B-share adjusted basis. About **\$1.33T** fully diluted (18.01B shares).
+		- **Run-rate multiple**: against Q3 2026 revenue annualized (about \$67B), the market value is about **14–20×**.
+	- ### Memo's reading
+		- **Economic weight without votes**: Amazon and Alphabet together hold about **28%** of post-IPO outstanding stock, about **36%** if Amazon's rollover notes convert (counting them in the share base). All of it is non-voting Class N, while voting control sits with the Founder LLC (Class F) and the LTBT (Class T).
+		- **A future overhang**: Class N converts into voting Class A when transferred to an unaffiliated third party. Any sale by Amazon or Google would add both free float and votes. The S-1 says these shares "could also become significant to the voting power of our Class A common stock following any such transfer." Lock-up and "Shares Eligible for Future Sale" terms will matter for the float.
+		- **Amazon's cap**: Amazon's 14.7% post-IPO stake sits just under the 15% level, consistent with a cap near Google's **14.99%**. The S-1 excerpt only says "the applicable ownership cap." The 1.56B rollover shares can convert only as Amazon's percentage falls, for example as the share count grows.
+		- **Dilution still to come**: beyond the IPO, the S-1 flags further Class N issuance from **Public Benefit Issuances**, future NPA drawdowns and conversions (including the Infrastructure Partner 2026 NPA tied to the Broadcom lease), and other contractual rights. The 847M-share Initial Public Benefit Issuance alone is about **6.5%** of post-IPO outstanding stock.
+
 - ## Anthropic's Definition of "Powerful AI" (S-1, added 2026-11-28)
 	- **Source**: the S-1 text supplied by the user. Anthropic says it believes "Powerful AI," "a highly capable and impactful form of frontier intelligence," "will become widely available **within a few years**."
 	- **Five defining capabilities**:
