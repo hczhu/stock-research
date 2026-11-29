@@ -74,6 +74,43 @@ file-updated-at:: 2026-11-29
 	  | **3. Compute multipliers** | Example: if a model needs 100 units of compute, a **4× multiplier** lets Anthropic train the same model with 25 units, or use all 100 to train a model that would have needed 400. Multipliers "build on each other... They stack," so they are hard to replicate. Management expects discovery to accelerate as it approaches **recursive self-improvement**, with Claude eventually finding multipliers "entirely by itself" | The S-1 defines compute multipliers as "algorithmic and methodological improvements in training and inference that increase the effective output of a given amount of compute." It calls their accelerating pace a direct expression of "closing the loop," and says Claude "has helped write and iterate on compute multipliers that are central to efficient inference" |
 	- **Financial evidence the S-1 cites**: revenue grew **1,368%** YoY in Q2 2026 while compute and infrastructure expenses grew **300%**. In the H1 table above, compute intensity fell from 201% to 55% of revenue.
 	- **Not quantified**: the remarks and the S-1 give no count or size of Anthropic's compute multipliers, no split of workloads or capacity by chip family, and no AMD capacity figure. The 4× example is illustrative, and recursive self-improvement is management's expectation, not a disclosed result.
+	- ### Revenue per dollar of compute (S-1 chart, added 2026-11-29)
+		- **Source**: the S-1 chart "Significant increase in revenue per dollar of compute" and the text around it (user-provided screenshot). Figures from the final prospectus are cited separately ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), filed November 19, 2026).
+		- **The multi-chip paragraph**: it matches the S-1 language already quoted in the table above: four chip families, a proprietary orchestration layer, "difficult to replicate at scale," and onboarding new chips "in a fraction of the time this once required."
+		- **Chart data** (\$B; revenue / compute as labeled on the chart):
+			- | Quarter | In-period revenue | Compute and infrastructure expenses | Revenue / compute | Compute as % of revenue (memo calculation) | Revenue QoQ (memo calculation) | Compute QoQ (memo calculation) |
+			  | --- | --- | --- | --- | --- | --- | --- |
+			  | Q1 2025 | \$0.4 | \$0.9 | **0.40×** | 251% (S-1; \$944M of compute) | | |
+			  | Q2 2025 | \$0.8 | \$1.4 | **0.57×** | 175% | +100% | +56% |
+			  | Q3 2025 | \$1.4 | \$2.0 | **0.68×** | 143% | +75% | +43% |
+			  | Q4 2025 | \$2.0 | \$2.9 | **0.69×** | 145% | +43% | +45% |
+			  | Q1 2026 | \$4.7 | \$3.4 | **1.40×** | 72% | +135% | +17% |
+			  | Q2 2026 | \$11.6 | \$5.6 | **2.08×** | 48% (S-1) | +147% | +65% |
+			  | Q3 2026 | **\$17.0** | **\$9.9** | **1.72×** | 58% (S-1) | +47% | **+77%** |
+			- **Headline**: "**4.3× compute efficiency gain since Q1'25**" (1.72 ÷ 0.40).
+			- **Year over year, Q3 2026**: revenue **+1,127%**, compute and infrastructure expenses **+382%** (S-1). Revenue grew about 2.9× as fast as compute.
+			- **Nine months**: the bars sum to about \$33.3B of revenue and \$18.9B of compute for 9M 2026, consistent with the S-1's \$33.2B and the \$18.8B used elsewhere in this memo (memo calculation; rounding).
+		- **Why Q3 fell** (S-1): "underlying compute efficiency improvements were partially offset by the delivery of additional compute, including **\$5.0 billion of compute under short-term commitments**, which currently costs significantly more than comparable compute procured under our multi-year commitments. This reduced revenue per dollar of compute compared to the preceding quarter."
+			- **Other effects disclosed in the 424B4**:
+				- **Operating income**: an operating **loss of \$567M** in Q3, after **income of \$974M** in Q2. The S-1 attributes the swing to the \$5.0B of short-term compute and \$2.0B of non-cash donation-matching charges.
+				- **Adjusted operating margin**: down from **19% to 15%**, "primarily driven by" the short-term compute. Adjusted operating income still rose, from \$2.2B to \$2.5B.
+				- **Nine months**: **\$6.5B** of short-term compute in 9M 2026, so about **\$1.5B** came in H1 (memo calculation).
+				- **Outlook**: Anthropic expects its use of short-term compute "to continue to increase in the near term," compressing operating margins.
+			- *Memo calculations*:
+				- **Share of Q3 compute**: the \$5.0B was about **51%** of Q3's \$9.9B compute expense, and about \$20B annualized.
+				- **Without it**: revenue per dollar of the other \$4.9B of compute would be about **3.5×**. That overstates the efficiency, because some of Q3's revenue was served on the short-term capacity.
+				- **Marginal return**: each extra dollar of compute brought about **\$5.40** of extra revenue in Q1 2026 and \$3.14 in Q2. In Q3 it brought only \$1.26.
+		- **Who supplied the \$5.0B of short-term compute?** The S-1 and 424B4 **don't name the counterparty**. SpaceXAI is the most likely main supplier, but this is the memo's inference:
+			- | Evidence | Fit with SpaceXAI |
+			  | --- | --- |
+			  | **The S-1's definition** of short-term commitments: "cancelable without penalty within one year or amounts under agreements with a remaining contractual term of one year or less" | The SpaceXAI Arrangements' non-cancelable periods end in **January and March 2027**. After that, either party can cancel on **90 days' notice**. As of September 30, 2026, they could be ended within a year, so they fit the definition. Every other named arrangement is a multi-year, non-cancelable or acceptance-triggered commitment: Amazon, Google, Microsoft, Broadcom, Nscale, Lambda and AMD |
+			  | **Timing** | Signed and amended **between May and October 2026**, with capacity ramping until full delivery in **December 2026** ("different fees during capacity ramping periods"). The short-term spend went from about \$1.5B in H1 to \$5.0B in Q3 |
+			  | **Scale** | Full run-rate is about **\$3.1B a month**, or \$9.3B a quarter. The June Colossus deal was reported at about \$1.25B a month ([[2026-06-05-gpu-cluster-rental-unit-economics-spacex-google-anthropic]]). \$5.0B in Q3 is about \$1.7B a month, which fits a ramp between those two (memo calculation) |
+			  | **Price** | "Costs significantly more" than multi-year compute. SpaceX deliberately rents at **spot-like rates**, and its Blackwell spot price was about \$15/GPU-hour before the recent cut to \$10–12 ([[2026-11-25-spacex-blackwell-spot-price-cut-gpu-rental-cooldown]]) |
+			- **Not proven**:
+				- **Other suppliers**: some of the \$5.0B could come from other cloud providers or neoclouds on contracts of a year or less. The S-1 lists "Microsoft, SpaceXAI, Nscale, Lambda, and other cloud providers" as sources of capacity.
+				- **No breakdown**: the filing gives no split of short-term spend by vendor.
+			- **Amounts disclosed (424B4)**: minimum payments under short-term contracts were about **\$17.4B** as of September 30, 2026. Short-term agreements signed after that date add about **\$6.6B**. If SpaceXAI is the bulk of it, much of the "up to \$120.5B" headline is **not** in the \$900.9B; only its minimum payments would be. That would also make it the capacity Anthropic plans to "backfill" with cheaper long-term compute as Anthropic Direct comes online.
 - ## Altimeter's Read: Revenue per Gigawatt and Where the Compute Goes
 
 	- **Source**: two Altimeter presentation slides (pages 15 and 17), photographed and supplied by the user on Nov 17, 2026. The event and presenter weren't given. The footnotes are only partly legible. The slide footnote discloses that Altimeter-managed funds hold positions in Anthropic.
@@ -137,6 +174,7 @@ file-updated-at:: 2026-11-29
 	- **Estimated total**: Approximately **\$855B**, derived by summing disclosed or identified commitment categories. The figure is not locked in stone: categories may overlap, some obligations arise only when capacity or equipment is accepted, and the SpaceXAI component is cancelable.
 	- **What the public filing actually says**: Most compute is procured under multi-year commitments signed well before deployment, and some contracts require payment regardless of utilization. The S-1 leaves the aggregate commitment amounts blank, while stating that a portion runs through 2030 and substantially all of the remainder runs from 2031 through 2045. The \$855B figure is therefore a reconstruction around redacted totals, not a reported contractual-obligations subtotal.
 		- **Update (2026-11-28)**: the filing now discloses **\$900.9B** of total commitments. \$451.6B is due before 2031 and \$70.7B in the 12 months after September 30, 2026. See "Compute Strategy and Disclosed Commitments" above.
+		- **Composition (424B4, added 2026-11-29)**: the contractual obligations table (**\$320.0B**; \$313.8B of it purchase commitments) + short-term commitments (**\$17.4B**) + leases not yet commenced (**\$451.2B**, mostly starting 2026–2028, about 10-year average term) + commitments signed after September 30 (**\$105.7B**) + short-term agreements signed after September 30 (**\$6.6B**) = **\$900.9B**. About **\$186.2B** is subject to termination rights or contingent conditions. The total excludes arrangements with no fixed dollar amount, estimated at another **\$150–175B**. The \$21.0B short-term and \$120.5B SpaceXAI rows above come from the earlier reconstruction and don't map directly onto these categories.
 	- | Counterparty or category | Estimated commitment | Contract character and timing |
 	  | --- | --- | --- |
 	  | AWS, Google, and Microsoft cloud spend | **\$269.4B**: Amazon \$110.0B, Google \$114.5B, Microsoft \$44.9B | Non-cancelable minimum cloud spend, paid "regardless of actual usage" |
