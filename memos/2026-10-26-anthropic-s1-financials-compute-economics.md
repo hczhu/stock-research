@@ -167,9 +167,30 @@ file-updated-at:: 2026-11-29
 		  | **Google Cloud** | Gemini Enterprise Agent Platform | **\$114.5B** | TPUs | Up to 14.99% ownership, plus an option to buy another \$10B of stock at the IPO price |
 		  | **Microsoft Azure** | Microsoft Foundry | **\$44.9B** | Not specified here | Not given in this memo |
 		- **The channel's economics**:
-			- **Share of revenue**: CSP marketplaces generated **48% of H1 2026 revenue**, up from 11% in 2023, 32% in 2024 and 47% in 2025.
+			- **Share of revenue** (S-1, added 2026-11-29):
+				- | Period | CSP marketplace share of total revenue | Implied marketplace revenue (memo calculation) |
+				  | --- | --- | --- |
+				  | FY2023 | About **11%** | |
+				  | FY2024 | About **32%** | |
+				  | FY2025 | About **47%** | |
+				  | H1 2026 | 48% (earlier filing) | About \$7.8B |
+				  | **9M 2026** | About **44%** | About **\$14.6B** of about \$33.1B |
+				- *Memo calculation*: 9M marketplace revenue of about \$14.6B minus H1's about \$7.8B leaves about **\$6.7B in Q3**. That is about **40% of Q3 revenue** (\$16.8B), so the marketplace share **fell in Q3** after peaking around 48% in H1. Direct sales grew faster than the cloud channel in Q3.
 			- **Fees**: about **35% of marketplace revenue** in 2026, up from about 16% in 2025. They are booked in sales and marketing, not cost of revenue.
 			- **Revenue is reported gross**, because Anthropic holds the customer contract and sets the price. See "Channel-Adjusted Margin" and "Four Ways the Hyperscalers Make Money from Anthropic."
+		- **Receivables and collection** (S-1, added 2026-11-29):
+			- | As of | CSP marketplace share of net accounts receivable |
+			  | --- | --- |
+			  | December 31, 2024 | **42%** |
+			  | December 31, 2025 | **60%** |
+			  | September 30, 2026 | **52%** |
+			- **How collection works**: the platforms **bill end customers, collect payments on Anthropic's behalf, and remit the amounts net of platform and other fees**.
+			- *Memo's reading*:
+				- **Slower collection through the clouds**: the marketplace share of receivables (52%) runs above its share of revenue (44% for 9M 2026, about 40% in Q3). Cash from cloud-channel sales therefore arrives more slowly than direct sales, adding a remittance lag.
+				- **Concentrated credit exposure**: more than half of Anthropic's receivables sit with three large counterparties (Amazon, Google, Microsoft). That is low credit risk but high concentration.
+				- **The trend is improving**: the receivables share fell from 60% to 52% as direct sales grew.
+		- **Contracts survive the channel** (S-1): in these arrangements Anthropic "generally maintain[s] **separate contractual arrangements with end customers** governing access to, and pricing for, our models, **independent of the applicable platform**." Changing or ending a distribution relationship "**would not independently eliminate those contractual relationships**."
+			- *Memo's reading*: this is the legal basis for "direct contractual relationships" and gross revenue reporting. If a cloud relationship ended, Anthropic would keep the customer contracts and could move billing to another cloud or direct. That reduces, but doesn't remove, the platform risk of having about 40–48% of revenue flow through the clouds.
 	- **Memo's reading**:
 		- **The direct contract is the key term**: Anthropic, not the cloud, owns the customer relationship and the price. That is why it can book marketplace sales gross and why, per the S-1, compute-efficiency gains flow to Anthropic. When serving costs fall, Anthropic captures the margin; the CSP's fee doesn't automatically take it.
 		- **The trade-off is the fee**: the CSP fee rose from about 16% to about 35% of marketplace revenue as the channel grew to nearly half of revenue. "Commercial alignment" has a rising price, and it sits below gross margin, so the 85% reported gross margin overstates channel-adjusted economics.
