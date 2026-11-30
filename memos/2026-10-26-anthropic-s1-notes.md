@@ -94,11 +94,24 @@ file-updated-at:: 2026-11-29
 		  | 9M 2025 | \$2,545M | \$1,796M | 29.4% | \$3,594M | \$530M | \$349M | \$1,500M | \$7,769M |
 		  | **9M 2026** | **\$33,242M** | **\$4,812M** | **85.5%** | **\$19,240M** (57.9% of revenue) | \$6,619M (19.9%) | \$3,831M (11.5%) | — | \$34,502M |
 		  | Q3 2026 (memo calculation: 9M − H1) | About \$16,956M | About \$2,432M | **About 85.7%** | | | | | |
-		- **What each functional line contains (Note 8)**:
-			- **Cost of revenue**: "substantially all" compute and infrastructure for **customer-serving** workloads, plus some personnel and allocated overhead.
-			- **R&D**: compute for **model development, research and internal usage**, plus personnel, software and overhead.
-			- **Sales and marketing**: **channel-partner costs**, marketing and advertising, personnel, and **compute for free access** to Claude.
-			- **G&A**: the **donation matching obligation**, personnel, facilities, overhead, legal fees and non-income taxes.
+		- **Functional line item definitions** (Note 8 footnotes, user-provided screenshot, added 2026-11-30):
+			- | Functional line | Note 8 definition (S-1) | Main parts of the by-type lines it draws on (memo's mapping) | 9M 2026 | Share of total opex (memo calculation) | YoY vs. 9M 2025 (memo calculation) |
+			  | --- | --- | --- | --- | --- | --- |
+			  | **Cost of revenue** | "Substantially all of cost of revenue consists of **compute and infrastructure costs associated with customer-serving workloads**. Additionally, cost of revenue includes certain personnel-related costs, and allocated overhead costs." | Compute and infrastructure (serving share); a little Personnel and overhead | **\$4,812M** | 13.9% | +168% |
+			  | **Research and development** | "Primarily consist of **compute and infrastructure costs associated with model development, research, and internal usage workloads**, personnel-related costs, software expenses, and allocated overhead costs." | Compute and infrastructure (training, research, internal Claude use); Personnel (researchers and engineers); Other operating and administrative (likely data-quality and evaluation vendors, software) | **\$19,240M** | **55.8%** | +435% |
+			  | **Sales and marketing** | "Primarily consist of **channel partner costs**, marketing and advertising, personnel-related costs, **compute and infrastructure costs associated with providing free access** to the Company's intelligence service, and allocated overhead costs." | Sales, marketing and partnerships (all of it); Compute and infrastructure (free tier); Personnel (go-to-market staff) | **\$6,619M** | 19.2% | +1,149% |
+			  | **General and administrative** | "Primarily consist of the Company's **donation matching obligation**, personnel-related costs, facility costs, allocated overhead costs, legal fees, and non-income-based taxes." | Other operating and administrative (donations, facilities, legal, taxes); Personnel (G&A staff) | **\$3,831M** | 11.1% | +998% |
+			  | **Bartz settlement** | The 2025 charge to settle the Bartz copyright litigation | Bartz settlement | **—** (2025: \$1,500M) | — | — |
+			  | **Total operating expenses** | Same total under both presentations | | **\$34,502M** | 100% | +344% |
+			- *Memo calculations: what the two presentations together reveal (9M 2026)*:
+				- **Compute outside cost of revenue**: compute and infrastructure is \$18,808M, and cost of revenue is at most \$4,812M. So **at least about \$14.0B**, about 42% of revenue, sits in R&D and sales and marketing as training, research, internal-use and free-tier compute.
+				- **R&D beyond compute**: R&D is \$19,240M, and at most about \$14B of it is compute. So roughly **\$5B or more** is personnel, software, data vendors and overhead. The rest of R&D is compute.
+				- **Sales and marketing beyond channel fees**: functional S&M (\$6,619M) is about **\$1.1B** more than the by-type "sales, marketing, and partnerships" line (\$5,529M). The difference is go-to-market personnel, free-access compute and overhead. With at least \$4.8B of channel fees, everything else in S&M is **at most about \$1.8B**.
+				- **G&A vs. other operating and administrative**: G&A (\$3,831M) is about **\$1.5B less** than the by-type line (\$5,302M), even though G&A also includes G&A staff. So a meaningful part of the by-type line, likely data-quality and evaluation vendors and IT and software, is classified as **R&D** (and possibly cost of revenue) in Note 8.
+			- *Memo's reading*:
+				- **R&D is mostly compute**: at 55.8% of operating expenses and 57.9% of revenue, R&D is Anthropic's largest cost. Most of it is training and research compute, not salaries. This supports the "fixed costs behave like marginal costs" point in the commentary above.
+				- **S&M is mostly channel fees**: at least about 73% of functional S&M is payments to cloud marketplaces and other channel partners. Anthropic's own go-to-market spend (marketing, sales staff, free tier) is small for a company with \$33B of 9M revenue.
+				- **The functional view is the one comparable to other companies**: cost of revenue, R&D, S&M and G&A line up with how most software and internet companies report. The by-type view is what Anthropic uses to manage compute as one pool.
 		- *Memo calculations*:
 			- **Non-serving compute**: of 9M 2026 compute and infrastructure of \$18,808M, at most \$4,812M is in cost of revenue. At least about **\$14.0B** of compute sits in R&D and sales and marketing.
 			- **After channel fees**: subtracting at least \$4.8B of channel-partner fees, which sit in sales and marketing, leaves a 9M 2026 margin of **at most about 71%**.
