@@ -16,7 +16,6 @@ file-updated-at:: 2026-11-29
 	  | H1 2025 | **\$1.163B** | **\$1.019B; 12.4% margin** | **\$1.850B R&D; ~\$1.26B compute** | **\$2.334B; 201% of revenue** |
 	  | H1 2026 | **\$16.286B** | **\$2.380B; 85.4% margin** | **\$9.741B R&D; ~\$6.25B compute** | **\$8.945B; 55% of revenue** |
 	- **The operating leverage is real**: H1 revenue increased approximately **14x**, or **1,300%**, year over year while total compute expense increased **3.8x**, or approximately **283%**. Compute intensity fell from 201% to 55% of revenue and cost of revenue fell from 88% to 15%.
-	- **Reported gross margin is not the full AI-lab margin**: Anthropic puts customer-serving compute in cost of revenue, but model development, research, and internal Claude usage in R&D; free-access compute sits in sales and marketing. On the screenshot's estimate, H1 2026 R&D compute consumed about 38% of revenue, leaving roughly **45% of revenue after all compute**, versus the reported 85% gross margin.
 	- **The R&D-compute estimate is directional**: Anthropic says it operates committed compute as one shared resource and plans and assesses it on a total basis rather than by workload. The screenshot estimates R&D compute as a residual after customer-serving and assumed free-access compute; the filing does not disclose a precise workload split.
 	- **Timing can make margins volatile**: Anthropic generally contracts compute **12–18 months before availability**. The expense is recognized when capacity becomes available and is largely fixed in the near term, so margins depend on whether revenue ramps quickly enough to absorb each new block of capacity.
 - ## Channel-Adjusted Margin and the Frontier R&D Race
@@ -115,7 +114,7 @@ file-updated-at:: 2026-11-29
 		- *Memo calculations*:
 			- **Non-serving compute**: of 9M 2026 compute and infrastructure of \$18,808M, at most \$4,812M is in cost of revenue. At least about **\$14.0B** of compute sits in R&D and sales and marketing.
 			- **After channel fees**: subtracting at least \$4.8B of channel-partner fees, which sit in sales and marketing, leaves a 9M 2026 margin of **at most about 71%**.
-			- **After all compute**: revenue less total compute and infrastructure is **about 43%** of 9M 2026 revenue, compared with about 45% for H1 in "Financial and Compute Build."
+			- **After all compute**: revenue less total compute and infrastructure is **about 43%** of 9M 2026 revenue, compared with about 45% in H1 2026 (total compute was 55% of revenue in "Financial and Compute Build").
 		- *Memo's reading*:
 			- **Gross margin depends on an allocation**: Anthropic runs compute as one shared pool, planned and assessed "on a total basis rather than by individual workload." The split between serving compute (cost of revenue) and research compute (R&D) is therefore management's allocation, not a separately contracted cost. The 85% is real under that allocation but is not comparable to a software company's gross margin.
 			- **Two leaks below gross profit**: revenue is recorded before marketplace fees, and free-tier compute is in sales and marketing. Both push costs of delivering revenue below the gross profit line.
