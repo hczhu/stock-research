@@ -394,6 +394,8 @@ file-updated-at:: 2026-11-29
 - ## Relationship with the Cloud Providers (S-1, added 2026-11-28)
 	- **What the S-1 says**:
 		- **Availability**: Claude is available on **all three major clouds**: AWS, Google Cloud (GCP) and Microsoft Azure.
+			- **Why it matters to customers** (S-1 "Cloud Partnerships", user-provided, added 2026-11-30): enterprises can deploy Claude "within the **infrastructure, security perimeters, and commitment structures they already operate**."
+		- **The CSPs' sales forces** (S-1 "Cloud Partnerships", added 2026-11-30): the CSPs "extend our reach through their **large combined field teams** that are empowered to sell our platform and applications." Anthropic says this speeds adoption "at a scale we believe would be difficult for any single organization to directly replicate."
 		- **Joint go-to-market**: Anthropic runs a **joint go-to-market approach** with these cloud service providers (CSPs). It "establish[es] **direct contractual relationships with our customers** while **paying a fee to each CSP**."
 		- **Anthropic's stated benefits**: the structure lets it:
 			- **Foster stronger commercial alignment** with the CSPs.
@@ -403,9 +405,9 @@ file-updated-at:: 2026-11-29
 	- **Each cloud plays several roles** (pulled together from data elsewhere in this memo):
 		- | CSP | Sales channel for Claude | Minimum cloud commitment | Chips Anthropic uses | Equity link |
 		  | --- | --- | --- | --- | --- |
-		  | **AWS** | Amazon Bedrock | **\$110.0B** | Trainium | Convertible notes: \$6.2B principal carried at \$108.6B fair value at June 30 |
-		  | **Google Cloud** | Gemini Enterprise Agent Platform | **\$114.5B** | TPUs | Up to 14.99% ownership, plus an option to buy another \$10B of stock at the IPO price |
-		  | **Microsoft Azure** | Microsoft Foundry | **\$44.9B** | Not specified here | Not given in this memo |
+		  | **AWS** | Amazon Bedrock | **\$110.0B** (May 2026–Apr 2036) | Trainium | Convertible notes: \$6.2B principal carried at \$108.6B fair value at June 30 |
+		  | **Google Cloud** | Gemini Enterprise Agent Platform | **~\$121.3B** (Apr 2026–Jul 2033; earlier filing \$114.5B), plus an estimated \$125–150B of additional TPU compute | TPUs | Up to 14.99% ownership, plus an option to buy another \$10B of stock at the IPO price |
+		  | **Microsoft Azure** | Microsoft Foundry | **\$47.2–49.2B** (Nov 2026–Jun 2033; earlier filing \$44.9B) | Not specified here | Not given in this memo |
 		- **The channel's economics**:
 			- **Share of revenue** (S-1, added 2026-11-29):
 				- | Period | CSP marketplace share of total revenue | Implied marketplace revenue (memo calculation) |
@@ -441,6 +443,10 @@ file-updated-at:: 2026-11-29
 		- **Contracts survive the channel** (S-1): in these arrangements Anthropic "generally maintain[s] **separate contractual arrangements with end customers** governing access to, and pricing for, our models, **independent of the applicable platform**." Changing or ending a distribution relationship "**would not independently eliminate those contractual relationships**."
 			- *Memo's reading*: this is the legal basis for "direct contractual relationships" and gross revenue reporting. If a cloud relationship ended, Anthropic would keep the customer contracts and could move billing to another cloud or direct. That reduces, but doesn't remove, the platform risk of having about 40–48% of revenue flow through the clouds.
 	- **Memo's reading**:
+		- **The cloud channel is mainly about distribution and procurement** (added 2026-11-30):
+			- **Existing commitments**: "commitment structures they already operate" most likely means customers' **committed cloud spend**. Buying Claude through a marketplace can count toward a customer's existing AWS, Google or Azure commitment, so there's no new budget or vendor approval.
+			- **Data and security**: workloads stay inside the customer's cloud security perimeter. A former AWS Bedrock seller says data residency is "why lots of customers buy Claude through Amazon instead of direct from Anthropic," and that enterprises choose a platform by "where is my data now?" ([[2026-11-04-expert-call-aws-bedrock-sales-motion-anthropic-economics]]).
+			- **Borrowed sales force**: the CSP field teams act as an outsourced enterprise sales force. That explains why Anthropic's own sales spend is small (see "Financial Line Item Definitions": at least ~73% of sales and marketing is channel fees). The fee, about 35% of marketplace revenue, is in effect Anthropic's cost of distribution.
 		- **The direct contract is the key term**: Anthropic, not the cloud, owns the customer relationship and the price. That is why it can book marketplace sales gross and why, per the S-1, compute-efficiency gains flow to Anthropic. When serving costs fall, Anthropic captures the margin; the CSP's fee doesn't automatically take it.
 		- **The trade-off is the fee**: the CSP fee rose from about 16% to about 35% of marketplace revenue as the channel grew to nearly half of revenue. "Commercial alignment" has a rising price, and it sits below gross margin, so the 85% reported gross margin overstates channel-adjusted economics.
 		- **Avoiding channel conflict matters because the CSPs are also rivals**: Google sells Gemini, and AWS and Microsoft have their own models and agent platforms. Selling through all three, with Anthropic holding the contracts, keeps Claude neutral across clouds and stops any one CSP from controlling access to its customers.
