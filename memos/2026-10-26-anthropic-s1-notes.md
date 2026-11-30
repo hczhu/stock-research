@@ -524,12 +524,20 @@ file-updated-at:: 2026-11-29
 	- **Expansion headroom and go-to-market** (user-provided, Nov 19, 2026, including Q3 2026 figures):
 		- **Agents drive consumption**: Claude Code shows how fast spending grows once agents take over more of a developer's work. The **top 5% of enterprise Claude Code users spent 20× the average**.
 		- **Repeating the playbook beyond coding**: first-party apps and industry-specific offerings let Anthropic extend the same agent-led consumption model across other enterprise functions. The platform also offers tools for customers and partners to build their own agents.
+		- **Large-enterprise reach: breadth** (S-1, added 2026-11-30): "As of September 30, 2026, our customers with \$100,000 or more of revenue on a TTM basis included **every company in the Fortune 10**, **over 50% of the Fortune 500**, and **over 30% of the Global 2000**."
+			- | Group | Share that are \$100K+ TTM customers | Implied number of companies (memo calculation) |
+			  | --- | --- | --- |
+			  | **Fortune 10** | **100%** | 10 |
+			  | Fortune 500 | **Over 50%** | **Over 250** |
+			  | Global 2000 | **Over 30%** | **Over 600** |
+			- *Memo calculation*: Anthropic had **more than 11,900** customers at \$100K+ TTM as of September 30, 2026 (424B4). The Fortune 500 names are only about **2%** of them, so most large accounts sit outside the largest corporations.
+			- *Memo's reading*: **breadth is high at the very top** (every Fortune 10 company), but **depth is low** (next bullet). Spend per account is under 0.1% of expenses for the average Fortune 500 customer. Expansion within existing accounts, not new logos, is the main lever among the largest companies.
 		- **Penetration of large customers is low** (confirmed in the S-1, added 2026-11-29):
 			- | Customer group | Anthropic revenue as a share of the customer's total expenses, Q3 2026 |
 			  | --- | --- |
 			  | Fortune 500 customers with \$100K+ of TTM revenue, average | **Less than 0.1%** |
 			  | Top 10 Fortune 500 customers, average | **Less than 1%**, "**over eight times** the average" of the group above |
-			- **Context (S-1)**: as of September 30, 2026, **over 50% of the Fortune 500** and **over 30% of the Global 2000** were customers with \$100,000 or more of TTM revenue. The S-1 calls its top 10 Fortune 500 customers "further along in their adoption of AI." It says the gap "reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude."
+			- **Context (S-1)**: as of September 30, 2026, **every Fortune 10 company**, **over 50% of the Fortune 500** and **over 30% of the Global 2000** were customers with \$100,000 or more of TTM revenue. The S-1 calls its top 10 Fortune 500 customers "further along in their adoption of AI." It says the gap "reflects the substantial runway we have to deepen adoption, both within our largest customers and within customers earlier in their adoption of Claude."
 			- *Memo calculation*: both figures are upper bounds, so the 8× ratio is the firmer number. If the Fortune 500 average is close to 0.1%, the top 10 are at about 0.8% or more of total expenses. Raising the average Fortune 500 customer to the top-10 level would mean about **8× more revenue** from that group, other things equal.
 		- **Distribution**: Anthropic reaches customers through joint go-to-market partnerships with the top three clouds while keeping direct customer relationships. This is the channel behind the 48% of H1 revenue from cloud marketplaces above.
 		- **Lower cost per task**: the latest Opus release cut customers' **cost per task by about 40% while preserving Anthropic's margins**. The source says this could unlock more adoption in Q4 2026.
