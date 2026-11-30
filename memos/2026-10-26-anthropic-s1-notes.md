@@ -461,6 +461,28 @@ file-updated-at:: 2026-11-29
 	  | **3. Distribution fee** | Anthropic books marketplace revenue gross and pays the cloud a fee, recorded in sales and marketing rather than compute | **About 35% of marketplace revenue**, up from about 16% in 2025 |
 	  | **4. Equity upside** | Amazon's convertible notes and Google's stake | Amazon: **\$6.2B of principal carried at \$108.6B of fair value** at June 30, about 17.5× (memo calculation). Google: can own **up to 14.99%**, plus an option to buy **another \$10B of stock at the IPO price** |
 	- **Anthropic's largest P&L item is a gain for Amazon**: the rise in the value of Amazon's convertible notes drove most of Anthropic's **\$72.4B H1 2026 fair-value loss** (see Cash Flow and Accounting Context above). In the author's framing, Anthropic's largest expense this year is Amazon's gain.
+- ## How Claude Creates Value for Customers (S-1 "How Claude Drives Value for Customers", added 2026-11-30)
+	- **Source**: S-1 Business section (user-provided text).
+	- **The framework**: customers get value from Claude in **three primary ways**: more productive employees, faster processes, and intelligence embedded in their own products. The S-1 calls these "different expressions of the same intelligence, each drawing on the same models and primitives." The three tiers run from first use to deepest integration.
+	- | Tier | What it means (S-1) | Products named | How it spreads |
+	  | --- | --- | --- | --- |
+	  | **1. More productive employees** | "Adoption most often begins here." An individual sees what a frontier model does to their own output, for instance "hours of financial analysis or code review completed in minutes" | **Claude Code** (software development), **Claude Cowork** (knowledge workers broadly), **Claude Enterprise** plan (governance, security and administration at organizational scale) | Bottom-up: conviction spreads "from the first user to their team, and from one team to the entire company" |
+	  | **2. Faster processes** | "Claude stops being something employees consult and starts being something the organization runs on." Organizations encode workflows into Claude: "their data, systems, conventions, and prior work" | The Claude platform | The platform "becomes more valuable" as context builds up. Claude can use that context to "suggest the next workflow worth automating," which makes each new deployment easier |
+	  | **3. Embedded intelligence** | "Claude moves from an operational advantage to a commercial one." Product teams build on the **Claude Platform** to put frontier models into their own products: customer-facing agents, AI-native features, and "entirely new product lines that were not previously viable without AI capabilities" | **Claude Platform** (API) | Claude becomes "both a tool the organization uses and an ingredient in the value it delivers to its own customers" |
+	- **Expansion without a new sale**: "a significant share of expansion requires minimal to no new deployment at all." Each new Claude model is designed to improve existing uses: better employee work, more accurate and reliable encoded processes, and more valuable embedded products. Customers can then "increase usage, utilize higher subscription tiers, and bring additional workflows onto the platform **without a new sales cycle or procurement decision**."
+	- **Anthropic's view of the runway**:
+		- **Current deployments are narrow**: most enterprises using Claude "have deployed it across a small number of teams and use cases" relative to what Claude can do now and may do later.
+		- **Most knowledge workers haven't started**: Anthropic believes "most knowledge workers globally have not yet used frontier models."
+		- **Capability widens the market**: each new model version expands "the range of tasks and workflows that become viable on the platform."
+		- **Several delivery routes**: because Anthropic runs both the platform and its own applications, "model advances reach our customers through several channels simultaneously."
+	- *Memo's reading*:
+		- **Each tier matches a revenue line**:
+			- **Productivity tier**: mostly subscriptions (Claude Code, Cowork and Enterprise seats), 21% of 9M 2026 revenue.
+			- **Process and embedded tiers**: consumption-based API revenue, 79% (see "Revenue by pricing model" under "Demand Quality and Distribution Economics").
+			- **Where the money is**: the S-1 calls the productivity tier where adoption starts, but most revenue comes from the deeper tiers.
+		- **The lock-in argument**: the "faster processes" tier is Anthropic's answer to model commoditization. Encoded workflows, data and conventions build up switching costs that a better rival model alone doesn't remove. This is the same context-layer battle as OpenAI's Athena and Snowflake/Databricks ([[2026-11-27-openai-athena-semantic-layer-enterprise-agents]]). Anthropic's version, via MCP and Skills, keeps much of that context in customers' own systems, which may make it less sticky than the S-1 implies.
+		- **Upgrades drive organic expansion**: model releases raise usage without a new sales cycle. That fits "Customer Usage Patterns" (over 80% of Q3 revenue from versions released in the prior six months) and the low Fortune 500 spend penetration (under 0.1% of expenses on average).
+		- **It cuts both ways**: if better models flow to customers with no friction, so can a competitor's better model, at least in the productivity and API tiers. Durable advantage depends on tier 2 (encoded processes) more than on tier 1.
 - ## Demand Quality and Distribution Economics
 
 	- **Revenue by pricing model: consumption vs. subscription** (S-1, user-provided, added 2026-11-29):
