@@ -1,13 +1,11 @@
 tags:: [[$ANT]], [[Anthropic]], [[AI]], [[AI-labs]], [[IPO]], [[compute]], [[inference]], [[profitability]], [[compute-multipliers]], [[multi-chip]], [[$AMD]], [[$NVDA]], [[$AMZN]], [[$GOOGL]], [[Trainium]], [[TPU]], [[Altimeter]], [[SemiAnalysis]]
 file-created-at:: 2026-10-26
-file-updated-at:: 2026-11-30
+file-updated-at:: 2026-12-01
 
 - ## Anthropic S-1: Hypergrowth Converts Compute Into Operating Leverage
-
 	- **Source**: Anthropic, PBC [Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm), filed October 26, 2026, the user-provided analysis screenshot and follow-up commentary, and the Reuters marketplace analysis cited below. Financial statement amounts are in billions of dollars and H1 2026 figures are unaudited. The R&D-compute figures, marketplace-fee scenarios, 37% incremental fee comparison, and approximately \$855B commitment total are external estimates, not Anthropic disclosures.
 	- **Thesis**: Anthropic's H1 2026 revenue grew far faster than its committed compute base, lifting reported gross margin to 85% and producing its first profitable quarter. Management attributes the efficiency to a four-chip-family fleet and compounding compute multipliers. The cost curve has real software-like leverage. The 85% gross margin covers serving costs; channel fees and most model-development compute sit below gross profit. Applying a 25%–35% marketplace take rate converts \$16.286B of reported H1 revenue into roughly \$13.55B–\$14.33B of economic net revenue; against that leverage sits an estimated commitment stack of approximately \$855B, including at least \$451.6B of identified non-cancelable minimums.
 - ## Financial and Compute Build
-
 	- | Period | Revenue | Cost of revenue and implied gross margin | Reported R&D and screenshot-estimated R&D compute | Total compute and compute intensity |
 	  | --- | --- | --- | --- | --- |
 	  | 2023 | **\$0.041B** | **\$0.026B; 36.6% margin** | **\$0.422B R&D; ~\$0.37B compute** | **\$0.433B; 1,056% of revenue** |
@@ -19,7 +17,6 @@ file-updated-at:: 2026-11-30
 	- **The R&D-compute estimate is directional**: Anthropic says it operates committed compute as one shared resource and plans and assesses it on a total basis rather than by workload. The screenshot estimates R&D compute as a residual after customer-serving and assumed free-access compute; the filing does not disclose a precise workload split.
 	- **Timing can make margins volatile**: Anthropic generally contracts compute **12–18 months before availability**. The expense is recognized when capacity becomes available and is largely fixed in the near term, so margins depend on whether revenue ramps quickly enough to absorb each new block of capacity.
 - ## Channel-Adjusted Margin and the Frontier R&D Race
-
 	- **The cost curve looks like a technology company rather than a reseller**: H1 2026 revenue expanded much faster than customer-serving compute, allowing reported gross margin to reach **85.4%**. Once demand is large enough to absorb committed capacity, incremental revenue can carry high margins even though the product is compute-intensive.
 	- **Anthropic reports marketplace sales gross**: Anthropic sets the price, contracts with the customer, and delivers the service, so a customer purchase of \$100 through AWS, Google Cloud, or Azure can appear as the full \$100 of revenue. The cloud provider's fee is recorded in sales, marketing, and partnerships rather than as a reduction of revenue or gross profit. The revenue is real customer spend, but a net-of-distribution view is more comparable for valuation and unit economics.
 	- **H1 2026 gross-to-net starting point**: Reported revenue was **\$16.286B** and marketplaces generated **48%**, implying approximately **\$7.82B of marketplace revenue** and **\$8.47B of direct revenue**.
@@ -36,12 +33,8 @@ file-updated-at:: 2026-11-30
 	- **The fuller cost bridge still shows leverage**: Total compute consumed an estimated **55% of H1 2026 reported revenue**. Deducting that burden plus marketplace fees leaves approximately **28%–33% of reported revenue** before personnel, other operating costs, and non-channel sales and marketing under the 25%–35% marketplace-fee range. This remains directional because both the fee rate and compute workload allocation are estimates.
 	- **R&D now dominates the compute bill**: The screenshot estimates H1 2026 R&D compute at **about 70% of total compute**, versus roughly **27%** for cost-of-revenue compute and a small residual for free access. Estimated R&D compute rose almost **5x year over year**, from 1.26 to 6.25, while cost of revenue rose about **2.3x**, from 1.019 to 2.380.
 	- **The least controllable cost is competitive, not transactional**: Anthropic can improve inference efficiency and utilization, but the required frontier-training budget depends on how aggressively OpenAI, Google, Meta, and other labs advance the state of the art. Current revenue rests partly on Claude remaining a frontier model, so R&D compute may keep compounding faster than inference even as serving margins improve.
-	- **“Pacing the frontier” has an economic incentive**: Slower industry-wide escalation would let Anthropic defer some frontier-training spend or redirect capacity toward revenue-generating inference. That interpretation does not prove coordination or predict lower spending; it explains why an otherwise high-margin company could favor limits on the R&D arms race that preserve more of its operating leverage.
 - ## Growth and Profitability Inflection
-
 	- Quarterly revenue rose from **\$0.376B in Q1 2025 to \$11.555B in Q2 2026**. Q2 2026 revenue grew **1,368% year over year** and approximately **144% sequentially**.
-	- Q2 2026 produced **\$0.974B of GAAP operating income**, an **8% margin**, after a **\$1.667B operating loss** in Q1. Anthropic's adjusted measure, which excludes stock compensation and certain noncash items, reached **\$2.235B**, or **19%**, in Q2.
-	- H1 2026 still recorded a **\$0.693B GAAP operating loss**, or roughly **4% of revenue**, but adjusted operating income was **\$1.618B**, or **10%**. The filing therefore shows a sharp quarterly inflection rather than a long record of profitability.
 	- The scale driver was broader enterprise usage: customers generating at least **\$100,000 of trailing-12-month revenue** increased from approximately **400 in March 2025 to more than 6,000 in June 2026**, a greater-than-15x expansion.
 	- **Customer Usage Patterns** (S-1 MD&A, user-provided, added 2026-11-29):
 		- **What drives usage**: revenue "is influenced by customer usage patterns, which are impacted by the frequency and capability of **new model version releases**, as well as **seasonal trends**." Both can make results vary from period to period.
@@ -55,12 +48,6 @@ file-updated-at:: 2026-11-30
 		- *Memo's reading*:
 			- **Product life is short**: within two quarters, new releases took over most revenue. This supports the commentary above that frontier models depreciate unusually fast. Each model's revenue window is short, so R&D spending on the next model can't slow without putting revenue at risk.
 			- **Customers move quickly**: most usage is metered, and customers switch to newer versions fast. Being at the frontier drives revenue directly, but a competitor's better release could shift usage just as fast. Compare the gateway model-switching data in [[2026-11-25-ai-gateway-model-mix-spend-vs-tokens-databricks-vercel-openrouter]].
-			- **Watch Q4 and Q1**: the late-December drop suggests seasonality can show up in Q4 and Q1 results once growth slows. Release timing will also move quarter-to-quarter growth.
-- ## Cash Flow and Accounting Context
-
-	- Anthropic's **\$80.748B H1 2026 net loss** is not a measure of operating cash burn. It includes a **\$72.388B noncash fair-value expense** on convertible notes, derivative liabilities, and SAFEs, primarily caused by the increase in Anthropic's enterprise value.
-	- Operating cash flow was **positive \$3.929B** in H1 2026 versus **negative \$1.513B** a year earlier. Purchases of property and equipment were **\$0.482B**, leaving approximately **\$3.447B** of operating cash flow after those purchases before investment-portfolio activity.
-	- Anthropic had raised **\$141.1B** of capital by June 30, 2026 and held **\$112.4B of cash and cash equivalents plus \$19.3B of short-term investments**. That liquidity can fund the near-term build, but it is small relative to the multi-year commitments reconstructed below.
 - ## Financial Line Item Definitions (S-1, added 2026-11-29)
 	- **Source**: "Components of Results of Operations" in MD&A (user-provided text for compute and infrastructure). The other definitions and the amounts come from the final prospectus ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), November 19, 2026).
 	- **Expenses are presented by nature, not by function**: the income statement groups operating expenses by type of cost (compute, personnel, and so on). It does not show cost of revenue, R&D, or sales and marketing. The functional split (cost of revenue, R&D and others) used in "Financial and Compute Build" above appears only in **Note 8** of the financial statements.
@@ -88,19 +75,6 @@ file-updated-at:: 2026-11-30
 			  | **General and administrative** | "Primarily consist of the Company's **donation matching obligation**, personnel-related costs, facility costs, allocated overhead costs, legal fees, and non-income-based taxes." | Other operating and administrative (donations, facilities, legal, taxes); Personnel (G&A staff) | **\$3,831M** | 11.1% | +998% |
 			  | **Bartz settlement** | The 2025 charge to settle the Bartz copyright litigation | Bartz settlement | **—** (2025: \$1,500M) | — | — |
 			  | **Total operating expenses** | Same total under both presentations | | **\$34,502M** | 100% | +344% |
-			- *Memo calculations: what the two presentations together reveal (9M 2026)*:
-				- **Compute outside cost of revenue**: compute and infrastructure is \$18,808M, and cost of revenue is at most \$4,812M. So **at least about \$14.0B**, about 42% of revenue, sits in R&D and sales and marketing as training, research, internal-use and free-tier compute.
-				- **R&D beyond compute**: R&D is \$19,240M, and at most about \$14B of it is compute. So roughly **\$5B or more** is personnel, software, data vendors and overhead. The rest of R&D is compute.
-				- **Sales and marketing beyond channel fees**: functional S&M (\$6,619M) is about **\$1.1B** more than the by-type "sales, marketing, and partnerships" line (\$5,529M). The difference is go-to-market personnel, free-access compute and overhead. With at least \$4.8B of channel fees, everything else in S&M is **at most about \$1.8B**.
-				- **G&A vs. other operating and administrative**: G&A (\$3,831M) is about **\$1.5B less** than the by-type line (\$5,302M), even though G&A also includes G&A staff. So a meaningful part of the by-type line, likely data-quality and evaluation vendors and IT and software, is classified as **R&D** (and possibly cost of revenue) in Note 8.
-			- *Memo's reading*:
-				- **R&D is mostly compute**: at 55.8% of operating expenses and 57.9% of revenue, R&D is Anthropic's largest cost. Most of it is training and research compute, not salaries. This supports the "fixed costs behave like marginal costs" point in the commentary above.
-				- **S&M is mostly channel fees**: at least about 73% of functional S&M is payments to cloud marketplaces and other channel partners. Anthropic's own go-to-market spend (marketing, sales staff, free tier) is small for a company with \$33B of 9M revenue.
-				- **The functional view is the one comparable to other companies**: cost of revenue, R&D, S&M and G&A line up with how most software and internet companies report. The by-type view is what Anthropic uses to manage compute as one pool.
-		- *Memo calculations*:
-			- **Non-serving compute**: of 9M 2026 compute and infrastructure of \$18,808M, at most \$4,812M is in cost of revenue. At least about **\$14.0B** of compute sits in R&D and sales and marketing.
-			- **After channel fees**: subtracting at least \$4.8B of channel-partner fees, which sit in sales and marketing, leaves a 9M 2026 margin of **at most about 71%**.
-			- **After all compute**: revenue less total compute and infrastructure is **about 43%** of 9M 2026 revenue, compared with about 45% in H1 2026 (total compute was 55% of revenue in "Financial and Compute Build").
 		- *Memo's reading*:
 			- **Gross margin depends on an allocation**: Anthropic runs compute as one shared pool, planned and assessed "on a total basis rather than by individual workload." The split between serving compute (cost of revenue) and research compute (R&D) is therefore management's allocation, not a separately contracted cost. The 85% is real under that allocation but is not comparable to a software company's gross margin.
 			- **Two leaks below gross profit**: revenue is recorded before marketplace fees, and free-tier compute is in sales and marketing. Both push costs of delivering revenue below the gross profit line.
@@ -171,7 +145,6 @@ file-updated-at:: 2026-11-30
 		- **Donations are a real cost**: donation matching sits in other operating and administrative. Q3 2026 included \$2.0B of non-cash donation-matching charges. Adjusted Operating Income excludes the non-cash part, so the adjusted figures look better than GAAP for that reason too.
 		- **The 5–7% of revenue from rule-breaking customers** is a quality-of-revenue risk not covered elsewhere in this memo. If enforcement works, a few points of revenue growth will come off in coming quarters.
 - ## Compute Advantages: Multi-Chip Fleet and Compute Multipliers
-
 	- **Source**: an excerpt of Anthropic management remarks supplied by the user on Nov 17, 2026 (speaker and venue not given), read against the S-1's "Compute Efficiency" (MD&A) and "Our Approach to Compute" (Business) sections. Related: [[2026-11-10-circuit-anthropic-s1-q3-slowdown-compute-constraint]].
 	- **Management's framing**: Anthropic focuses on **total effective compute = physical capacity × compute multipliers**. It names two drivers of its compute advantage: a multi-chip fleet that widens physical capacity, and a fast rate of discovering compute multipliers that raises the output of each unit. The S-1 adds that Anthropic has "consistently operated in a compute-constrained environment where customer demand exceeds available compute," which is why getting more out of each chip matters.
 	- | Advantage | Management's remarks | S-1 context |
@@ -219,7 +192,6 @@ file-updated-at:: 2026-11-30
 				- **No breakdown**: the filing gives no split of short-term spend by vendor.
 			- **Amounts disclosed (424B4)**: minimum payments under short-term contracts were about **\$17.4B** as of September 30, 2026. Short-term agreements signed after that date add about **\$6.6B**. If SpaceXAI is the bulk of it, much of the "up to \$120.5B" headline is **not** in the \$900.9B; only its minimum payments would be. That would also make it the capacity Anthropic plans to "backfill" with cheaper long-term compute as Anthropic Direct comes online.
 - ## Altimeter's Read: Revenue per Gigawatt and Where the Compute Goes
-
 	- **Source**: two Altimeter presentation slides (pages 15 and 17), photographed and supplied by the user on Nov 17, 2026. The event and presenter weren't given. The footnotes are only partly legible. The slide footnote discloses that Altimeter-managed funds hold positions in Anthropic.
 	- **Altimeter's "compute multiplier" = ARR per GW of inference capacity**: this is a revenue-productivity measure, not Anthropic's algorithmic definition in the section above. Altimeter puts it at **~3× in 12 months**.
 		- | Quarter | ARR | Inference capacity | ARR per GW |
@@ -278,7 +250,6 @@ file-updated-at:: 2026-11-30
 	- **Memo's reading**:
 		- **Fungible compute is the hedge**: a single pool across four chip families lets Anthropic move capacity from training to serving (or the reverse) as demand changes. That is the operational basis for the "bold but sane" stance in "Where Anthropic's Decisions May Not Meet Investors' Expectations" below.
 		- **2027 is the stress point**: the first-year commitment is \$70.7B against about \$25B of 2026 compute spend. Revenue has to keep compounding through 2027, or capacity has to be offloaded (as with the reported H200 non-renewal at SpaceX), for these commitments to be absorbed without margin pressure.
-
 - ## Anthropic Direct: Leasing Chips and Data Centers Directly (S-1, added 2026-11-29)
 	- **Source**: the final prospectus ([424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), filed November 19, 2026): "Our Data Center Strategy" (Business), the compute discussion in MD&A, and risk factors.
 	- **What it is**: Anthropic has moved from "sourcing compute solely through fixed-term cloud agreements to a hybrid model." Alongside cloud compute, it now "procure[s] specialized accelerators directly and operate[s] this hardware in dedicated data center facilities leased and operated on our behalf, to our specification." The S-1 calls this source of compute **Anthropic Direct**. "Our first data center facility became operational this year."
@@ -308,7 +279,6 @@ file-updated-at:: 2026-11-30
 		- **More fixed obligations**: cloud minimum-spend contracts are already non-cancelable. Equipment leases are also accelerated on default, and Anthropic posted restricted cash to secure Broadcom capacity. Margins become more sensitive to utilization as Anthropic Direct grows.
 		- **The margin trade-off**: Anthropic expects Anthropic Direct to replace expensive short-term compute. In the meantime, it adds lead time, operating risk and cash outflow before the cost savings arrive.
 - ## Compute Commitment Stack
-
 	- **Estimated total**: Approximately **\$855B**, derived by summing disclosed or identified commitment categories. The figure is not locked in stone: categories may overlap, some obligations arise only when capacity or equipment is accepted, and the SpaceXAI component is cancelable.
 	- **What the public filing actually says**: Most compute is procured under multi-year commitments signed well before deployment, and some contracts require payment regardless of utilization. The S-1 leaves the aggregate commitment amounts blank, while stating that a portion runs through 2030 and substantially all of the remainder runs from 2031 through 2045. The \$855B figure is therefore a reconstruction around redacted totals, not a reported contractual-obligations subtotal.
 		- **Update (2026-11-28)**: the filing now discloses **\$900.9B** of total commitments. \$451.6B is due before 2031 and \$70.7B in the 12 months after September 30, 2026. See "Compute Strategy and Disclosed Commitments" above.
@@ -437,7 +407,6 @@ file-updated-at:: 2026-11-30
 		- **The trade-off is the fee**: the CSP fee rose from about 16% to about 35% of marketplace revenue as the channel grew to nearly half of revenue. "Commercial alignment" has a rising price, and it sits below gross margin, so the 85% reported gross margin overstates channel-adjusted economics.
 		- **Avoiding channel conflict matters because the CSPs are also rivals**: Google sells Gemini, and AWS and Microsoft have their own models and agent platforms. Selling through all three, with Anthropic holding the contracts, keeps Claude neutral across clouds and stops any one CSP from controlling access to its customers.
 		- **The ties run in every direction**: each CSP is at once a sales channel, a compute supplier with a minimum commitment, and, for Amazon and Google, a major shareholder. That aligns incentives but concentrates dependence. The three account for \$269.4B of non-cancelable cloud commitments and nearly half of revenue.
-
 - ## Partnership Ecosystem (S-1, added 2026-11-28)
 	- **What the S-1 says**: ecosystem partnerships "expand our reach, allowing customers to adopt Claude through" three kinds of partner.
 		- | Partner type | Named partners | Role |
@@ -455,7 +424,6 @@ file-updated-at:: 2026-11-30
 		- **Ode is the notable new piece**: a PE-backed services company effectively builds a **mid-market distribution and services arm**. PE firms bring portfolio companies as a ready customer base. Anthropic avoids building a large services workforce on its own balance sheet, at the cost of sharing the economics.
 		- **Snowflake is both partner and potential rival**: many enterprises build agents on data in Snowflake and Databricks. OpenAI's planned **Athena** semantic layer could pull that work toward OpenAI ([[2026-11-27-openai-athena-semantic-layer-enterprise-agents]]). Anthropic's approach, Claude used inside Snowflake and Salesforce plus MCP and Skills, leaves the context layer with the data platforms. That makes Anthropic a friendlier partner to them, though with less lock-in for itself.
 		- **More channel partners means more fees**: like the CSP channel, partner-led sales likely carry referral or revenue-share costs. The S-1 excerpt doesn't size them.
-
 - ## Four Ways the Hyperscalers Make Money from Anthropic (commentary, added 2026-11-19)
 	- **Source**: user-provided commentary on the S-1 (author not given). The compute bill is only one of four ways the hyperscalers profit.
 	- | Way | How it works | Size |
@@ -488,7 +456,6 @@ file-updated-at:: 2026-11-30
 		- **Upgrades drive organic expansion**: model releases raise usage without a new sales cycle. That fits "Customer Usage Patterns" (over 80% of Q3 revenue from versions released in the prior six months) and the low Fortune 500 spend penetration (under 0.1% of expenses on average).
 		- **It cuts both ways**: if better models flow to customers with no friction, so can a competitor's better model, at least in the productivity and API tiers. Durable advantage depends on tier 2 (encoded processes) more than on tier 1.
 - ## Demand Quality and Distribution Economics
-
 	- **Revenue by pricing model: consumption vs. subscription** (S-1, user-provided, added 2026-11-29):
 		- **The two models**:
 			- **"Pay-for-intelligence" (consumption)**: Anthropic's primary model. Customers pay for usage, metered in tokens and priced by model.
@@ -568,10 +535,8 @@ file-updated-at:: 2026-11-30
 		- **Distribution**: Anthropic reaches customers through joint go-to-market partnerships with the top three clouds while keeping direct customer relationships. This is the channel behind the 48% of H1 revenue from cloud marketplaces above.
 		- **Lower cost per task**: the latest Opus release cut customers' **cost per task by about 40% while preserving Anthropic's margins**. The source says this could unlock more adoption in Q4 2026.
 - ## Offering and Control Structure
-
 	- Anthropic applied to list Class A shares on Nasdaq under **ANT**, but the initial filing leaves the share count, price range, proceeds, and therefore IPO valuation blank.
 	- A single non-economic Class F share held by the seven-co-founder Founder LLC will carry **50.1% of general voting power**. Separately, the Long-Term Benefit Trust's Class T stock generally elects a majority of the authorized board, leaving public Class A investors with economics but limited governance influence.
-
 - ## Capital Structure After the IPO (S-1, added 2026-11-29)
 	- **Source**: the S-1's share table as of September 30, 2026 (user-provided screenshot), plus the S-1's text on Class N stock. The **assumed IPO price is \$74.00 per share**, the midpoint of the range on the cover. The amended filing now fills in the share counts and price range that the initial filing left blank.
 	- **The share classes**:
@@ -625,7 +590,6 @@ file-updated-at:: 2026-11-30
 		- **A future overhang**: Class N converts into voting Class A when transferred to an unaffiliated third party. Any sale by Amazon or Google would add both free float and votes. The S-1 says these shares "could also become significant to the voting power of our Class A common stock following any such transfer." Lock-up and "Shares Eligible for Future Sale" terms will matter for the float.
 		- **Amazon's cap**: Amazon's 14.7% post-IPO stake sits just under the 15% level, consistent with a cap near Google's **14.99%**. The S-1 excerpt only says "the applicable ownership cap." The 1.56B rollover shares can convert only as Amazon's percentage falls, for example as the share count grows.
 		- **Dilution still to come**: beyond the IPO, the S-1 flags further Class N issuance from **Public Benefit Issuances**, future NPA drawdowns and conversions (including the Infrastructure Partner 2026 NPA tied to the Broadcom lease), and other contractual rights. The 847M-share Initial Public Benefit Issuance alone is about **6.5%** of post-IPO outstanding stock.
-
 - ## Anthropic's Definition of "Powerful AI" (S-1, added 2026-11-28)
 	- **Source**: the S-1 text supplied by the user. Anthropic says it believes "Powerful AI," "a highly capable and impactful form of frontier intelligence," "will become widely available **within a few years**."
 	- **Five defining capabilities**:
@@ -647,7 +611,6 @@ file-updated-at:: 2026-11-30
 		- **The capabilities map to product classes**: chatbots became viable around 2022 and coding agents around 2025, and the S-1 says agents for knowledge work and science are becoming viable in 2026. Capabilities 3 and 4 (long-horizon autonomy, multi-agent coordination) extend coding agents to general work. Capability 5 (lab and robotics control) is the path to scientific discovery.
 		- **Where returns are contested**: an infographic in the repo argues returns fall sharply beyond coding, especially in biopharma, where wet-lab cycles and small replaceable labor pools cap value ([[2026-11-23-frontier-model-rd-nonlinear-returns-coding-sweet-spot]]). Capability 5 is the S-1's answer: AI that runs lab equipment directly would remove the bottleneck that analysis treats as fixed.
 		- **Not a disclosure**: Powerful AI is a forward-looking belief, with no date or metric attached. "Within a few years" and "widely available" are Anthropic's expectations, not commitments.
-
 - ## Where Anthropic's Decisions May Not Meet Investors' Expectations (added 2026-11-28)
 	- **Source**: Anthropic's S-1, from a letter section supplied by the user as screenshots. Anthropic says AI, "and Anthropic in particular," is "one of the greatest economic opportunities in history," but that it wants to "state clearly the ways in which our decision-making may run counter to investors' expectations." It sorts these into **two categories**.
 	- | Category | What Anthropic commits to | What investors should expect |
@@ -688,7 +651,7 @@ file-updated-at:: 2026-11-30
 	- **Source**: user-provided commentary on the S-1 (author not given).
 	- **Why the 85% gross margin is so high**:
 		- Inference efficiency improved enormously over the last 18 months, across the whole industry.
-		- The explosive product-market fit in software development lets Anthropic "more or less name its price" during a severe compute shortage. The author compares this with oil companies, which also post high gross margins in a shortage.
+		- The explosive product-market fit in software development lets Anthropic "more or less name its price" during a severe compute shortage. ~~The author compares this with oil companies, which also post high gross margins in a shortage~~.
 	- **Models depreciate fast**: Anthropic spent about **60% of H1 revenue on R&D**, mostly training the next model. That matches the \$9.741B of R&D on \$16.286B of revenue above. The filing also says **80% of Q3 revenue came from models trained in Q2 and Q3**. The S-1's exact wording is that model versions **released** in the six months to September 30, 2026 made up **over 80%** of Q3 revenue; see "Customer Usage Patterns" above. The author cites the line that frontier models are "the most expensive and fastest depreciating asset ever created."
 	- **Margin stack**:
 		- | Level | Margin | What it covers |
