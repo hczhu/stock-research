@@ -117,13 +117,8 @@ file-updated-at:: 2026-12-02
 			- **Fee rate**: CSP marketplace sales were 44% of 9M 2026 revenue, about \$14.6B. Fees of at least \$4.8B are **at least ~33%** of that, consistent with the ~35% H1 estimate under "Channel-Adjusted Margin." That compares with Reuters' ~16% estimate for 2025. Some fees may go to channel partners other than the CSPs.
 	- **Personnel** (S-1, user-provided, added 2026-11-29):
 		- **Definition**: "primarily consist of **stock-based compensation**, including expense related to stock options, RSUs, and restricted stock awards (“RSAs”), cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes."
-		- **Everyone's pay is here**: the line covers all employees, including researchers, engineers and salespeople. The functional split is in Note 8.
-		- **Outlook (424B4)**: it rises with headcount, and more stock-based compensation comes with the IPO, including RSUs whose performance condition was met when the registration became effective. It may fluctuate as a share of revenue with the timing of stock compensation and hiring.
-		- **9M 2026 driver (424B4)**: up **\$3.8B (+374%)** to \$4,863M, driven by a **\$2.7B increase in stock-based compensation** and an **\$891M increase in cash compensation**, both from headcount growth. Q3 2026 personnel expense fell from Q2 because some option awards became fully vested.
-		- *Memo calculation*: personnel fell from about **40%** of revenue in 9M 2025 to **14.6%** in 9M 2026. Stock compensation accounts for about 70% of the increase.
 	- **Other Operating and Administrative** (S-1, user-provided, added 2026-11-29):
 		- **Definition**: "primarily consist of **charitable donations expense related to our donation matching program**, vendor costs related to **data quality and performance evaluation services**, information technology and cloud software costs, **payment processing and platform fees**, facility and occupancy costs, non-income taxes, professional services costs, bad debt expense, and depreciation and amortization related to non-data center assets."
-		- **Outlook (424B4)**: it rises with growth and public-company costs. It will also vary as Anthropic "significantly scale[s]" public-benefit initiatives: access for underserved communities, more donation matching, and possible foundations.
 		- **9M 2026 drivers (424B4)**: up **\$4.8B (+884%)** to \$5,302M.
 			- | Driver | Increase |
 			  | --- | --- |
@@ -137,21 +132,6 @@ file-updated-at:: 2026-12-02
 			- **Data vendors are an R&D cost here**: vendors for data quality and evaluation (data labeling and model evaluation, \$757M more) are a model-development cost, but they sit in this line, not with compute.
 			- **Payment processing grows with direct sales**: it follows Anthropic's own billing, mainly subscriptions and direct API customers, not the cloud marketplaces, whose fees sit in sales and marketing.
 			- **Donation matching is the swing item**: it was about half the 9M increase. It is non-cash and excluded from Adjusted Operating Income, but it is a real GAAP cost that Anthropic plans to grow.
-	- **All line items, 9M 2026**:
-		- | Line item | What it includes (S-1) | 9M 2026 | % of 9M revenue (memo calculation) |
-		  | --- | --- | --- | --- |
-		  | **Revenue** | Usage-based revenue recognized as tokens are consumed. Subscriptions (prepaid monthly or annually, with usage limits that reset over short periods) are recognized evenly over the term, generally 12 months or less | **\$33,242M** | 100% |
-		  | **Compute and infrastructure** | As above | **\$18,808M** | **56.6%** |
-		  | **Personnel** | Stock-based compensation (options, RSUs, RSAs), cash pay and bonuses, benefits, employer payroll taxes. More stock compensation follows the IPO, including RSUs whose performance condition was met when the registration became effective | \$4,863M | 14.6% |
-		  | **Sales, marketing, and partnerships** | Mainly **fees paid to channel partners** (cloud marketplaces) plus marketing and advertising, including media and PR | \$5,529M | 16.6% |
-		  | **Other operating and administrative** | Charitable donations under the **donation matching program**, data-quality and evaluation vendors, IT and cloud software, payment processing and platform fees, facilities, non-income taxes, professional services, bad debt, and depreciation of non-data-center assets | \$5,302M | 15.9% |
-		  | **Bartz settlement** | The 2025 charge to settle the Bartz copyright litigation | \$0 (2025: \$1,500M) | — |
-		  | **Operating loss** | | **(\$1,260M)** | (3.8%) |
-		  | Interest income | Interest on cash, cash equivalents and short-term investments (Treasuries, agency securities, corporate debt, commercial paper) | \$2,359M | 7.1% |
-		  | Change in fair value of convertible notes, derivative liabilities and SAFEs | Mark-to-market gains and losses on these instruments. A **rising valuation raises this expense** until the notes convert, are repaid or are settled | | |
-		  | Other income (expense), net | Fair-value changes in strategic investments and financial instruments, derivatives from a December 2025 acquisition, **interest expense on finance leases**, and FX | | |
-		  | Provision for income taxes | Federal, state, local and foreign taxes. The rate depends on the valuation allowance, non-deductible fair-value changes on derivatives, and the foreign vs. domestic income mix | | |
-		- **Adjusted Operating Income (Loss)**: operating loss excluding (i) stock-based compensation, (ii) **non-cash charitable contributions** and (iii) the Bartz settlement. **Adjusted Operating Margin** is that figure divided by revenue.
 	- **Revenue from customers who break the rules**: the S-1 says revenue includes amounts from customers later found to be using Claude "in violation of our usage policy or commercial terms." That revenue is recognized when the service is provided, before access is restricted or terminated.
 		- Anthropic estimates it at about **5% to 7% of 9M 2026 revenue**, about **\$1.7–2.3B** (memo calculation). It expects the share to fall after stepping up detection and enforcement in **August and September 2026**, but the effect on revenue growth is uncertain.
 	- *Memo's reading*:
@@ -251,10 +231,8 @@ file-updated-at:: 2026-12-02
 		  | &nbsp;&nbsp;of which October 2027 to December 2030 (memo calculation) | About \$380.9B | 42.3% | About \$117B a year over ~3.25 years |
 		  | **2031–2045** ("substantially all of the remainder") | About **\$449.3B** (memo calculation: \$900.9B − \$451.6B) | 49.9% | About \$30B a year over 15 years |
 		  | **Total** | **\$900.9B** | 100% | |
-		- **Where the details are**: the S-1 points to "Management's Discussion and Analysis… Liquidity and Capital Resources—Contractual Obligations." The excerpt doesn't include that breakdown by counterparty or year. The 424B4's breakdown by category is under "Compute Commitment Stack" below.
 		- **Anthropic Direct's share** (S-1 MD&A, added 2026-11-29): "A significant portion of this total committed spend relates to **Anthropic Direct**, and we expect it to represent a growing share of our compute investments over time." The filing gives no dollar amount.
 			- **The stated purpose**: "The flexibility from Anthropic Direct allows us to **backfill the short-term compute** we procure during periods of high demand with more cost-effective, long-term compute as our dedicated infrastructure comes online."
-			- See "Anthropic Direct" below for how the arrangements work, and "Revenue per dollar of compute" above for the cost of the Q3 short-term compute.
 	- *Memo calculations: scale against current spending and revenue*:
 		- **Against spending**: the next-12-month commitment of **\$70.7B** is about **2.8×** the annualized 9M 2026 compute spend (\$18.8B over nine months, about \$25B a year).
 		- **Against revenue**: it is about **1.5×** annualized Q2 2026 revenue (\$46.2B), and about **82%** of Altimeter's Q4 2026E ARR of \$86B (see "Altimeter's Read" above).
@@ -527,9 +505,6 @@ file-updated-at:: 2026-12-02
 			- *Memo calculation*: both figures are upper bounds, so the 8× ratio is the firmer number. If the Fortune 500 average is close to 0.1%, the top 10 are at about 0.8% or more of total expenses. Raising the average Fortune 500 customer to the top-10 level would mean about **8× more revenue** from that group, other things equal.
 		- **Distribution**: Anthropic reaches customers through joint go-to-market partnerships with the top three clouds while keeping direct customer relationships. This is the channel behind the 48% of H1 revenue from cloud marketplaces above.
 		- **Lower cost per task**: the latest Opus release cut customers' **cost per task by about 40% while preserving Anthropic's margins**. The source says this could unlock more adoption in Q4 2026.
-- ## Offering and Control Structure
-	- Anthropic applied to list Class A shares on Nasdaq under **ANT**, but the initial filing leaves the share count, price range, proceeds, and therefore IPO valuation blank.
-	- A single non-economic Class F share held by the seven-co-founder Founder LLC will carry **50.1% of general voting power**. Separately, the Long-Term Benefit Trust's Class T stock generally elects a majority of the authorized board, leaving public Class A investors with economics but limited governance influence.
 - ## Capital Structure After the IPO (S-1, added 2026-11-29)
 	- **Source**: the S-1's share table as of September 30, 2026 (user-provided screenshot), plus the S-1's text on Class N stock. The **assumed IPO price is \$74.00 per share**, the midpoint of the range on the cover. The amended filing now fills in the share counts and price range that the initial filing left blank.
 	- **The share classes**:
@@ -540,26 +515,6 @@ file-updated-at:: 2026-12-02
 		  | **Class T** | 1 share, held by the Long-Term Benefit Trust. Elects a board majority |
 		  | **Class F** | 1 share, held by the Founder LLC. 50.1% of general voting power |
 		- Class E is excluded from the S-1's ownership percentages, and the excerpt doesn't describe it.
-	- **How the share count builds up** (shares):
-		- | Step | Class A | Class N | Preferred | Stock options | RSUs |
-		  | --- | --- | --- | --- | --- | --- |
-		  | Historical, September 30, 2026 | 2,168,788,227 | 30,643,060 | 853,394,043 | 1,774,342,693 | 1,127,993,950 |
-		  | Preferred stock conversion | +4,408,097,245 | +4,153,017,914 | (853,394,043) | | |
-		  | Convertible notes conversion | | +276,827,518 | | | |
-		  | RSU settlement | +49,754,965 | | | | (101,333,940) |
-		  | **Class A sold in the IPO** | **+801,351,354** | | | | |
-		  | **Class N concurrent private placement** | | **+351,351,348** | | | |
-		  | **Pro forma total** | **7,427,991,791** | **4,811,839,840** | — | 1,774,342,693 | 1,026,660,010 |
-		  | RSUs granted after September 30 | | | | | +47,041,287 |
-		  | Options, treasury stock method | | | | (69,774,828) | |
-		  | **Rollover notes** (all Amazon) | | **+1,563,617,444** | | | |
-		  | Acquisition issuances and holdbacks | +2,152,153 | +848,882 | | | |
-		  | Donation matching issuance and vested matching obligation | | +581,433,147 | | | |
-		  | **Initial Public Benefit Issuance** | | **+846,840,960** | | | |
-		  | **Total after additional adjustments** | **7,430,143,944** | **7,804,580,273** | — | 1,704,567,865 | 1,073,701,297 |
-		- **Options**: they carry a weighted-average exercise price of **\$2.91**. Under the treasury stock method, about \$5.2B of exercise proceeds buys back about 69.8M shares at \$74.
-		- **Class N per the S-1 text**: **5,307,329,452** Class N shares are outstanding immediately before the offering, after preferred conversion, notes conversion and the Initial Public Benefit Issuance. That is **44.5%** of outstanding capital stock before the offering and **43.2%** after the IPO and private placement, excluding Class T, F and E.
-			- *Memo calculation*: 30.6M + 4,153.0M + 276.8M + 846.8M = 5,307.3M. Both percentages reproduce: 5,307.3M of 11,934.0M total before, and 5,658.7M of 13,086.7M after.
 	- ### Amazon and Alphabet (Google) stakes
 		- **Both above 5%**: after the preferred and notes conversions, Amazon and Google each hold **more than 5%** of outstanding capital stock, all as **non-voting Class N**.
 		- **Amazon** may receive **1,563,617,444 more Class N shares** when its remaining convertible notes convert. They "cannot convert immediately prior to the completion of this offering without exceeding the applicable ownership cap."
@@ -571,6 +526,7 @@ file-updated-at:: 2026-12-02
 		  | Amazon including rollover notes | | | 3,484,128,662 | **23.8%** (if outstanding shares rise by the same 1.56B) | About **\$257.8B** |
 		- **Denominators** (memo calculation): outstanding capital stock excluding Class T, F and E is about **11.93B shares before** and about **13.09B after** the IPO and private placement.
 		- **Other share-count bases** (memo calculation):
+		  collapsed:: true
 			- On the S-1's "total after additional adjustments" basis (7.43B Class A + 7.80B Class N = **15.23B shares**), Amazon with rollover notes holds about **22.9%** and Google about **11.7%**.
 			- Fully diluted, adding options (net) and RSUs (**18.01B shares**), Amazon is about **19.3%** and Google about **9.9%**.
 		- **Google's private-placement purchase**: Google's Class N count rises by **135,135,135 shares** in the concurrent private placement. At \$74 that is **\$10.0B** (memo calculation), matching the option to buy another \$10B at the IPO price noted under "Four Ways the Hyperscalers Make Money from Anthropic." The other **216,216,213** private-placement shares (about **\$16.0B**) go to buyers the excerpt doesn't name.
@@ -583,15 +539,6 @@ file-updated-at:: 2026-12-02
 		  | **GOOG** | 3,591 | 12.39 | 1.7896 | **0.144** | About **\$16** of a ~\$290 share | **5.5%** (stake about \$197B) |
 		- **Rounding note**: the X post says **0.33** ANT per AMZN share; the spreadsheet gives **0.322**, which rounds to 0.32. The GOOG figure (0.14) matches.
 		- *Memo's reading*: Anthropic is a much bigger part of Amazon's equity value (about **one-seventh**) than of Alphabet's (about **one-eighteenth**). An AMZN holder has about **2.5×** the ANT exposure per dollar of a GOOG holder (13.5% vs 5.5%). The figures are pre-tax: Amazon and Google would owe tax on gains if they ever sold, and the stakes are non-voting Class N.
-	- ### Offering size and valuation at the midpoint (memo calculations)
-		- **IPO proceeds**: 801,351,354 Class A shares × \$74 is about **\$59.3B gross** to Anthropic. The private placement adds about **\$26.0B**. Together that is about **\$85.3B** of new capital before fees.
-		- **Market value at \$74**: about **\$0.97T** on the 13.09B shares outstanding after the IPO. About **\$1.13T** on the 15.23B-share adjusted basis. About **\$1.33T** fully diluted (18.01B shares).
-		- **Run-rate multiple**: against Q3 2026 revenue annualized (about \$67B), the market value is about **14–20×**.
-	- ### Memo's reading
-		- **Economic weight without votes**: Amazon and Alphabet together hold about **28%** of post-IPO outstanding stock, about **36%** if Amazon's rollover notes convert (counting them in the share base). All of it is non-voting Class N, while voting control sits with the Founder LLC (Class F) and the LTBT (Class T).
-		- **A future overhang**: Class N converts into voting Class A when transferred to an unaffiliated third party. Any sale by Amazon or Google would add both free float and votes. The S-1 says these shares "could also become significant to the voting power of our Class A common stock following any such transfer." Lock-up and "Shares Eligible for Future Sale" terms will matter for the float.
-		- **Amazon's cap**: Amazon's 14.7% post-IPO stake sits just under the 15% level, consistent with a cap near Google's **14.99%**. The S-1 excerpt only says "the applicable ownership cap." The 1.56B rollover shares can convert only as Amazon's percentage falls, for example as the share count grows.
-		- **Dilution still to come**: beyond the IPO, the S-1 flags further Class N issuance from **Public Benefit Issuances**, future NPA drawdowns and conversions (including the Infrastructure Partner 2026 NPA tied to the Broadcom lease), and other contractual rights. The 847M-share Initial Public Benefit Issuance alone is about **6.5%** of post-IPO outstanding stock.
 - ## Anthropic's Definition of "Powerful AI" (S-1, added 2026-11-28)
 	- **Source**: the S-1 text supplied by the user. Anthropic says it believes "Powerful AI," "a highly capable and impactful form of frontier intelligence," "will become widely available **within a few years**."
 	- **Five defining capabilities**:
@@ -608,11 +555,6 @@ file-updated-at:: 2026-12-02
 		- **Services**: individually tailored education, and expert financial and legal advice.
 		- **Energy**: better power grids and battery design, for efficiency and reliability.
 		- **Development**: extending to the developing world capabilities that took wealthy nations generations to build.
-	- **Memo's reading**:
-		- **The timeline justifies the spending**: "within a few years" is the premise behind \$900.9B of compute commitments, half of them before 2031 (see "Compute Strategy and Disclosed Commitments"). It also underpins the compute bets the S-1 says "may seem irresponsibly large at first glance" (see the next section).
-		- **The capabilities map to product classes**: chatbots became viable around 2022 and coding agents around 2025, and the S-1 says agents for knowledge work and science are becoming viable in 2026. Capabilities 3 and 4 (long-horizon autonomy, multi-agent coordination) extend coding agents to general work. Capability 5 (lab and robotics control) is the path to scientific discovery.
-		- **Where returns are contested**: an infographic in the repo argues returns fall sharply beyond coding, especially in biopharma, where wet-lab cycles and small replaceable labor pools cap value ([[2026-11-23-frontier-model-rd-nonlinear-returns-coding-sweet-spot]]). Capability 5 is the S-1's answer: AI that runs lab equipment directly would remove the bottleneck that analysis treats as fixed.
-		- **Not a disclosure**: Powerful AI is a forward-looking belief, with no date or metric attached. "Within a few years" and "widely available" are Anthropic's expectations, not commitments.
 - ## Where Anthropic's Decisions May Not Meet Investors' Expectations (added 2026-11-28)
 	- **Source**: Anthropic's S-1, from a letter section supplied by the user as screenshots. Anthropic says AI, "and Anthropic in particular," is "one of the greatest economic opportunities in history," but that it wants to "state clearly the ways in which our decision-making may run counter to investors' expectations." It sorts these into **two categories**.
 	- | Category | What Anthropic commits to | What investors should expect |
@@ -643,12 +585,6 @@ file-updated-at:: 2026-12-02
 		- **No advertising in Claude**:
 			- Advertising "would likely be a large source of revenue for us," but "we want Claude's only incentive to be giving them a helpful answer."
 			- "Once advertising becomes part of a company's revenue targets, the pressure to optimize for engagement tends to grow. We have chosen not to introduce that pressure into Claude."
-	- ### Memo's reading
-		- **Governance backs the warning**: the Founder LLC's Class F share holds **50.1%** of general voting power, and the Long-Term Benefit Trust elects a majority of the board (see "Offering and Control Structure"). Public shareholders can't force a reversal of these choices. The letter tells investors in advance where that control will be used.
-		- **Compute risk is the main financial exposure**: compute purchase commitments far exceed current revenue (see "Compute Commitment Stack"). The letter's hedges (offloading compute, efficiency, raising capital) are the practical safety valves. A recent example: Anthropic reportedly **not renewing a ~50K-H200 cluster** at SpaceX, which fits "offloading" older capacity ([[2026-11-25-spacex-blackwell-spot-price-cut-gpu-rental-cooldown]]).
-		- **The pharma analogy**: Anthropic frames large compute spending as an R&D bet that pays off in later "drugs." An infographic in the repo argues the opposite for the next generation: returns are an inverted U, peaking at coding, with a \$100B generation aimed at frontier science returning less than its cost ([[2026-11-23-frontier-model-rd-nonlinear-returns-coding-sweet-spot]]). Anthropic's framing implies it expects knowledge-work and science agents to prove that view wrong.
-		- **Giving up ad revenue is a real cost**: OpenAI is building ChatGPT advertising toward a reported **~\$100B by 2030** ([[2026-11-19-OpenAI-numbers]]). Anthropic's no-ads pledge cedes that pool and keeps it dependent on subscriptions, API and enterprise revenue. That is consistent with its current mix, where it leads proprietary-model spend at the gateways ([[2026-11-25-ai-gateway-model-mix-spend-vs-tokens-databricks-vercel-openrouter]]).
-		- **Safety delays cut both ways**: the Mythos episode shows Anthropic will forgo revenue and cede ground at capability jumps. Competitors are at or near the frontier: Google's Neon and OpenAI's 6.2 Astra both lead some GDPx domains ([[2026-11-27-semianalysis-gdpx-gemini-neon-behavior-not-intelligence-caching]]). So each future delay could hand share to rivals. Investors should treat it as a recurring cost, not a one-off.
 - ## Fixed Costs That Behave Like Marginal Costs (commentary, added 2026-11-19)
 	- **Source**: user-provided commentary on the S-1 (author not given).
 	- **Why the 85% gross margin is so high**:
