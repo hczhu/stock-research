@@ -1,10 +1,14 @@
 tags:: [[$AMZN]], [[AWS]], [[$MSFT]], [[$NVDA]], [[$AMD]], [[$AVGO]], [[OpenAI]], [[Anthropic]], [[data-center]], [[power]], [[AI-capex]], [[capex]], [[hyperscalers]], [[circular-financing]]
 file-created-at:: 2026-08-28
-file-updated-at:: 2026-08-28
+file-updated-at:: 2026-12-01
 
 - ## AWS at ~15 GW in 2025 — putting a base under the "double by 2027" claim
 	- **Source**: Two data points supplied together — an **estimated ~15 GW of AWS capacity in 2025**, described as the largest hyperscaler footprint, alongside Amazon's own statement that it expects to **double capacity from 2025 to 2027**.
 	- **Note the difference in status**: the doubling is a **company statement**, already recorded in [[AMZN-2026-Q2]] as "on track to double power capacity by end-2027 vs 2025." The **~15 GW is a third-party estimate**, not disclosed by Amazon. Its value is that it converts a relative claim into an absolute one.
+- ## Jassy’s 2025 shareholder letter
+	- [Andy Jassy’s 2025 Letter to Shareholders, point 3](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders)
+	- > *3/ AWS could be growing even faster*. AWS added 3.9 gigawatts (“GW”) of new power capacity in 2025, expects to double total power capacity by the end of 2027, and is monetizing that capacity as fast as it’s installed. In Q4 2025, AWS reported 24% YoY growth with a $142 billion dollar revenue run rate. That’s a lot of absolute growth. And yet, we still have capacity constraints that yield unserved demand. [As an aside, two large AWS customers have already asked if they could buy *all* of our Graviton instance capacity in 2026 (Graviton is our widely-adopted custom CPU chip)—we can’t agree to these requests given other customers’ needs, but it gives you an idea of the demand.]
+	- The **3.9 GW** is Amazon’s disclosed addition during 2025. The **~15 GW** baseline below is an estimate of total capacity.
 - ## What the base implies
 	- | Quantity | Value |
 	  |----------------------------------|--------------------------|
