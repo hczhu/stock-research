@@ -574,6 +574,15 @@ file-updated-at:: 2026-12-02
 			- On the S-1's "total after additional adjustments" basis (7.43B Class A + 7.80B Class N = **15.23B shares**), Amazon with rollover notes holds about **22.9%** and Google about **11.7%**.
 			- Fully diluted, adding options (net) and RSUs (**18.01B shares**), Amazon is about **19.3%** and Google about **9.9%**.
 		- **Google's private-placement purchase**: Google's Class N count rises by **135,135,135 shares** in the concurrent private placement. At \$74 that is **\$10.0B** (memo calculation), matching the option to buy another \$10B at the IPO price noted under "Four Ways the Hyperscalers Make Money from Anthropic." The other **216,216,213** private-placement shares (about **\$16.0B**) go to buyers the excerpt doesn't name.
+	- ### ANT shares inside each AMZN and GOOG share (user calculation, added 2026-12-02)
+		- **Source**: the user's own spreadsheet and X post (Nov 29, 2026), using market caps and share counts as of early December 2026. ANT traded around **\$110** (\$1,437B market cap on **13.08B** shares, the post-IPO outstanding count above).
+		- **Assumption**: Amazon converts **all** its notes, including the 1.56B rollover-note shares. Those notes convert at **below \$5 per share**, far under the market price, so conversion is the economic choice. Amazon's stake is therefore the 3.484B-share "including rollover notes" figure above; Google's is its 1.790B post-placement Class N shares.
+		- | Company | Market cap \$B | Shares (B) | ANT shares held (B) | **ANT shares per share** | ANT value per share at ~\$110 (memo calculation) | Share of market cap (memo calculation) |
+		  | --- | --- | --- | --- | --- | --- | --- |
+		  | **AMZN** | 2,834 | 10.81 | 3.4841 | **0.322** | About **\$35** of a ~\$262 share | **13.5%** (stake about \$383B) |
+		  | **GOOG** | 3,591 | 12.39 | 1.7896 | **0.144** | About **\$16** of a ~\$290 share | **5.5%** (stake about \$197B) |
+		- **Rounding note**: the X post says **0.33** ANT per AMZN share; the spreadsheet gives **0.322**, which rounds to 0.32. The GOOG figure (0.14) matches.
+		- *Memo's reading*: Anthropic is a much bigger part of Amazon's equity value (about **one-seventh**) than of Alphabet's (about **one-eighteenth**). An AMZN holder has about **2.5×** the ANT exposure per dollar of a GOOG holder (13.5% vs 5.5%). The figures are pre-tax: Amazon and Google would owe tax on gains if they ever sold, and the stakes are non-voting Class N.
 	- ### Offering size and valuation at the midpoint (memo calculations)
 		- **IPO proceeds**: 801,351,354 Class A shares × \$74 is about **\$59.3B gross** to Anthropic. The private placement adds about **\$26.0B**. Together that is about **\$85.3B** of new capital before fees.
 		- **Market value at \$74**: about **\$0.97T** on the 13.09B shares outstanding after the IPO. About **\$1.13T** on the 15.23B-share adjusted basis. About **\$1.33T** fully diluted (18.01B shares).
