@@ -39,5 +39,6 @@ file-updated-at:: 2026-12-01
 	- **Upper bound, not a run rate**: the figure assumes the observed load continues around the clock at off-peak prices. If it did, a 950DT card would earn about **¥85K a month**, *my math*. The Nov 18 report put a 950DT's all-in cost at **¥63.6K per 8-card server per month**, about ¥8K per card. The two sources use different models (GLM 5.2 vs. V4.1 Flash), workloads and assumptions, so the comparison is only directional.
 - ## What the Chart Does Not Show
 	- **The rival's identity and price**: the chart compares per card. Whether the 950DT is better or worse per yuan depends on the rival's cost, which the chart doesn't give.
+		- **Update**: a later chart that cites DeepSeek's DeepInfer deployment Q&A labels the rival **"DeepSeek SM100"**, meaning Nvidia Blackwell B200/GB200-class GPUs, with the same \$47.50. It also compares both figures with SemiAnalysis InferenceX estimates for other chips. See [[2026-12-01-deepseek-v4-1-flash-revenue-per-accelerator-hour-inferencex-vs-deepseek]].
 	- **Peak-hour pricing and load**: the window was 16:00–18:00 Beijing time, but revenue is calculated at off-peak prices. Peak prices aren't given.
 	- **Fleet mix**: how much of DeepSeek's V4.1 Flash traffic runs on Ascend vs. the rival.
