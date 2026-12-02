@@ -1,6 +1,6 @@
 tags:: [[enterprise-AI]], [[agents]], [[Anthropic]], [[OpenAI]], [[Databricks]], [[$GOOGL]], [[$MSFT]], [[$AMZN]], [[$SNOW]], [[$NOW]], [[SaaS]], [[inference]], [[ai-model:GPT-6 Astra]], [[ai-effort:high]]
 file-created-at:: 2026-11-16
-file-updated-at:: 2026-11-16
+file-updated-at:: 2026-12-02
 
 - ## Menlo Ventures: 2026 State of Enterprise AI
 
@@ -34,6 +34,7 @@ file-updated-at:: 2026-11-16
 	  | Chinese open-source models | 89% of open-source spending in 2026, per Menlo; Kimi leads at 61%. |
 	  | Post-training | Adoption among AI builders: 6% → 10%; 91% of adopters use outside partners. |
 	- **Menlo's finding**: Buyers prioritize capability over price at the frontier, while open-source competes more strongly for cheaper workloads. Agent caching also lowers blended token prices: cache reads can account for 95% or more of an agent's tokens. (pp. 5-14)
+	- **My pushback** (my [X reply](https://x.com/hzhu_/status/2117639221225881966), 2026-11-03, to [@firstadopter](https://x.com/firstadopter/status/2117630185281302776), who called Google's 21% → 9% API share "more bad news for Google"): the VC data is likely heavily skewed toward startups, while GCP mainly serves larger enterprises.
 
 - ## Applications: coding leads; incumbents retain established workflows
 

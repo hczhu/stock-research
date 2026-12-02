@@ -1,6 +1,6 @@
-tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]]
+tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]]
 file-created-at:: 2026-07-27
-file-updated-at:: 2026-11-06
+file-updated-at:: 2026-12-02
 
 - ## Vibe-Coding Demand Destruction vs. the Operating Cost of SaaS
 	- **Source**: [Own X posts (@hzhu_), July 26–27, 2026](https://x.com/hzhu_/status/2081813745383374922), replying to [@levelsio](https://x.com/levelsio) on declining indie-hacker revenue and quoting [@thericebowlgirl](https://x.com/thericebowlgirl) on a vibe-coded Jira replacement. First-party analysis; the underlying third-party anecdotes are extracted separately.
@@ -33,3 +33,8 @@ file-updated-at:: 2026-11-06
 		- **Above the line — demand that returns to vendors**: multi-user, persistent, must evolve. The moment software acquires users who are not its author, it acquires support load, conflicting requirements, and reliability obligations — the costs AI does not remove.
 	- The mechanism is symmetric in time: AI raises the rate at which organizations *start* internal replacements while simultaneously shortening the time it takes them to discover the operating cost. Expect more build attempts **and** faster reversion, not a monotonic shift away from commercial SaaS.
 	- What would falsify the bounded view: agents that absorb the *operating* burden — triaging support questions, diagnosing regressions, arbitrating feature conflicts — rather than only the authoring burden. That capability, not better code generation, is what would push the line upward into vendor territory.
+
+- ## SaaS reflexivity (added 2026-12-02)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2118816308548755527) (2026-11-06), tagged [[$CRM]].
+	- Soros's theory of reflexivity might be playing out in SaaS:
+		- Investors fear AI coding agents will disrupt SaaS → stocks fall → companies cut costs and lay off engineers → those engineers team up and use AI to build open-source drop-in replacements → SaaS companies get disrupted.

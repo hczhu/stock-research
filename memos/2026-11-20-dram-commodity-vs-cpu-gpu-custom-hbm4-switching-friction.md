@@ -1,6 +1,6 @@
-tags:: [[DRAM]], [[HBM]], [[memory]], [[commoditization]], [[JEDEC]], [[switching-costs]], [[$MU]], [[$000660.KS]], [[$005930.KS]], [[$NVDA]], [[$AMD]], [[$TSM]], [[$MRVL]], [[advanced-packaging]], [[CoWoS]], [[custom-silicon]], [[3D-DRAM]], [[HBF]], [[semiconductor]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[DRAM]], [[HBM]], [[memory]], [[commoditization]], [[JEDEC]], [[switching-costs]], [[$MU]], [[$000660.KS]], [[$005930.KS]], [[$NVDA]], [[$AMD]], [[$TSM]], [[$MRVL]], [[advanced-packaging]], [[CoWoS]], [[custom-silicon]], [[3D-DRAM]], [[HBF]], [[semiconductor]], [[$SKHY]], [[SK-hynix]], [[Micron]], [[TSMC]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-20
-file-updated-at:: 2026-11-22
+file-updated-at:: 2026-12-02
 
 - ## Why DRAM is more of a commodity than CPUs and GPUs, and how custom HBM4 erodes the rule
 	- **Source**: a discussion between the owner and a friend about memory vendors' long-term moats, fact-checked by an AI assistant (user-provided text and two table screenshots, November 2026). The figures and dated events come from that AI answer. Where the repo has the same point, the matching memo is linked. Points the repo doesn't confirm are marked as unverified.
@@ -119,6 +119,11 @@ file-updated-at:: 2026-11-22
 
 - ## Counter-argument: custom base dies commoditize memory makers further (added 2026-11-22)
 	- **Source**: [Gemini Advanced, “Fact-Checking HBM4 Pricing Arguments,” November 22, 2026](https://share.gemini.google/afn2XlcNJyHA), including the original X exchange with Dawson Lee (@LiDaosen). Gemini’s answer is an interpretation; the table distinguishes company disclosures from reporting and inference.
+	- **X thread** (2026-11-22), replying to [@LiDaosen](https://x.com/LiDaosen/status/2124489580225187968)'s post on a levered memory-call round trip:
+		- My opening [question](https://x.com/hzhu_/status/2124546062040056190): will AI permanently lift overall DRAM demand, and is custom HBM4 much less of a commodity than conventional DRAM, making DRAM vendors less cyclical than before?
+		- My [reply](https://x.com/hzhu_/status/2124585857017606611) to Lee's [base-die argument](https://x.com/LiDaosen/status/2124582091946119211) is the counterargument below. I then posted a [Gemini fact-check](https://x.com/hzhu_/status/2124587704092692847) of both sides ([chat](https://share.gemini.google/dQYkl0zGHipi)). Its verdict: Lee overstates how much pricing power memory makers lose, while the co-design counterargument underestimates how aggressively Nvidia uses a standardized custom base die to preserve buyer leverage.
+		- **My takeaway** ([post](https://x.com/hzhu_/status/2124588814102634911)): the right move for investors is to buy [[$TSM]], which has been winning and is set to win even more.
+		- My follow-up [question](https://x.com/hzhu_/status/2124589765748240613) (tagged [[$MU]], [[$SKHY]]): will memory vendors gain or lose pricing power once HBM, not conventional server DRAM, becomes their main revenue source? The next section covers it.
 	- **Lee’s argument**: When the accelerator designer controls the custom controller and a foundry makes the base die, the memory maker no longer controls the incremental logic IP. Lee argues this weakens the memory vendor’s pricing power and leaves it mainly supplying the DRAM stack.
 	- **Counterargument in the exchange**: A GPU or custom accelerator cannot treat an HBM stack like a socketed DDR5 DIMM. The memory vendor still co-designs and qualifies the stack with the accelerator designer and its manufacturing partners.
 	- | Layer or issue | What the evidence supports |

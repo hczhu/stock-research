@@ -1,6 +1,6 @@
 tags:: [[$AMZN]], [[Amazon]], [[AWS]], [[Trainium]], [[Graviton]], [[Bedrock]], [[Firecracker]], [[agents]], [[advertising]], [[e-commerce]], [[logistics]], [[robotics]], [[Amazon Leo]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-22
-file-updated-at:: 2026-11-22
+file-updated-at:: 2026-12-02
 
 - **Company**: Amazon (\$AMZN)
 - **Date**: 2026-11-22. Converted from the owner's Google Doc ["Amazon \$AMZN Investment thesis"](https://docs.google.com/document/d/16qpoPIxdRiEW-KMB-GVKHFt7OYmWykVjYNSMEgCMHe4/edit).
@@ -59,6 +59,8 @@ file-updated-at:: 2026-11-22
 		- AI agents need secure, isolated, lightweight environments to run tools, and containers are often not isolated enough. That requirement resembles some non-AI workloads, such as Databricks' large-scale multi-tenant data processing, which AWS has supported for years.
 		- AWS released Firecracker in 2018 and published a paper on it in 2020. Claude Code on the web running on Firecracker microVMs is a good example of AWS applying that lead to the AI agent ecosystem.
 		- **Related**: [[2026-09-18-cpu-shortage-agents-cloud-capacity]], [[2026-11-19-modal-bernhardsson-gpu-prices-capacity-sandboxes]].
+	- **AWS has almost 500 services (2026-11)**: AWS built an open-source emulator for local testing against its services. Its source code gives a convenient glimpse into the cloud's breadth: almost 500 services. Source: my [X post](https://x.com/hzhu_/status/2122431586503413782) (2026-11-16).
+	- **AWS sells Trainium to external customers as a complete data center AI solution (2026-12, re:Invent)**: see [[2026-12-02-x-post-aws-trainium-full-stack-ai-solution]].
 	- **Amazon bought Globalstar**: the doc has only the heading. Bloomberg puts the deal at **\$11.6B**, alongside about 300 Leo satellites in orbit ([[2026-06-28-bloomberg-andy-jassy-amazon-ai-boom]]).
 	- **Are customers and users happy? Are vendors and partners happy?** Not yet filled in.
 	  
