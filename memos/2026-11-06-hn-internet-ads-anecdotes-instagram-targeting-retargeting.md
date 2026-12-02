@@ -1,9 +1,9 @@
 tags:: [[$META]], [[Meta]], [[Instagram]], [[$AMZN]], [[$GOOGL]], [[$PG]], [[advertising]], [[ad-targeting]], [[retargeting]], [[brand-advertising]], [[performance-advertising]], [[small-business]], [[pricing-power]], [[Hacker News]], [[ai-model:Opus5.5]], [[ai-effort:medium]]
 file-created-at:: 2026-11-06
-file-updated-at:: 2026-11-06
+file-updated-at:: 2026-12-02
 
 - ## Internet ads, from users' side: Instagram's targeting stands out, and retargeting persists because the numbers favor it
-	- **Source**: User-provided Hacker News thread excerpts (commenters include mkehrt, HWR_14, WarmWash, pocksuppet, sublinear, CosmicShadow). These are first-hand anecdotes from a tech-savvy audience, not data. Related: [[META-2026-Q2]], [[2026-08-03-stratechery-meta-timing-problems-financial-tail]], [[2026-07-23-google-search-advertiser-extraction-claims-audit]].
+	- **Source**: [Hacker News thread](https://news.ycombinator.com/item?id=50378942), shared in my [X post](https://x.com/hzhu_/status/2118776972562350126) (2026-11-06). User-provided Hacker News thread excerpts (commenters include mkehrt, HWR_14, WarmWash, pocksuppet, sublinear, CosmicShadow). These are first-hand anecdotes from a tech-savvy audience, not data. Related: [[META-2026-Q2]], [[2026-08-03-stratechery-meta-timing-problems-financial-tail]], [[2026-07-23-google-search-advertiser-extraction-claims-audit]].
 	- **Thesis**: The thread contains three separate ideas about ads. First, **"dumb" ads persist because they work on the metric**: showing someone the blender they just bought is what the numbers reward. Second, **brand advertising works by repetition, not quality** ("Pantene, Pantene, Pantene"). Third, **Instagram is singled out, unprompted and repeatedly, as the one place where targeted ads feel useful**, especially for niche products from small brands. For Meta, that perception is the moat. The question raised in the thread is whether Meta keeps the surplus by raising ad prices.
 - ## The anecdotes
 	- | Anecdote | What it shows | Read |

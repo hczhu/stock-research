@@ -1,9 +1,10 @@
 tags:: [[$MU]], [[$000660.KS]], [[$SKHY]], [[$005930.KS]], [[DRAM]], [[HBM]], [[DDR5]], [[memory]], [[memory-cycle]], [[bear-case]], [[LTA]], [[strategic-customer-agreements]], [[inventory]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-25
-file-updated-at:: 2026-11-25
+file-updated-at:: 2026-12-02
 
 - ## Memory-cycle bear case: three "consensus blindspots" at a semiconductor top
 	- **Source**: an unattributed post supplied by the user (November 2026), tagged \$MU and \$SKHY.
+	- **X thread**: the post is by [@LiDaosen](https://x.com/LiDaosen/status/2125296751091368279). My [reply](https://x.com/hzhu_/status/2125433679610835172) (2026-11-24): did buyers pay cash deposits and sign take-or-pay agreements in the FY23 cycle, and do they make a difference? The repo check of that point is under "Testing each claim" below.
 	- **Thesis (the author's)**: today's pushback on the memory-cycle-top thesis repeats three classic blindspots.
 		- **Guidance lags**: management guidance and the absence of oversupply forecasts from the sell side mean nothing at a cyclical top.
 		- **HBM isn't isolated**: HBM capacity is not insulated from commodity DRAM.

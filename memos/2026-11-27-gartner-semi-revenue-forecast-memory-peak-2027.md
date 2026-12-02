@@ -1,6 +1,6 @@
 tags:: [[semiconductor]], [[Gartner]], [[forecast]], [[memory]], [[DRAM]], [[NAND]], [[HBM]], [[memory-cycle]], [[$MU]], [[$000660.KS]], [[$005930.KS]], [[$NVDA]], [[$TSM]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-27
-file-updated-at:: 2026-11-27
+file-updated-at:: 2026-12-02
 
 - ## Gartner's updated forecast: memory becomes over half of semiconductor revenue, peaks in 2027 and dips in 2028
 	- **Source**: two versions of a chart titled "In Demand: Memory chips are surging in revenue, outpacing growth for other types, including those that handle processing and power," source **Gartner**. The chart style suggests the Wall Street Journal (user-provided screenshots, November 2026). Values are as labeled on the charts, in trillions of dollars. 2026–2028 are forecasts.
@@ -51,3 +51,8 @@ file-updated-at:: 2026-11-27
 	- **Supply discipline in 2027–28**: Micron and SK hynix both see 2027–28 supply **tighter** than 2026. SK hynix expects demand to exceed supply **through 2030** ([[MU-2026-Q3]], [[SKHY-2026-Q3]]). Gartner's 2028 dip is therefore more cautious than the vendors' outlooks. It is closer to the memory-cycle-top bear arguments ([[2026-11-25-memory-cycle-top-three-consensus-blindspots-bear-case]]), though far milder than a typical bust.
 	- **Valuation**: if memory revenue falls 8% in 2028 after a 4× rise, earnings at that point are near-peak. That is the same point as the "P/E of 3 isn't cheap" argument ([[2026-11-05-veteran-investor-memory-pe3-not-cheap-lta-skepticism]]).
 	- **Non-memory's steady growth**: 25–33% a year is driven by AI logic (Nvidia, custom ASICs, TSMC). Memory rising above half of industry revenue is historically unusual. It reflects memory pricing more than unit volume.
+
+- ## The market discounts memory: revenue parity, a 4× market-cap gap (my X post)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2126375457704817141) (2026-11-27).
+	- Memory and non-memory semiconductor companies are projected to have similar revenue in 2028, about **\$1.2T** each (the 2028 row above).
+	- Non-memory companies, mainly chip designers and foundries, have a combined market cap of **\$11T**, vs **\$2.8T** for memory companies. And the largest memory company, Samsung, also has non-memory businesses.

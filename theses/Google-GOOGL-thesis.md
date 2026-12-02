@@ -1,6 +1,6 @@
-tags:: [[$GOOGL]], [[search]], [[advertising]], [[YouTube]], [[Google-Cloud]], [[TPU]], [[Gemini]], [[Waymo]], [[AI]], [[agents]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[$GOOGL]], [[search]], [[advertising]], [[YouTube]], [[Google-Cloud]], [[TPU]], [[Gemini]], [[Waymo]], [[AI]], [[agents]], [[$GOOG]], [[Google]], [[$UBER]], [[Uber]], [[$TSLA]], [[Tesla]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-17
-file-updated-at:: 2026-11-17
+file-updated-at:: 2026-12-02
 
 - **Company**: Alphabet / Google ($GOOGL, $GOOG)
 - **Date**: 2026-11-17 (converted from the owner's Google Doc "Google \$GOOG - investment thesis", exported as PDF)
@@ -42,6 +42,11 @@ file-updated-at:: 2026-11-17
 		  2. **Upper-funnel opportunity**: AI Mode queries tend to be upper-funnel searches with high-value commercial intent, while traditional Search skews to the lower funnel. This could make AI Mode ads more like Meta's ads.
 		  3. **Competitive click-through rates**: sponsored product listings get click-through rates similar to organic listings.
 		  4. **Expanding ad coverage**: Google is showing AI Mode ads to more users and across more queries.
+		- **Source**: my [X post](https://x.com/hzhu_/status/2117413934550651176) (2026-11-02).
+		- **Follow-up replies (2026-11-03)**:
+			- To [@iguptapankaj](https://x.com/iguptapankaj/status/2117450107381751918), who said upper-funnel AI Mode queries reward ads that help users compare options: "Exactly. It's expanding Google ad TAM." ([reply](https://x.com/hzhu_/status/2117656170181841049))
+			- To [@SnowballlNotes](https://x.com/SnowballlNotes/status/2117542733598658628), who compared today's AI-search worries with Facebook's post-IPO scare that mobile screens couldn't fit as many ads: an apt analogy. Facebook went through another, similar monetization lag when Instagram Stories didn't have enough ads for a time, which Ben Thompson highlighted recently. ([reply](https://x.com/hzhu_/status/2117657136012702052))
+		- **Follow-up reply (2026-11-22)** ([link](https://x.com/hzhu_/status/2124591439850148257)), to [@siyul](https://x.com/siyul/status/2124552497088065950)'s "Today's Google might be Microsoft 20 years ago": Google is not Microsoft 20 years ago; Azure wasn't even announced then. Google has a booming new business line in AI cloud + AI hardware and a promising long shot in Waymo, while its "legacy" businesses still grow double digits. Search revenue will very likely reaccelerate over the next few quarters once ads roll out in AI Overviews and AI Mode.
 	- **TPU system "resale" business (2026Q3)**: Google sells TPU systems to large customers and deploys them in the customers' own data centers. A TPU system is hardware, system software and compilers, plus optical networking and other components, assembled as one system. Per the owner's X post summarizing the CFO's explanation, Google fronts the cash to build these systems **as inventory for sale** rather than keeping them as its own cloud infrastructure:
 		- 1. **Signed agreement**: added to backlog, not revenue.
 		  2. **Build the systems**: inventory rises and cash goes out.
@@ -49,6 +54,7 @@ file-updated-at:: 2026-11-17
 		  4. **Collect payment**: the receivable becomes cash. Installation, support and warranty are recognized as service revenue as delivered.
 		- **What to monitor**: inventory on the balance sheet. Alphabet's inventory rose from **\$2.44B** at Dec 31, 2025 to **\$9.99B** at June 30, 2026 and **\$13.31B** at Sep 30, 2026 (10-Q filings). The owner reads this as a business that is, at minimum, multibillion-dollar. Management expects the vast majority of TPU system revenue in 2027.
 		- Related: Google's conditional TPU repurchase rights in [[2026-10-29-google-tpu-repurchase-guarantees]].
+		- **Source**: my [X post](https://x.com/hzhu_/status/2117687946983989275) (2026-11-03).
 	  
 	  ---
 - ## Secular Trends as Tailwinds
@@ -87,6 +93,7 @@ file-updated-at:: 2026-11-17
 - ## Anecdotes & Opinions
 	- | Date | Source | Anecdote / Opinion | Signal direction |
 	  |---|---|---|---|
+	  | 2026-11-18 | My [X post](https://x.com/hzhu_/status/2123171617161539656), quoting [@julia_n_daniel](https://x.com/julia_n_daniel/status/2123119690549715431) on a Waymo blocking the shallowest lane of a flooded SF street | A rough edge case for autonomous driving. Achieving human-level autonomy in all conditions still requires general intelligence and a human-level understanding of the physical world. Tagged [[$UBER]], [[$GOOG]], [[$TSLA]] | cautious (full autonomy, Waymo) |
 	  | 2026-03 | Unnamed research note (translated from Chinese) | Google TPU demand is strong and 2027 capacity is already sold out. Shipment demand far exceeds the 6M units the note's earlier report expected, with upside from external sales through the Broadcom project | bullish |
 	  | 2026-02 | Ben Thompson, Stratechery | See the quote below | bullish (resilience) |
 	  | Before 2026-05 | The owner's own Gemini use | Asked "Find my two cars' license plate numbers," Gemini found both plates from the owner's personal data, noticed one car's registration was due on May 2, 2026, and offered to set a calendar reminder | bullish (personal-context agent) |

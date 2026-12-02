@@ -1,9 +1,10 @@
-tags:: [[Anthropic]], [[$ANT]], [[OpenAI]], [[$GOOGL]], [[$RDDT]], [[ElevenLabs]], [[Brave]], [[web-search]], [[voice-AI]], [[vertical-integration]], [[data-licensing]], [[consumer-AI]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[Anthropic]], [[$ANT]], [[OpenAI]], [[$GOOGL]], [[$RDDT]], [[ElevenLabs]], [[Brave]], [[web-search]], [[voice-AI]], [[vertical-integration]], [[data-licensing]], [[consumer-AI]], [[$GOOG]], [[Google]], [[Reddit]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-30
-file-updated-at:: 2026-11-30
+file-updated-at:: 2026-12-02
 
 - ## Anthropic buys its voice and web-search layers from third parties; OpenAI and Google build theirs
 	- **Source**: user-provided research notes (November 2026), checked against Anthropic's [subprocessor list](https://www.anthropic.com/subprocessors) (viewed 2026-11-30) and Reddit's public [robots.txt](https://www.reddit.com/robots.txt) (viewed 2026-11-30). The details of the voice architectures come from the notes and weren't independently verified.
+	- **X posts**: my [X post](https://x.com/hzhu_/status/2127202401400819784) (2026-11-29) states the Brave and Reddit point quoted below. It quotes my earlier [post](https://x.com/hzhu_/status/2122769959537549795) (2026-11-17, tagged [[$GOOG]], [[$RDDT]]): Google's AI agent has an unfair advantage thanks to its gigantic search index. Claude and Muse can't scrape Reddit content on demand, while Gemini can look up Google's index at lightning speed, and Reddit happily allows Google's extensive crawling because it brings traffic and users.
 	- **Thesis (the owner's view)**: Claude's consumer products rely more on outside vendors than Google's and OpenAI's do, in two layers:
 		- **Voice**: Claude's voice output comes from **ElevenLabs** text-to-speech, while OpenAI runs its own native audio model (**GPT-Live**).
 		- **Web search**: Claude searches the web through **Brave** (plus other vendors). Reddit **blocks outside crawlers**, while OpenAI and Google **pay Reddit** for access. "Without a comprehensive web index, the Claude chatbot is at a significant disadvantage when it comes to information gathering and analysis."
