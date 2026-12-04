@@ -1,6 +1,6 @@
 tags:: [[OpenAI]], [[Anthropic]], [[$ANT]], [[ARR]], [[revenue-forecast]], [[valuation]], [[fundraising]], [[FUNDA]], [[Financial Times]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-02
-file-updated-at:: 2026-12-02
+file-updated-at:: 2026-12-04
 
 - ## Third-party forecasts: OpenAI at \$35B (2026) → \$105B (2027), Anthropic at \$140–150B (2027); ARR growth alternates between the two labs
 	- **Sources** (user-provided screenshots, November 30, 2026):
@@ -51,6 +51,7 @@ file-updated-at:: 2026-12-02
 		  | 2Q26 | +\$33.7bn | 10% (~\$3.3bn) | **90%** (~\$30.4bn) |
 		  | 3Q26 | +\$37.6bn | **58%** (~\$21.7bn) | 42% (~\$15.9bn) |
 		  | 4Q26E | +\$26.9bn | 26% (~\$6.9bn) | **74%** (~\$20.0bn) |
+	- **Update (2026-12-04)**: the WSJ reports OpenAI's ARR was **\$50B at the end of November**, about flat since September and nearly 20% below its internal outlook. FUNDA's model (~\$54.6B) was about \$4.6B too high ([[2026-12-04-wsj-openai-trails-q4-revenue-targets-arr-flat-50b]]).
 	- **Full year (memo calculation)**: in 2026, Anthropic adds about **\$82bn** of ARR (from ~\$9bn to ~\$91bn) and OpenAI about **\$37bn** (from ~\$20bn to ~\$57bn).
 
 - ## Fundraising (FT excerpt)
