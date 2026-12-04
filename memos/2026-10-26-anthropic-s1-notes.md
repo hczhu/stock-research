@@ -1,6 +1,6 @@
 tags:: [[$ANT]], [[Anthropic]], [[AI]], [[AI-labs]], [[IPO]], [[compute]], [[inference]], [[profitability]], [[compute-multipliers]], [[multi-chip]], [[$AMD]], [[$NVDA]], [[$AMZN]], [[$GOOGL]], [[Trainium]], [[TPU]], [[Altimeter]], [[SemiAnalysis]]
 file-created-at:: 2026-10-26
-file-updated-at:: 2026-12-02
+file-updated-at:: 2026-12-04
 
 - ## How Claude Creates Value for Customers (S-1 "How Claude Drives Value for Customers", added 2026-11-30)
 	- **Source**: S-1 Business section (user-provided text).
@@ -58,6 +58,14 @@ file-updated-at:: 2026-12-02
 - ## Growth and Profitability Inflection
 	- Quarterly revenue rose from **\$0.376B in Q1 2025 to \$11.555B in Q2 2026**. Q2 2026 revenue grew **1,368% year over year** and approximately **144% sequentially**.
 	- The scale driver was broader enterprise usage: customers generating at least **\$100,000 of trailing-12-month revenue** increased from approximately **400 in March 2025 to more than 6,000 in June 2026**, a greater-than-15x expansion.
+	- **Run-Rate Revenue after Q3: \$81B at October 31, 2026** (424B4 and amended S-1, added 2026-12-04): Run-Rate Revenue "was approximately **\$81 billion as of October 31, 2026, up \$10 billion from September 30, 2026**." It is the only revenue growth data point disclosed beyond Q3.
+		- **Definition (S-1)**: consumption-based fees in the trailing **28 days × 13**, plus monthly subscription fees at the measurement date **× 12**. It is an operating metric, not GAAP revenue or a forecast.
+		- *Memo calculations*:
+			- **Growth**: from about \$71B to about \$81B is about **+14% in one month**.
+			- **Versus Q3 revenue**: Q3 2026 revenue of \$16.96B annualizes to about \$67.8B. The September 30 run rate of \$71B was about 5% above that, consistent with growth within the quarter.
+			- **Monthly level**: \$81B a year is about **\$6.75B a month** of revenue-generating activity at the end of October.
+		- **The S-1's caveats**: Anthropic expects Run-Rate Revenue growth "to decline over time," possibly "significantly and more rapidly than we anticipate." Run rate includes customers later found to be violating usage terms, whose revenue "would not be expected to recur" (see "Financial Line Item Definitions").
+		- **Third-party estimate**: FUNDA's model had about \$81.0B for October ([[2026-12-02-openai-anthropic-arr-seesaw-2027-revenue-forecasts]]), matching the disclosure.
 	- **Customer Usage Patterns** (S-1 MD&A, user-provided, added 2026-11-29):
 		- **What drives usage**: revenue "is influenced by customer usage patterns, which are impacted by the frequency and capability of **new model version releases**, as well as **seasonal trends**." Both can make results vary from period to period.
 		- **New models carry the revenue**: "The continuous and overlapping cadence of new model version releases is inherent to remaining at the frontier of AI development." Model versions **released in the six months to September 30, 2026** accounted for **over 80% of Q3 2026 revenue**.
