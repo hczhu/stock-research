@@ -16,6 +16,7 @@ file-updated-at:: 2026-12-04
 	  | [Thrasio (marketplace aggregator)](https://www.thrasio.com/resources/blog) | [Invent Like an Owner](https://inventlikeanowner.com/blog/) |
 	  | [Amazon IR](https://ir.aboutamazon.com/overview/default.aspx) | [Unhedged transcripts](https://www.unhedged.com/companies/5c548a21453c8c631e62dafc/AMZN/transcripts/) |
 	  | [TickerTick feed](https://dev.tickertick.com/ticker/AMZN/feed) | [TIKR financials](https://app.tikr.com/stock/financials?cid=20765463&tid=126910337&ref=44dh9i) |
+	  | [Amazon numbers (owner's spreadsheet)](https://docs.google.com/spreadsheets/d/1X-Vr0T6Sv2PEQOpeFte4Bgxb7GhxFaRSY1uDg7_tpYo/edit?gid=1632231292#gid=1632231292) | |
 	- **Earnings notes in the repo**: [[AMZN-2026-Q2]], [[AMZN-2026-Q3]].
 	  
 	  ---
