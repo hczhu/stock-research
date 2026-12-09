@@ -220,6 +220,41 @@ file-updated-at:: 2026-12-09
 	- CTO exit (Rajeev Rajan) in March 2026 on same day as 1,000-person layoff was messy (stack-ranking culture clash, Statsig vendor controversy); but employee sentiment improved post-departure.
 	- March 2026 restructuring rationale: self-fund AI + Enterprise Sales investment, accelerate path to GAAP profitability, move faster with dedicated leadership.
 	- ---
+- ## Engineering Hiring and Internal Culture
+	- **Source**: a user-supplied summary of Reddit discussion (r/leetcode and others) from 2025–2026 candidates and current and former Atlassian engineers. It also cites Levels.fyi pay medians. These are self-reported anecdotes and crowd-sourced figures, not company disclosures, and weren't independently checked.
+	- **Consensus**: a **high, unforgiving hiring bar**, **competitive total pay** (near-FAANG through RSUs), and a **high-pressure, stack-ranked culture**. The biggest draw is fully remote work ("**Team Anywhere**").
+	- ### Hiring practices and interview bar
+		- **A long, rigid loop of 5–7 rounds**: it often starts with a Karat screen (candidates may get two attempts, with the better score counted). Then come coding or code design, system design, a Values round and a Hiring Manager round. Many candidates describe the bar as requiring near-flawless execution.
+		- **Small mistakes and rigid rubrics can sink offers**:
+			- A P40 candidate on r/leetcode was rejected outright, not even a "lean hire," after solving a data-structures problem plus two follow-ups with tests. The candidate cited a minor TreeSet bug that they caught and fixed themselves.
+			- A P50 frontend candidate failed a first system-design round for proposing REST over GraphQL, despite being told "there is no single right answer." The candidate passed only on a retake, after tailoring answers to what the interviewers wanted to hear.
+		- **Behavioral and Hiring Manager rounds are major filters**: interviewers and candidates both say coding isn't always the hardest part. Senior engineers often fail or get down-leveled in the management round if their impact stories don't match Atlassian's leveling expectations. The hiring manager effectively holds a veto.
+		- **Frequent down-leveling and slow recruiting**:
+			- Loops often take months, for example 4 months for one candidate.
+			- Candidates are down-leveled over a single weaker round, for example an engineer with 11 years of experience, or a P50 candidate landing at P40.
+			- Recruiters occasionally go silent. One candidate turned down higher offers to get remote work, then was ghosted after negotiating.
+	- ### Compensation
+		- **Strong total pay, driven by equity**: current and former employees call overall pay comparable to FAANG. Base salaries can feel modest or geographically discounted, for example about **8% lower** outside top hubs like Sydney and Melbourne.
+		- **Levels.fyi US medians** (often cited on Reddit):
+			- | Level | Median total pay |
+			  |---|---|
+			  | P30 | ~\$168K |
+			  | P40 | ~\$254K |
+			  | P50 (Senior) | ~\$419K |
+			  | P60 | ~\$477K |
+		- **A first-hand offer**: a P50 (Senior) candidate in Oceania reported about **\$160K base**, about **\$360K of stock over 4 years** (~\$90K a year), plus an annual performance bonus.
+		- **Tight bands and stock swings**: pay is formula-driven, with little room to negotiate base salary unless the candidate pushes hard or holds competing offers. RSUs are a large share of pay, especially at P50 and above, so employees often debate the upside and volatility of Atlassian's stock.
+	- ### Engineering culture
+		- **APEX and stack ranking dominate the complaints**:
+			- The most common criticism from current and former engineers is **APEX**, Atlassian's performance-review system. Employees describe a forced distribution that targets about **10% of staff for the bottom two ratings**, which leads to performance improvement plans and exits.
+			- Long-tenured engineers say it created a "**hunger games**" mentality. Developers chase visible metrics that look good in reviews (PRs, tickets, high-visibility features) at the expense of collaboration.
+			- After sustained internal backlash, Atlassian moved APEX from **twice a year to once a year**. Staff say the underlying stack-ranking pressure remains.
+		- **No coasting at senior levels**: a P50 engineer with 3.5 years at Atlassian said workload and expectations are consistently high, and every project has to translate clearly into measurable impact by review time. Former staff often contrast today's corporate, top-down culture with Atlassian's famously relaxed "unicorn" reputation of four to five years ago.
+		- **Why people stay**:
+			- Defenders on Reddit point out that high pay combined with Team Anywhere remote flexibility is increasingly rare.
+			- One employee noted that the bottom 10% dominate the online complaints, while **45%** of employees are rated above "meets expectations" (**30%** exceeds, **15%** greatly exceeds).
+			- On a good team, steady delivery still brings autonomy, strong peers and perks that beat most large tech companies.
+	- **Links to the rest of the thesis**: the stack-ranking culture clash also appears under Innovative Culture (the March 2026 CTO exit and layoff). Heavy RSU pay is part of the SBC concern under Pre-Mortem and Friendly to Shareholders.
 - ## Vibe Checks
 	- **What do you like most?**
 		- The Teamwork Graph is a genuine AI moat — it knows your org's context in ways a generic LLM cannot. Rovo agents built on this graph have a defensible position that Glean and others must fight uphill to replicate at scale. The 120%+ NRR and first \$1B Cloud quarter signal the enterprise up-market is working.
