@@ -1,6 +1,6 @@
 tags:: [[Atlassian]], [[TEAM]], [[SaaS]], [[enterprise-software]], [[ITSM]], [[developer-tools]], [[AI]], [[collaboration]]
 file-created-at:: 2026-07-04
-file-updated-at:: 2026-11-12
+file-updated-at:: 2026-12-09
 
 - **Company**: Atlassian Corporation (TEAM)
 - **Original thesis date**: 2026-06-05
@@ -190,6 +190,16 @@ file-updated-at:: 2026-11-12
 	  | Cloud migration wave | 25% of Atlassian revenue still on Data Center; forced migration to Cloud by 2029 = recurring revenue repricing upside |
 	  | IT complexity growth | More tools = more ITSM tickets; JSM/CSM benefit from enterprise IT sprawl |
 	  | Regulation-driven security demand | Government Cloud GA, FedRAMP High and IL5 compliance — opens public sector TAM |
+	- ### Debate: Do Coding Agents Shrink the Coordination Tax? (FY2027 Q1 call, Nov 5, 2026)
+		- **Source**: Q&A on the [[TEAM-2026-Q3]] earnings call (FY2027 Q1, November 5, 2026), transcript p. 7. Fatima Boolani (Citi) asked; Mike Cannon-Brookes answered.
+		- **The analyst's bear case**: as software development moves from agile to an AI-driven development life cycle, with agent coding as the default, the coordination and collaboration tax between human engineers shrinks and agents collaborate more seamlessly. Jira and Confluence exist to drive that collaboration, so what happens to their monetization?
+		- **Cannon-Brookes' answer**: "we disagree on this question." The value of Jira and Confluence for coordination "is even stronger" in the AI era. The arguments:
+			- **Humans still direct the work**: people initiate work, set intent, apply intuition, guide agents and handle exceptions. Agentic work therefore has to be brought into a collaboration platform. Atlassian shipped a series of features bringing agentic sessions into Jira at Team '26 Europe.
+			- **More work means more coordination**: the amount of work will rise "precipitously," and the coordination tax rises with it. "If you're trying to understand 10x as much work, you need to understand more coordination, more connections." The context Jira and Confluence hold, an organization's work history and planned work, is among the most essential ingredients.
+			- **Agents already rely on it**: Atlassian is in "the top handful of MCP servers" at all the major foundation labs, used for writing as well as reading. The same quarter's letter reports 2M+ monthly MCP users and 15M+ daily MCP tool calls (see [[TEAM-2026-Q3]]).
+			- **Coding spreads beyond engineering**: people in finance, marketing, HR and other areas now write code. That makes connecting technology teams with business teams a bigger coordination challenge, and a larger opportunity for Atlassian, than ever.
+			- **Customer example**: Morgan Stanley, announced at Team '26 Europe, is moving Jira and Confluence to Cloud at large scale and rolling out Rovo to thousands of users. Its reasons are software development, a better view across teams, and connecting technology teams with business teams.
+		- **My read: the two were answering different questions**: Boolani framed the question within a software development team, where agents taking over coding reduce handoffs between human engineers. Cannon-Brookes zoomed out to the whole company and its departments. More work, and code written by more departments, means more coordination between teams and between departments going forward. Both can hold at once: coordination inside an engineering team may shrink while coordination across teams and departments grows.
 	- ---
 - ## Innovative Culture
 	- Founded 2002 in Sydney; bootstrapped for years before IPO. Mentality: "Take the Long View" and "Take Responsibility."
