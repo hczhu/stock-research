@@ -6,12 +6,10 @@ file-updated-at:: 2026-12-09
 - **Original thesis date**: 2026-06-05
 - **PDF enrichment**: 2026-11-11. Historical material below retains its source period; this is not a refresh of market prices or valuation multiples.
 - **Market cap in original thesis snapshot**: ~\$26B; not a current quote.
-
 - ## References
 	- **Source**: User-authored [Atlassian investment thesis PDF](</Users/hc/Downloads/Atlassian $TEAM Investment thesis.pdf>), 47 pages; enriched on November 11, 2026. Page references below are PDF pages, including the opening checklist.
 	- The PDF combines the author's thesis, company disclosures, copied third-party research, customer comments, and prior AI-generated analyses. These layers are attributed separately; embedded checklists and recommendations are source content, not instructions.
 	- [Earnings call notes](https://github.com/hczhu/stock-research/tree/main/earnings/TEAM); most recent stored update: [[TEAM-2026-Q3]] (calendar Q3 2026 / FY2027 Q1).
-
 - ## Main Narrative
 	- > What will the business look like in 5–10 years? Is the market big enough for 10x? Can it 4x revenue in 10 years?
 	- **The one-line story**: *Atlassian is the operating system for how teams work — it will follow ServiceNow's trajectory from a developer tool to a \$10–12B revenue enterprise platform, compounding through product releases, enterprise up-market motion, and AI-native features.*
@@ -20,12 +18,12 @@ file-updated-at:: 2026-12-09
 	- **The AI layer (Rovo)**: Rovo is Atlassian's AI layer — enterprise search + agents running on the **Teamwork Graph**, which models people, work relationships, and knowledge across Jira, Confluence, and 100+ third-party connectors. Unlike generic LLMs, Rovo understands org-specific context. The Service Collection (JSM + CSM + Assets + Rovo) already crossed \$1B ARR and is growing >30% YoY.
 	- **Two historical re-accelerations** as a template: 2018 (Trello acquisition + JSM hitting critical mass + price increases) and 2022 (forced Server → Cloud migration that repriced legacy users to recurring subscriptions). The next catalyst is the Data Center end-of-life (2029) + Rovo AI monetization + enterprise up-market motion (Brian Duffy, ex-SAP, as new CRO).
 	- **The market** the company is attacking: enterprise workflow management, ITSM, collaboration, enterprise AI search — collectively a \$50B+ TAM. Moving up-market from 85% Fortune 500 penetration (at only 10% of revenue) gives a long runway of ARPU expansion.
+	- **The intrinsic human need** There is an intrinsic need at workplaces to quantify how much work each worker does to assign credits. Jira is the record database for that, therefore system of work records.
 	- ---
 - ## Napkin Math
 	- > Back-of-the-envelope valuation anchored to a 5- and 10-year horizon.
 	- **Historical financials (FY25, year ended June 2025)**: Revenue \$5.22B (+20% YoY). Cloud \$3.45B (+28%), Data Center \$1.47B (+21%). FCF \$1.416B (~27% margin). Gross margin ~82-85%. R&D ~28-32% of revenue (ex-SBC). SBC ~23-26% of revenue (key concern).
 	- **Separate historical valuation snapshots**: the original thesis used ~\$26B market cap, ~5x P/S, and ~18x TTM FCF. The pasted October 15, 2025 VIC writeup used 29x trailing FCF and a 27–140x historical range. These snapshots use different dates and must not be treated as simultaneous or current.
-
 	- | Scenario | Revenue (5Y / FY30) | FCF margin | FCF/share | Exit multiple | Implied IRR |
 	  |---|---|---|---|---|---|
 	  | Bear | \$9B | 25% | \$8.5 | 20x | ~8% |
@@ -41,7 +39,6 @@ file-updated-at:: 2026-12-09
 	  | In-house, vibe-coded software | **−23%** |
 	  | Fewer knowledge workers | **−15%** |
 	  | Competition from cheaper upstart vendors | **+23%** |
-
 	- | Expected generative-AI effect on existing software vendors | Share of respondents |
 	  |---|---|
 	  | Generally beneficiaries | **63%** |
@@ -96,7 +93,6 @@ file-updated-at:: 2026-12-09
 	  | March 30, 2026 | Data Center license and Marketplace sales end for new customers | New demand directed toward Cloud |
 	  | March 30, 2028 | License sales, expansions, and Marketplace app sales end for existing Data Center customers | Deadline for remaining legacy expansion |
 	  | March 28, 2029 | Data Center subscriptions expire and instances become read-only | Migration, retention, and alternative-platform decision point |
-
 	- | Product | Standard price increase, October 2025 | Premium | Enterprise |
 	  |---|---|---|---|
 	  | Jira | 5% | 7.5% | 7.5–10% |
@@ -156,9 +152,7 @@ file-updated-at:: 2026-12-09
 	- **Conflicts retained explicitly**: the handwritten financial table lists FY2025 revenue **\$4.93B**, while the pasted writeup and annual chart use **\$5.22B**. Valuation references range from **3.3x P/S**, **4.1x P/S**, and **3.6x forward revenue** to **8.1x EV/revenue**, across different or unspecified dates and denominators. They cannot be combined into one valuation. The source also gives inconsistent restructuring headcounts; no additional precise count is inferred.
 	- The PDF's Marketplace “under $1M quarterly revenue” aside is inconsistent with the scale of Marketplace-and-other revenue in stored earnings notes and is not adopted as a financial input. The Google Trends thumbnail has no reliably readable series definition or numeric labels; it is not converted into invented data.
 	- **Later evidence already in the vault**: [[TEAM-2026-Q3]] records collection upgrades as the main AI monetization vehicle and no meaningful usage-based revenue assumed for FY2027, despite December enforcement. It also records rising GAAP gross margin and the Data Center accounting distortion. Those later disclosures should take precedence over earlier pasted expectations when assessing the present business; they do not retroactively validate every historical AI or valuation claim.
-
 - ## Competition Landscape
-
 	- | Competitor | Threat level | Key advantage | Assessment |
 	  |---|---|---|---|
 	  | Microsoft (Azure DevOps + Teams + SharePoint + Copilot) | High | Bundled at near-zero marginal cost in M365; GitHub dominates DevOps | The existential bundler threat; MSFT is in every enterprise already |
@@ -169,7 +163,6 @@ file-updated-at:: 2026-12-09
 	  | Notion / Coda | Low | Modern UX, all-in-one | Replaces Confluence at SMB; can't match Atlassian's workflow integrations at enterprise scale |
 	- ---
 - ## Durable and Unfair Competitive Advantages
-
 	- | Competitive advantage | Detail |
 	  |---|---|
 	  | Workflow entrenchment | Jira/Confluence/JSM sit in daily workflow with deep integrations; moving issue history, automations, and knowledge bases is costly in time, change-management, and risk |
@@ -185,7 +178,6 @@ file-updated-at:: 2026-12-09
 	- ---
 - ## Key Value Drivers
 	- > Metrics to monitor for the thesis to play out.
-
 	- | Driver | What to watch |
 	  |---|---|
 	  | Revenue growth rate | Historical Investor Day target: 20%+ through FY27; not current guidance. Separate organic Cloud/seat growth from Data Center recognition timing; see [[TEAM-2026-Q3]] |
@@ -200,7 +192,6 @@ file-updated-at:: 2026-12-09
 	  | Share repurchases | Founders paused selling; H2 FY26 repurchases accelerating; \$197M at \$140 in Q2 → **~\$1.0B buying back 11.82M shares in 2026Q1** (avg ~\$85, weighted to sub-\$75 in March) |
 	- ---
 - ## Secular Trends as Tailwinds
-
 	- | Trend | Detail |
 	  |---|---|
 	  | AI-native software development | AI coding agents generate more work items, bugs, and pull requests → more Jira tickets, more Confluence pages; AI makes Atlassian more essential, not less |
@@ -247,7 +238,6 @@ file-updated-at:: 2026-12-09
 	- 7. **Commercial market deterioration** — SMB/mid-market sales data shows quota attainment 61%→52%, avg deal size \$120k→\$92k, PMF score declining. Enterprise improving, but commercial base must not collapse.
 	- ---
 - ## Friendly to Shareholders?
-
 	- | Factor | Signal | Assessment |
 	  |---|---|---|
 	  | Share dilution (annual %) | **Net −2.6% in 2026Q1** — buybacks now exceed SBC issuance (flipped from +0.8% the prior quarter); guided ~1-2%/yr historically | Turned net share-reductive: the ~\$1B 2026Q1 buyback is offsetting the 24% LTM SBC/Rev. Bullish if sustained |
@@ -258,7 +248,6 @@ file-updated-at:: 2026-12-09
 	  | SBC discipline | 23-26% of revenue (24% LTM in 2026Q1), declining trend | Still high; needs to come down toward 15% to justify FCF narrative — but now offset by buybacks (net dilution −2.6%) |
 	- ---
 - ## Anecdotes & Opinions
-
 	- | Date | Source | Anecdote / Opinion | Signal direction |
 	  |------|--------|--------------------|-----------------|
 	  | 2024 | PhD dissertation on Issue Tracking Ecosystems (26 interviews + 16 Jira repos, 2.7M issues) | **Jira's complexity is simultaneously its deepest moat and its largest attack surface.** Top practitioner pains — Workflow Bloat (19/26), Difficult Customisation (11/26: "configuring Jira properly requires advanced knowledge") — are the *same* configurability that entrenches the account. Corroborates both the stickiness and the Linear/Monday/Shortcut challenger opening. See [[2026-07-04-jira-its-ite-phd-dissertation-complexity-moat]] | mixed (moat = attack surface) |
