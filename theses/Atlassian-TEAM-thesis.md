@@ -231,6 +231,7 @@ file-updated-at:: 2026-12-09
 - ## Vibe Checks
 	- **What do you like most?**
 		- The Teamwork Graph is a genuine AI moat — it knows your org's context in ways a generic LLM cannot. Rovo agents built on this graph have a defensible position that Glean and others must fight uphill to replicate at scale. The 120%+ NRR and first \$1B Cloud quarter signal the enterprise up-market is working.
+		- **The founder CEO**: I like Mike Cannon-Brookes. I've listened to many podcasts with Cannon-Brookes as a guest, and Cannon-Brookes is very passionate about Atlassian and its products: direct, blunt and colorful, with a no-bullshit attitude. (I'm not sure whether that's a typical Australian trait.) The earnings calls show the same style, for example "I'd have to say we disagree" to a Citi analyst's bear case, and "all FDEs are not built the same."
 	- **What do you hate most?**
 		- SBC is 23-26% of revenue — at 96% of FCF over the last 12 months, the free cash flow narrative is partially illusory. Jira's UX complexity is a real product liability: "fractal shit snowflakes" of configuration, Coinbase and Oscar Health partially migrating to Linear, Stack Overflow tracking decline from 55% → 47% usage in 2025. The \$1B+ Browser Company and DX acquisitions are head-scratchers.
 	- **How popular is the product or service?**
