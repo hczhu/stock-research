@@ -254,6 +254,16 @@ file-updated-at:: 2026-12-09
 			- Defenders on Reddit point out that high pay combined with Team Anywhere remote flexibility is increasingly rare.
 			- One employee noted that the bottom 10% dominate the online complaints, while **45%** of employees are rated above "meets expectations" (**30%** exceeds, **15%** greatly exceeds).
 			- On a good team, steady delivery still brings autonomy, strong peers and perks that beat most large tech companies.
+	- ### The CEO's view: pride in the engineering team
+		- **Source**: Mike Cannon-Brookes, [[TEAM-2026-Q3]] earnings call (FY2027 Q1, November 5, 2026), transcript p. 11, answering Allan Verkhovski (BTIG) on customer feedback about Atlassian's AI approach.
+		- Customer feedback "ranges from excitement to queries about how we are doing so well." Rovo "continues to massively outperform other AI systems or services" customers use, "to credit to our engineering team."
+		- On customer skepticism ("how are you doing this when X can't or I tried Y and it doesn't work as well as Rovo, why is that?"): "The answer is we have a **kick\*\*\* engineering team**." Cannon-Brookes gave four reasons:
+			- heavy investment in the fundamentals and the architecture;
+			- a strong ability to use and harness models;
+			- amazing organizational context: "the best enterprise context graph in the world," which keeps growing;
+			- recent additions to the Teamwork Graph: assets, agentic sessions, and more inference run on top of the graph to give agents better answers.
+		- Cannon-Brookes also credited the finance and engineering teams for gross margin that keeps rising despite heavier AI usage (transcript p. 14), and closed the call with "Have a kick\*\*\* day" (p. 16). This fits the direct, colorful style noted under Vibe Checks.
+		- **Set against the Reddit view**: management praises the engineering team's output. The employee complaints above are about how that output is extracted: stack ranking, review-driven metrics and pressure at senior levels. Both can be true at once.
 	- **Links to the rest of the thesis**: the stack-ranking culture clash also appears under Innovative Culture (the March 2026 CTO exit and layoff). Heavy RSU pay is part of the SBC concern under Pre-Mortem and Friendly to Shareholders.
 - ## Vibe Checks
 	- **What do you like most?**
