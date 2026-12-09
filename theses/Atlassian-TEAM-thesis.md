@@ -115,6 +115,25 @@ file-updated-at:: 2026-12-09
 	- **First-hand implementation friction**, PDF pp. 15–16: a user administering **15–20 service desks** reported invalid-field errors, permission failures, wrong-desk routing, and failed ticket creation while testing Rovo through Slack. Other testers found document answers unreliable or chat flows merely redirected users to forms. These experiences challenge action reliability and time savings, not the installed ITSM system's usefulness.
 	- **Partial migration matters**, PDF pp. 18–19: Oscar Health's reported **600-user, one-month** Linear migration is disputed in the pasted Reddit discussion as only part of the estate; the claimed remaining Jira population is not independently verified. Coinbase's cited **90% pilot preference for Linear** coexists with regulated workflows staying in Jira. Neither anecdote establishes complete enterprise displacement.
 	- The employee comment from Coinbase argues that project updates, OKRs, and impact tracking fit Linear better, while Jira's redundant state is harder for agents to navigate. This is a useful first-hand hypothesis for why an agent-friendly challenger can win a workflow without replacing the compliance system of record.
+- ## Forward-Deployed Engineer (FDE) Motion
+	- **Source**: Q&A on the [[TEAM-2026-Q3]] earnings call (FY2027 Q1, November 5, 2026), transcript p. 8. Matthew Hedberg (RBC) asked; Mike Cannon-Brookes answered. Matching shareholder-letter detail (letter p. 5) is in the earnings notes.
+	- **The question**: Atlassian is expanding its forward-deployed engineer (FDE) motion, and ServiceNow described something similar the week before. Is this a sign of where customers are in their AI decision-making?
+	- **Cannon-Brookes' description**:
+		- | Point | What was said |
+		  |---|---|
+		  | Who the FDEs are | "All FDEs are not built the same." Atlassian's are fully qualified AI and ML engineers who write full production customer code and product code at the customer site. Elsewhere, FDEs are often "rebadged customer success staff." |
+		  | Scaling limit | Extremely hard to scale fast, because those engineers are very rare. |
+		  | Status | "Going extremely well," a couple of quarters in, working with "many, many large customers." Still early. The letter cites Expedia and Reddit. |
+		  | What they do | Customers bring the processes and improvements they want. FDEs help them connect the Teamwork Graph, build their ontology into it, and roll the platform out more widely. The payoff is better results from Rovo, coding agents and service agents. |
+		  | Exit goal | Deliver AI usage, then leave behind a trained customer team that can continue the rollout itself and has confidence in Forge, the Teamwork Graph and the connectors. |
+		  | Economics | "Our goal is not building a service business." They are not professional-services staff and are "rarely ever charged for." |
+		  | Product feedback loop | More and more core software engineering is done at the customer site, which speeds up the loop from customer request to delivery "incredibly fast." Management is "very bullish" and expects to say more in coming quarters. |
+	- **Also used competitively**: elsewhere on the call (transcript p. 11), Cannon-Brookes tells customers to test the Teamwork Graph head-to-head against other vendors: "I'll send you FDEs, I'll send you people to help. We will win that head-to-head battle."
+	- **How it fits the thesis**: the FDEs work on adoption of Rovo and the Teamwork Graph, the AI layer in the Main Narrative. They also feed the product-led R&D model under Durable Advantages, since FDEs write product code, not just customer code.
+	- **Open questions (my framing, not management's)**:
+		- **Cost with no direct revenue**: FDEs are rarely charged for, so the payback has to come from seat expansion, collection upgrades and AI-credit usage at those accounts. Management hasn't disclosed headcount, cost or results by account.
+		- **Scale**: rare talent caps how many large accounts can get FDEs. This fits an enterprise up-market motion, not the 350,000-customer base.
+		- **Versus ServiceNow**: both companies now run the motion. Atlassian's stated differences are that its FDEs are engineers and the work isn't billed.
 - ## Data Contribution: Product Learning Versus Customer Trust
 	- **PDF pp. 38–39 describe a policy scheduled for August 17, 2026**. The following preserves the source's account; the underlying policy text was not supplied here and current terms are not independently verified.
 	- | Subscription tier | Metadata collection in source | In-app content in source |
