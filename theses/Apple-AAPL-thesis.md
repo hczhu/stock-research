@@ -80,7 +80,18 @@ file-updated-at:: 2026-12-10
 	  
 	  ---
 - ## Durable and Unfair Competitive Advantages
-	- Not yet filled in. The doc's framing: what the company "knows deep in its marrow" and excels at, "not tied to a specific product." It treats moats as "time-bound… at best, they function as a bridge" to the next defensible position.
+	- The doc's framing: what the company "knows deep in its marrow" and excels at, "not tied to a specific product." It treats moats as "time-bound… at best, they function as a bridge" to the next defensible position.
+	- ### A huge installed base and a trusted brand lower Apple's hurdle in the AI era (the owner's view, added 2026-12-10)
+		- **The argument**: Apple has about **1.5 billion active devices** in people's hands and a **highly trusted brand**. That makes the AI transition easier for Apple than for a challenger.
+			- **Distribution**: AI features and agents reach users through software updates on devices people already own and use daily, without customers having to adopt a new product or platform.
+			- **Trust**: users are more willing to let a trusted brand's agent see personal data and act on their behalf (messages, payments, health, home).
+			- **Together**: Apple doesn't have to win the AI race outright. It needs to be good enough, and its distribution and trust do the rest.
+		- **Supporting data in the repo**:
+			- **iPhones in use**: more than **1.5 billion**, owned by people "of every age, background and technical skill" (Gurman, [[2026-12-09-gurman-apple-innovators-dilemma-ios-to-ai-centered-os]]).
+			- **Active devices and subscriptions**: about **2.5 billion** active Apple devices across all categories, and about **1.5 billion paid subscriptions**, more than the ~1.46B active iPhones ([[2026-07-30-asymco-apple-15b-paid-subscriptions]]).
+			- **Control of the platform**: Apple controls the OS-level permissions, notifications and on-device data that third-party agents need. That gives it "more room than most incumbents to absorb the shift" (the memo's reading in the Gurman memo above).
+			- **Developers**: Apple's plan to expose existing iPhone apps to Siri relies on the same installed base and developer ecosystem as its edge over Meta and Google ([[2026-12-10-gurman-apple-siri-ai-app-integrations-glasses-device-ecosystem]]).
+		- **The tension with the risk view**: the same installed base is why changing iOS is hard. Gurman warns a fundamental change could be "jarring" for 1.5 billion users. See also the agents-replace-apps risk under "What Can Go Wrong?". The advantage holds only if Apple uses its distribution to ship AI that is good enough before rivals' agents become the default way people use their phones.
 	  
 	  ---
 - ## Competition
