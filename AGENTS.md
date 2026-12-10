@@ -17,7 +17,7 @@ Plain-text research memo repository for personal stock investing. No build syste
 | `data/` | CSV files with structured quantitative data (e.g. cost shares, pricing tables by quarter) |
 | `earnings/` | Earnings call notes grouped by ticker, one file per company-quarter (e.g. `earnings/MediaTek/MediaTek-2026-Q1.md`) |
 | `theses/` | Long-form investment theses and thesis templates |
-| `principles/` | The owner's own investing philosophy, frameworks, and durable wisdom — first-party, not third-party research. Use as reference/context when answering investment questions; do not treat as source material to re-extract into memos. |
+| `principles/` | The investor's own investing philosophy, frameworks, and durable wisdom — first-party, not third-party research. Use as reference/context when answering investment questions; do not treat as source material to re-extract into memos. |
 | `resources/` | One file per external research resource (mostly websites) to check manually on a recurring basis because Feedly can't track it (no RSS, or updates live on a changelog page). Name files `resources/<site>-<resource>.md` with no date prefix. Each file describes what the resource is, why and how to check it, and its key pages, with descriptive tags. |
 | `tech-notes/` | Technical and general learning notes (AI/ML, inference, semiconductors, systems, tools, plus occasional non-technical topics). See [Tech Notes](#tech-notes). |
 
@@ -169,12 +169,16 @@ file-updated-at:: YYYY-MM-DD
 - **No images**: Never use images in memos. When the input prompt contains images (screenshots, charts, tables), OCR them to extract text and data points, then work from the extracted content.
 - **High data-point density**: When a text block contains many data points (metrics, figures, comparisons), structure it as a Markdown table rather than prose or bullet lists.
 
+## Referring to the Repo Owner
+
+- In memos, theses, earnings notes and other repo content, refer to the repo owner as **"the investor"** (e.g., "the investor's view," "the investor's argument"). Do not use "the owner" or "the user" for this purpose.
+
 ## Do Not Disclose Positions
 
-Never include the owner's position, holdings, trade sizes, entry prices, or entry dates in thesis files, memos, or any other notes. This means:
+Never include the investor's position, holdings, trade sizes, entry prices, or entry dates in thesis files, memos, or any other notes. This means:
 
 - Do not add a `**Position**:` field to thesis headers or templates.
-- Do not mention whether the owner is long, short, watching, or holding a name.
+- Do not mention whether the investor is long, short, watching, or holding a name.
 - Do not record dollar amounts invested, number of shares, or purchase dates.
 - Analytical context (e.g., "Big 3 P/E <10 at the time of writing") is fine; personal position metadata is not.
 
