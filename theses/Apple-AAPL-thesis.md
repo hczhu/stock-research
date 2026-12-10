@@ -18,8 +18,8 @@ file-updated-at:: 2026-12-10
 	  |---|---|
 	  | **Short term** | This semiconductor shortage cycle benefits Apple's devices. Low-end phone shipments have already fallen sharply in China, while the iPhone gained market share. Apple has its own hardware inventory and supply chains |
 	  | **Long term** | Apple has the best chips. That is a significant differentiator in itself, and it also gives Apple room to differentiate its software |
-	  
-	  ---
+	- **Shareholder value**: Apple is deeply committed to creating value for its shareholders.
+	- **The AI era**: Apple is very likely to navigate the AI era successfully. It can put the most advanced AI, not necessarily its own, on its roughly 1.5 billion active iPhones, while keeping its hardware innovation engine running at full speed.
 - ## Napkin Math
 	- Not yet filled in. The doc's table (FY2023 to FY2031E: revenue, YoY growth, gross margin, R&D, S&M, capex, other expenses and SBC dilution) has one value: **2031E revenue of \$31,423M**. That is far below Apple's current annual revenue of over \$400B, so it is probably a placeholder carried over from another template.
 	  
@@ -104,8 +104,8 @@ file-updated-at:: 2026-12-10
 		  | Mac | About 110M | Lifted by the multi-year move to Apple Silicon (M-series), which drove upgrades and brought new users to the Mac |
 		  | Other (Apple TV, HomePod, Vision Pro, etc.) | About 350M+ | Devices that draw on iCloud and Services. Typically excludes AirPods, which don't register as active network devices in the same way |
 		- *Memo calculation*: the rows sum to about **2.49B**, consistent with Apple's roughly 2.5B active devices. Asymco puts active iPhones at about 1.46B and paid subscriptions at about 1.5B ([[2026-07-30-asymco-apple-15b-paid-subscriptions]]).
-	  
-	  ---
+		  
+		  ---
 - ## Anecdotes & Opinions
 	- **"Apple is buying RAM aggressively and trying to win market share"** (2026-04, from an unnamed source quoted in the doc): Apple is "more aggressive this year than ever before." The source says Apple is buying up all available mobile DRAM "at extremely high prices, even at the cost of operating profit losses," to drive up DRAM prices so that competitors can't get memory and can't build devices. The source expects "tremendous market share gains this year."
 	- **How later disclosures compare** (memo's reading):
