@@ -1,6 +1,6 @@
 tags:: [[$AAPL]], [[Apple]], [[iPhone]], [[Mac]], [[services]], [[App-Store]], [[Apple-Silicon]], [[DRAM]], [[memory]], [[supply-chain]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-22
-file-updated-at:: 2026-12-09
+file-updated-at:: 2026-12-10
 
 - **Company**: Apple (\$AAPL)
 - **Date**: 2026-11-22. Converted from the owner's Google Doc ["Apple \$AAPL Investment Thesis"](https://docs.google.com/document/d/1t78k5rx_UadO5BRIuy2Zaqm_n8KQxWz6Rpx0gsAsub8/edit).
@@ -61,6 +61,21 @@ file-updated-at:: 2026-12-09
 			- Apple and Google could deepen their AI partnership. Google already shows Gemini-powered AI results first on many searches, including on Apple devices. Apple used ChatGPT in Siri and planned to add Gemini as an alternative.
 		- **Since the article** (not from Bloomberg): Judge Amit Mehta's September 2025 remedies ruling let Google keep paying for default placement but barred exclusive contracts, so the antitrust threat to the payment eased. The AI-era risk to query volume and monetization remains.
 		- Related: [[2026-11-07-chatgpt-ads-advertiser-returns-vs-google-search]], [[2026-11-19-openai-chatgpt-user-growth-search-image-voice]] and [[2026-11-20-sparktoro-google-search-query-concentration-intent]].
+	- ### AI agents replace apps, leaving Apple's app-centric devices behind (the owner's view, added 2026-12-10)
+		- **The owner's argument** (X post by @hzhu_, December 2026, on Mark Gurman's review of Meta's Muse Charm):
+			- **Agent-centered devices**: "The future of mobile devices will be centered around an AI agent integrated with a large number of internet services, like Gmail and Spotify."
+			- **How the agent works**: it "accepts commands from the user and communicates directly with services through **headless protocols** or with **AI agents from service providers**."
+			- **Apps disappear**: "The numerous apps we use today will be out of the picture. Services won't need apps anymore. At most, they will just need a website for necessary human interactions, like signing up and closing an account."
+			- **The conclusion**: "**Apple's app-centric devices face real disruption in the medium term, if not sooner.**"
+		- **Why it threatens Apple's model**: much of the iPhone's lock-in and services revenue runs through apps.
+			- **What's at stake**: the App Store's commission, developers building iOS-first, and the home screen as the gateway to services.
+			- **How agents bypass it**: an agent that talks to services directly needs no app, no App Store distribution and no Apple-controlled interface. That moves the customer relationship to whoever owns the agent: Meta (Muse), OpenAI (Dots), Google or Anthropic.
+		- **Supporting evidence in the repo**:
+			- **Gurman on the Muse Charm**: an agent working in the background already covers a meaningful share of what people pick up their phones for ([[2026-12-10-gurman-meta-muse-charm-review-ai-device-vs-phone]]).
+			- **Gurman's follow-up**: Apple faces an innovator's dilemma and must rebuild iOS around AI ([[2026-12-09-gurman-apple-innovators-dilemma-ios-to-ai-centered-os]]).
+			- **Muse usage**: ~10M daily users by mid-November and accelerating downloads ([[2026-11-17-similarweb-meta-muse-10m-dau]], [[2026-11-30-jpmorgan-sensor-tower-meta-muse-downloads-accelerating]]).
+			- **Disintermediation**: the consumer-agent case is in [[2026-09-15-meta-muse-consumer-agent-app-disintermediation]].
+			- **Eddy Cue under oath**: "You may not need an iPhone 10 years from now" (see the Google search payment risk above).
 	  
 	  ---
 - ## Durable and Unfair Competitive Advantages
