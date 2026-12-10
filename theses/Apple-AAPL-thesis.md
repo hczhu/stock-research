@@ -1,6 +1,6 @@
 tags:: [[$AAPL]], [[Apple]], [[iPhone]], [[Mac]], [[services]], [[App-Store]], [[Apple-Silicon]], [[DRAM]], [[memory]], [[supply-chain]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-22
-file-updated-at:: 2026-11-22
+file-updated-at:: 2026-12-09
 
 - **Company**: Apple (\$AAPL)
 - **Date**: 2026-11-22. Converted from the owner's Google Doc ["Apple \$AAPL Investment Thesis"](https://docs.google.com/document/d/1t78k5rx_UadO5BRIuy2Zaqm_n8KQxWz6Rpx0gsAsub8/edit).
@@ -39,7 +39,28 @@ file-updated-at:: 2026-11-22
 	  
 	  ---
 - ## What Can Go Wrong?
-	- Not yet filled in.
+	- ### The ~\$20B-a-year Google search payment depends on Google keeping and monetizing queries in the AI era
+		- **The risk**: Google pays Apple roughly **\$20B a year** to be the default search engine on Apple devices, and almost all of it is profit for Apple. The payment is a revenue share, so it rests on two things Apple doesn't control: Google **sustaining query volume** on Apple devices as people move to AI assistants, and Google **monetizing those queries** as AI answers replace pages of links and ads.
+		- **Source**: Mark Gurman, Bloomberg, "Apple Tries to Save \$20 Billion Google Search Deal By Saying It's Unnecessary," May 7, 2025. It covers testimony by **Eddy Cue**, Apple's SVP of Services, at the US Justice Department's antitrust trial against Google.
+		- **What Cue said under oath**:
+			- **Queries fell for the first time**: Google search queries on Apple devices declined for the first time in **April 2025**, which Cue attributed to users switching to AI.
+			- **Safari will be rebuilt around AI**: Apple plans to reshape Safari around AI services such as ChatGPT, Perplexity and Claude, and Cue expects AI providers to become search options in Safari. "Technology shifts create these opportunities." Cue singled out Perplexity for praise.
+			- **Even the iPhone isn't safe**: "You may not need an iPhone 10 years from now, as crazy as it sounds." The iPhone is more than half of Apple's revenue.
+			- **Apple still wants the deal**: Cue testified to losing sleep over the possibility of losing the revenue share, said Google should remain the default, and that new AI services "probably won't be the default."
+			- **Other search deals**: Safari also offers Yahoo, Bing and DuckDuckGo, and Apple has revenue-sharing agreements with all of them, but Google pays the most. Google also shares revenue with Apple for the Visual Intelligence camera feature.
+			- **Market reaction that day**: Alphabet fell 7.3% and Apple 1.1%.
+		- **Discount the testimony for its purpose**: Bloomberg's reading is that Cue was downplaying the deal so the judge would see real alternatives to Google and no reason to end the arrangement. Apple has done this before: in the 2021 Epic trial, its software chief said the Mac had a malware problem to argue for keeping the App Store closed. Jefferies' Brent Thill: "It is logical that Apple might highlight data points supporting the narrative that Google is not anticompetitive in search." The April query decline was offered to serve a legal argument.
+		- **Two ways the payment could shrink**: the two chatbot bear theses on Google in [[2026-11-20-mdm-seufert-alphabet-q3-ai-mode-monetization-penalty]] map onto Apple's payment.
+			- **Volume**: queries move to chatbots, leaving fewer to share. Eric Seufert considers this "essentially refuted" for now: Google's query growth in Q3 2026 was the fastest in five years. Seufert calls Cue's remark dated, made at the low point of a deceleration cycle. Seufert's data is Google-wide, not Apple devices only.
+			- **Monetization**: Google keeps the queries through AI Overviews and AI Mode but earns less on each. Google said on its Q3 2026 call that AI Mode monetizes below traditional Search ([[GOOG-2026-Q3]]). A revenue share shrinks with revenue per query even if query counts hold (*my inference*).
+		- **Size of the exposure** (*my math*): \$20B a year is about \$5B a quarter, roughly **19%** of the record \$26.6B of services revenue in the March 2025 quarter that Bloomberg cites, and a larger share of services profit. Bloomberg says the Google revenue has been a driver of services growth, one of Apple's few reliable growth sources.
+		- **A second ~\$20B stream in the same article**: App Store revenue, also about \$20B a year, was under threat after an April 2025 ruling that Apple must stop taking a commission on purchases made outside its payment system.
+		- **Possible offsets (Bloomberg's framing)**:
+			- AI providers such as ChatGPT, Perplexity and Claude could share revenue with Apple, especially as they move into advertising.
+			- Apple may be better off with **no exclusive deals**, taking a slice from as many providers as possible: the App Store model applied to AI search.
+			- Apple and Google could deepen their AI partnership. Google already shows Gemini-powered AI results first on many searches, including on Apple devices. Apple used ChatGPT in Siri and planned to add Gemini as an alternative.
+		- **Since the article** (not from Bloomberg): Judge Amit Mehta's September 2025 remedies ruling let Google keep paying for default placement but barred exclusive contracts, so the antitrust threat to the payment eased. The AI-era risk to query volume and monetization remains.
+		- Related: [[2026-11-07-chatgpt-ads-advertiser-returns-vs-google-search]], [[2026-11-19-openai-chatgpt-user-growth-search-image-voice]] and [[2026-11-20-sparktoro-google-search-query-concentration-intent]].
 	  
 	  ---
 - ## Durable and Unfair Competitive Advantages
