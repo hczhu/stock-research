@@ -76,6 +76,7 @@ file-updated-at:: 2026-12-10
 			- **Muse usage**: ~10M daily users by mid-November and accelerating downloads ([[2026-11-17-similarweb-meta-muse-10m-dau]], [[2026-11-30-jpmorgan-sensor-tower-meta-muse-downloads-accelerating]]).
 			- **Disintermediation**: the consumer-agent case is in [[2026-09-15-meta-muse-consumer-agent-app-disintermediation]].
 			- **Eddy Cue under oath**: "You may not need an iPhone 10 years from now" (see the Google search payment risk above).
+		- **Apple's response so far** (Gurman, November 2026): Apple's AI plan makes **Siri the connective tissue** of its devices (iPhone, N50 smart glasses in 2027, camera AirPods, HomeView). It lets developers expose **existing iPhone app functions to Siri** rather than replacing apps. That keeps the App Store in the loop, the opposite of the headless-connector model in this argument. Apple is also exploring its own Muse/Dots-style agent for as early as late 2027 ([[2026-12-10-gurman-apple-siri-ai-app-integrations-glasses-device-ecosystem]]).
 	  
 	  ---
 - ## Durable and Unfair Competitive Advantages
@@ -115,5 +116,6 @@ file-updated-at:: 2026-12-10
 	  
 	  ---
 - ## Related in the Repo
+	- **AI strategy (Siri, agents, devices)**: [[2026-12-10-gurman-apple-siri-ai-app-integrations-glasses-device-ecosystem]], [[2026-12-09-gurman-apple-innovators-dilemma-ios-to-ai-centered-os]], [[2026-12-10-gurman-meta-muse-charm-review-ai-device-vs-phone]].
 	- **Memory shock**: [[2026-06-24-apple-price-skimming-iphone-dram-passthrough]], [[2026-06-28-joe-lion-apple-memory-commodity-argument]].
 	- **China manufacturing and politics**: [[2026-09-04-apple-in-china-book-notes]].
