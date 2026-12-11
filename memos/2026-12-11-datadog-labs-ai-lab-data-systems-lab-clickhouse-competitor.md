@@ -19,9 +19,9 @@ file-updated-at:: 2026-12-11
 	  | **AJ Stuyvenberg** (Datadog staff engineer) | "There is both a **solid AI lab** and something akin to a **data systems lab** doing great work" |
 
 - ## Context in the repo
-	- **The product isn't identified here**: the launch post isn't in the screenshot. The closest repo evidence is from three days earlier.
+	- **The product is Dogbase** (update, 2026-12-11): the ClickHouse competitor is **Dogbase**, a managed, ClickHouse-wire-compatible real-time analytics database for agents, launched in private preview on December 10 ([[2026-12-11-datadog-dogbase-olap-database-for-agents]]). Earlier related evidence:
 		- **The benchmark**: Datadog's **BYOC log engine** searched 1 billion cold logs on S3 **2.6× faster than ClickHouse**, 12× faster than OpenSearch and 15× faster than DuckDB.
-		- **Who built it**: the authors include François Massot and Pascal Seitz, founders of **Quickwit**, a log search engine Datadog acquired in 2025 ([[2026-12-07-datadog-byoc-logs-cold-search-benchmark-victoriametrics-founder-endorsement]]). This memo doesn't establish whether the BYOC engine is the "ClickHouse competitor."
+		- **Who built it**: the authors include François Massot and Pascal Seitz, founders of **Quickwit**, a log search engine Datadog acquired in 2025 ([[2026-12-07-datadog-byoc-logs-cold-search-benchmark-victoriametrics-founder-endorsement]]). The BYOC engine is a separate product from Dogbase.
 	- **A track record of in-house data systems**: Datadog built **Husky**, its third-generation event store, an unbundled, schemaless column store optimized for scans and aggregations ([[2026-11-09-datadog-husky-event-store-architecture-consistency]]). The "data systems lab" points to that capability being organized and aimed at new products.
 
 - ## Memo's reading
