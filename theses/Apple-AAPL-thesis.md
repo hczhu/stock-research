@@ -54,7 +54,6 @@ file-updated-at:: 2026-12-10
 			- **Volume**: queries move to chatbots, leaving fewer to share. Eric Seufert considers this "essentially refuted" for now: Google's query growth in Q3 2026 was the fastest in five years. Seufert calls Cue's remark dated, made at the low point of a deceleration cycle. Seufert's data is Google-wide, not Apple devices only.
 			- **Monetization**: Google keeps the queries through AI Overviews and AI Mode but earns less on each. Google said on its Q3 2026 call that AI Mode monetizes below traditional Search ([[GOOG-2026-Q3]]). A revenue share shrinks with revenue per query even if query counts hold (*my inference*).
 		- **Size of the exposure** (*my math*): \$20B a year is about \$5B a quarter, roughly **19%** of the record \$26.6B of services revenue in the March 2025 quarter that Bloomberg cites, and a larger share of services profit. Bloomberg says the Google revenue has been a driver of services growth, one of Apple's few reliable growth sources.
-		- **A second ~\$20B stream in the same article**: App Store revenue, also about \$20B a year, was under threat after an April 2025 ruling that Apple must stop taking a commission on purchases made outside its payment system.
 		- **Possible offsets (Bloomberg's framing)**:
 			- AI providers such as ChatGPT, Perplexity and Claude could share revenue with Apple, especially as they move into advertising.
 			- Apple may be better off with **no exclusive deals**, taking a slice from as many providers as possible: the App Store model applied to AI search.
@@ -77,8 +76,8 @@ file-updated-at:: 2026-12-10
 			- **Disintermediation**: the consumer-agent case is in [[2026-09-15-meta-muse-consumer-agent-app-disintermediation]].
 			- **Eddy Cue under oath**: "You may not need an iPhone 10 years from now" (see the Google search payment risk above).
 		- **Apple's response so far** (Gurman, November 2026): Apple's AI plan makes **Siri the connective tissue** of its devices (iPhone, N50 smart glasses in 2027, camera AirPods, HomeView). It lets developers expose **existing iPhone app functions to Siri** rather than replacing apps. That keeps the App Store in the loop, the opposite of the headless-connector model in this argument. Apple is also exploring its own Muse/Dots-style agent for as early as late 2027 ([[2026-12-10-gurman-apple-siri-ai-app-integrations-glasses-device-ecosystem]]).
-	  
-	  ---
+		  
+		  ---
 - ## Durable and Unfair Competitive Advantages
 	- The doc's framing: what the company "knows deep in its marrow" and excels at, "not tied to a specific product." It treats moats as "time-bound… at best, they function as a bridge" to the next defensible position.
 	- ### A huge installed base and a trusted brand lower Apple's hurdle in the AI era (the owner's view, added 2026-12-10)
