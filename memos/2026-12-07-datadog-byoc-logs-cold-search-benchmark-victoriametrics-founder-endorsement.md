@@ -1,6 +1,6 @@
 tags:: [[$DDOG]], [[Datadog]], [[Datadog-BYOC]], [[Quickwit]], [[log-management]], [[observability]], [[object-storage]], [[S3]], [[ClickHouse]], [[OpenSearch]], [[DuckDB]], [[Parquet]], [[VictoriaMetrics]], [[VictoriaLogs]], [[Aliaksandr-Valialkin]], [[benchmarks]], [[self-hosting]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-07
-file-updated-at:: 2026-12-07
+file-updated-at:: 2026-12-11
 
 - ## Datadog BYOC Logs Benchmark: 2.6–15× Faster Cold Search on S3, and a Competitor's Founder Calls It the Honest Kind of Benchmark
 	- **Sources**:
@@ -63,3 +63,8 @@ file-updated-at:: 2026-12-07
 		- **Independent reruns**: whether a third party reproduces the results.
 		- **Longer tracks**: Datadog promised a longer track with more varied data. How the ranking holds on hundreds of terabytes is untested.
 		- **More engines**: VictoriaLogs and Grafana Loki haven't been compared yet.
+- ## My Replies to @richardartoul: Logs Mostly Get Cold Queries (added 2026-12-11)
+	- **Source**: my [X reply](https://x.com/hzhu_/status/2130185065045123234) (2026-12-08) to [@richardartoul](https://x.com/richardartoul/status/2130025650023022708), with two follow-ups below. He called the benchmark post "stupid and dishonest": with all caching disabled and an unrealistic use case, the system that spends more time and money upfront pre-indexing wins. He argues intelligent caching for repeated, overlapping or similar queries is one of the most important problems for observability databases.
+	- **The blog addresses this exact point**: I quoted it. On cold search on S3, BYOC "won by a significant distance, and that's the race that matters most for teams that manage large volumes of logs. You rarely search most of the logs you keep... That search is cold by definition."
+	- **Follow-up reply (2026-12-08)** ([link](https://x.com/hzhu_/status/2130330702516531328)), to his [reply](https://x.com/richardartoul/status/2130272842520420444) that this is "not how these systems are used in practice": the point matches my DevOps experience. Recurring dashboard queries run against metrics, not logs. Logs mostly get cold queries.
+	- **Follow-up reply (2026-12-08)** ([link](https://x.com/hzhu_/status/2130356316745113681)), to his [reply](https://x.com/richardartoul/status/2130337029955125441) "That's because your logging system is slow": storing and querying logs inherently costs more than metrics. You can throw more resources at log queries to speed them up, but you pay for it. For recurring aggregated numbers, it's more cost-effective to create metrics and query those.

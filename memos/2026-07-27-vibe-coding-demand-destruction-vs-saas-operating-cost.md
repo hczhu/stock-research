@@ -1,6 +1,6 @@
-tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]]
+tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]], [[Datadog]], [[$NET]], [[Cloudflare]], [[$SNOW]], [[Snowflake]], [[$FIG]], [[Figma]], [[$ADBE]], [[Adobe]], [[Replit]], [[DataCat]]
 file-created-at:: 2026-07-27
-file-updated-at:: 2026-12-02
+file-updated-at:: 2026-12-11
 
 - ## Vibe-Coding Demand Destruction vs. the Operating Cost of SaaS
 	- **Source**: [Own X posts (@hzhu_), July 26–27, 2026](https://x.com/hzhu_/status/2081813745383374922), replying to [@levelsio](https://x.com/levelsio) on declining indie-hacker revenue and quoting [@thericebowlgirl](https://x.com/thericebowlgirl) on a vibe-coded Jira replacement. First-party analysis; the underlying third-party anecdotes are extracted separately.
@@ -38,3 +38,25 @@ file-updated-at:: 2026-12-02
 	- **Source**: my [X post](https://x.com/hzhu_/status/2118816308548755527) (2026-11-06), tagged [[$CRM]].
 	- Soros's theory of reflexivity might be playing out in SaaS:
 		- Investors fear AI coding agents will disrupt SaaS → stocks fall → companies cut costs and lay off engineers → those engineers team up and use AI to build open-source drop-in replacements → SaaS companies get disrupted.
+
+- ## Infra SaaS as the primitives AI agents need (added 2026-12-11)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2128244006400446579) (2026-12-02), tagged [[$DDOG]] [[$NET]] [[$SNOW]].
+	- **Single-user, client-side-only software is dead**: AI can code these apps on demand for end users, even complicated ones like Photoshop.
+	- **Services for massive user bases are less exposed**, especially high-stakes ones: they require running a service reliably 24/7 and keeping user data safe and durable.
+		- Figma ([[$FIG]]) is the example: its rise came from supporting coordinated work among designers, which Adobe ([[$ADBE]]) products didn't handle well. CRM software may fall into this category as well.
+	- **Infra software may thrive**: AI agents and AI-coded software need the primitives infra companies provide: app hosting, web search, OLTP, OLAP, monitoring and communication. Cloudflare, Datadog and Snowflake are in this category. Even the disruptors, OpenAI and Anthropic, use them.
+	- **Follow-up (2026-12-07)**: my [quote post](https://x.com/hzhu_/status/2130086563073954129) cites OpenAI's internal Codex, connected to Datadog and Databricks, as an illustration. See [[2026-12-07-openai-internal-observability-codex-datadog-dashboards-to-skills]].
+
+- ## The economic gravity of third-party SaaS (added 2026-12-11)
+	- **Source**: my [X reply](https://x.com/hzhu_/status/2130774109361766725) (2026-12-09) to [@_DanielKlein_](https://x.com/_DanielKlein_/status/2130697982605410608). I [linked it](https://x.com/hzhu_/status/2130783551197163521) the same day in a reply to [@kunchenguid](https://x.com/kunchenguid/status/2130448954802524356), who argues that vibe-coded SaaS replacements usually end with the team going back to SaaS: the maintenance gets boring, compliance breaks silently, and "bespoke" needs converge on an existing product.
+	- **Claim**: it will still be more economical to outsource internal software to a specialized third-party vendor unless the requirements are truly unique. In that case you build in-house, AI or not.
+	- **Simplified example**:
+		- 100 companies can each build and operate an internal tool for \$100K a year, down from \$1M before AI coding agents. Each saves \$900K.
+		- A vendor specializing in the tool offers the same product for \$10K. Every company switches to save even more.
+		- The vendor collects \$1M from the 100 companies and likely spends about \$500K a year to run the service with the help of AI.
+		- "Magically, everyone wins. That's the economic gravity of SaaS."
+
+- ## DataCat, a vibe-coded Datadog clone (added 2026-12-11)
+	- **Source**: my [X reply](https://x.com/hzhu_/status/2130908060185178344) (2026-12-10), tagged [[$DDOG]], to [@Replit](https://x.com/Replit/status/2122759176288190724). Replit said "the leading observability platform wants \$83,700/yr" and that agent swarms in Replit Missions rebuilt its features 1:1 as DataCat, which is free.
+	- **My view**: DataCat is a cosmetic copy of Datadog. It stores data in a single Postgres or ClickHouse instance in a Docker container, so it isn't durable and doesn't scale. It's only good for monitoring low-stakes software systems.
+	- **The market it serves**: vibe-coded infra SaaS tools do fill a gap there, but I don't see a way to monetize that market. The real money in infra SaaS is in enterprise. That's why all SaaS companies eventually move upmarket.

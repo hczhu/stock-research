@@ -1,6 +1,6 @@
 tags:: [[OpenAI]], [[Anthropic]], [[$ANT]], [[ARR]], [[GPT-6.2]], [[ChatGPT]], [[advertising]], [[OpenRouter]], [[$ORCL]], [[$NVDA]], [[IPO]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-04
-file-updated-at:: 2026-12-04
+file-updated-at:: 2026-12-11
 
 - ## WSJ: OpenAI's annualized revenue was flat at \$50B for two months, nearly 20% below its Q4 internal target
 	- **Source**: Wall Street Journal, Meghan Bobrowsky and Berber Jin, "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue," December 3, 2026 (user-provided text). It is based on people familiar with the matter, plus on-record comments from OpenAI. (News Corp, the WSJ's owner, has a content-licensing partnership with OpenAI.)
@@ -49,3 +49,8 @@ file-updated-at:: 2026-12-04
 	- **The financing gap widens**: flat ARR, a smaller private round and \$750B of compute commitments, against Anthropic's \$81B IPO, put OpenAI in a weaker position to fund compute through 2027. More than \$130B of cash buys time.
 	- **Exposed suppliers**: Oracle, Nvidia and other OpenAI-dependent suppliers depend on OpenAI's growth to absorb committed capacity. A flat quarter raises the risk of renegotiated or delayed commitments.
 	- **Related**: [[2026-11-10-openai-q3-revenue-reacceleration-anthropic-comparison]].
+
+- ## My X post: Anthropic added \$10B in October while OpenAI stalled (added 2026-12-11)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2128899990068277455) (2026-12-04), tagged [[$ANT]], quoting [@MeghanBobrowsky](https://x.com/MeghanBobrowsky/status/2128672250891039102)'s post on this WSJ scoop.
+	- **The comparison**: OpenAI ended November at \$50B of annualized revenue, roughly where it stood two months earlier. Anthropic's S-1 says its run-rate revenue was about \$81B as of October 31, 2026, up \$10B from September 30.
+	- **My view**: hard to believe OpenAI stalled across October and November while Anthropic added \$10B (+14% MoM) in October alone. "OpenAI must be doing something wrong."

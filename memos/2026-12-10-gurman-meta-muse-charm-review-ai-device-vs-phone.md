@@ -1,6 +1,6 @@
-tags:: [[$META]], [[Meta]], [[Muse]], [[Muse-Charm]], [[AI-devices]], [[AI-agents]], [[consumer-hardware]], [[$AAPL]], [[Apple]], [[iPhone]], [[iOS]], [[OpenAI]], [[Dots]], [[Anthropic]], [[$GOOGL]], [[$VZ]], [[Mark-Gurman]], [[product-review]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[$META]], [[Meta]], [[Muse]], [[Muse-Charm]], [[AI-devices]], [[AI-agents]], [[consumer-hardware]], [[$AAPL]], [[Apple]], [[iPhone]], [[iOS]], [[OpenAI]], [[Dots]], [[Anthropic]], [[$GOOGL]], [[$VZ]], [[Mark-Gurman]], [[product-review]], [[ai-model:Opus5.5]], [[ai-effort:high]], [[vibe-coding]]
 file-created-at:: 2026-12-10
-file-updated-at:: 2026-12-10
+file-updated-at:: 2026-12-11
 
 - ## Meta's \$299 Muse Charm: Version Zero of an AI Device That Could Rival the Phone
 	- **Source**: Mark Gurman, Bloomberg, "Meta's Muse Charm Shows That AI Devices Are Poised to Rival Phones," December 1, 2026. The user supplied the text. It is a hands-on review after about a week of testing, including over Thanksgiving.
@@ -60,3 +60,9 @@ file-updated-at:: 2026-12-10
 	- **Integrations decide usefulness**: with no app store, each missing service (rides, iCloud Mail, Apple Music, WhatsApp) is a gap. Dots already supports iCloud Mail, so integration breadth is a competitive dimension between agents.
 	- **\$VZ**: a free year of cellular service bundled with an AI device is a small new channel for carriers. It matters only if dedicated agent devices reach scale.
 	- **Caveats**: one reviewer, about a week of testing, and an early product. Gurman's timelines are opinion. No sales figures are given.
+- ## My X Posts (added 2026-12-11)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2131148635253678474) (2026-12-10) sharing this review, tagged [[$AAPL]] [[$META]]; and my [quote post](https://x.com/hzhu_/status/2130786065959260586) (2026-12-09), tagged [[$META]], of [@JoannaStern](https://x.com/JoannaStern/status/2130693920040554710)'s hands-on post.
+	- **Version zero**: I agree with Gurman. Muse is version zero of the future mobile device.
+	- **Agent-centered devices**: the future mobile device will center on an AI agent integrated with many internet services, like Gmail and Spotify. The agent takes the user's commands and talks to services directly, through headless protocols or with the service providers' own AI agents.
+	- **Apps drop out**: services won't need apps anymore. At most they will need a website for necessary human interactions, like signing up and closing an account. Apple's app-centric devices face real disruption in the medium term, if not sooner.
+	- **Vibe-coded apps**: Stern turned her \$299 Charm into a whoopee cushion, a Magic 8 Ball, a stopwatch and a math game for her child, calling it "vibe engineering." My view: letting the Charm vibe-code and run apps is a brilliant move by Meta. Otherwise it'd just be another AI device.
