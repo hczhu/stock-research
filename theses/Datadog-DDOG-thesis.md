@@ -1,6 +1,6 @@
 tags:: [[Datadog]], [[DDOG]], [[SaaS]], [[observability]], [[DevOps]], [[cloud]], [[AI]], [[security]]
 file-created-at:: 2026-07-01
-file-updated-at:: 2026-09-29
+file-updated-at:: 2026-12-11
 
 - **Company**: Datadog, Inc. (DDOG)
 - **Date**: 2026-06-07
@@ -67,6 +67,7 @@ file-updated-at:: 2026-09-29
 	- Product-led with deep engineering culture — 1.5× more GAAP dollars spent on R&D than S&M and still maintains higher growth than peers. No competitor comes close to this R&D/S&M ratio.
 	- Product development is disciplined: only builds new products in response to customer feedback.
 	- Builds internally first (Toto time series forecasting model, Bits AI) — not just integrating third-party AI.
+	- **"Labs"-style teams (2026-12)**: a Datadog staff engineer confirms both a **solid AI lab** and something akin to a **data systems lab**. Matt Slotnick credits that effort with Datadog's new ClickHouse competitor and says every scaled software company should do the same. Related: the BYOC log engine benchmarked 2.6× faster than ClickHouse on cold S3 search. See [[2026-12-11-datadog-labs-ai-lab-data-systems-lab-clickhouse-competitor]].
 	- Acquisitions are tightly integrated — same look, feel, billing, authentication across the entire platform (noted by customers as a key differentiator vs. competitors).
 	- R&D investment takes 2–3 years to realize in revenue — management explicitly calls this out.
 	- Azure partnership: part of Azure's "Golden Path" for cloud migration.
