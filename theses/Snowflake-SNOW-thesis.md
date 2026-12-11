@@ -1,6 +1,6 @@
 tags:: [[$SNOW]], [[Snowflake]], [[data-warehouse]], [[lakehouse]], [[Iceberg]], [[Databricks]], [[Snowpark]], [[Cortex]], [[SQL]], [[AI]], [[SaaS]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-22
-file-updated-at:: 2026-11-22
+file-updated-at:: 2026-12-11
 
 - **Company**: Snowflake (\$SNOW)
 - **Date**: 2026-11-22. Converted from the owner's Google Doc ["Snowflake \$SNOW - Investment thesis"](https://docs.google.com/document/d/1cDN7k0QT72eQnVoUUW2tY4LaNf2ZWwuj9mDQhqpkkFg/edit).
@@ -14,6 +14,7 @@ file-updated-at:: 2026-11-22
 	- [Patents](https://patents.google.com/?assignee=Facebook%2c+Inc.). The doc's link still searches Facebook, Inc., carried over from the template.
 	- [PDFs from .gov sites mentioning Snowflake](https://www.google.com/search?q=filetype%3APDF+site%3A.gov+snowflake)
 	- [Chart source (Snowflake demos repo)](https://github.com/sfc-gh-skhara/skhara-demos/tree/main)
+	- [Database Rankings (brandur.org)](https://db-rankings.brandur.org/): databases ranked by a weighted blend of measurable usage (driver downloads, server installs and deployments, and public interest). Useful for tracking Snowflake's adoption against other databases.
 	  
 	  ---
 - ## Main Narrative
