@@ -1,6 +1,6 @@
 tags:: [[$RBLX]], [[Roblox]], [[David-Baszucki]], [[Stratechery]], [[Ben-Thompson]], [[aggregation-theory]], [[gaming]], [[play-market]], [[Universal-Player]], [[Robloxification]], [[Roblox-Build]], [[Roblox-Everywhere]], [[Roblox-Reality]], [[discovery]], [[advertising]], [[AI-coding]], [[game-development]], [[UGC]], [[$U]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-12
-file-updated-at:: 2026-11-19
+file-updated-at:: 2026-12-11
 
 - ## Roblox moves from game engine to aggregator of play
 	- **Source**: Stratechery, Ben Thompson, "An Interview With Roblox CEO David Baszucki About Aggregating Play," Nov 12, 2026 (user-provided PDF of the transcript). It is Thompson's third interview with Baszucki, after Feb 2022 and Nov 2023.
@@ -88,3 +88,7 @@ file-updated-at:: 2026-11-19
 	- **Universal Player is still an ambition**:
 		- Baszucki concedes a 100,000-player photorealistic California is "not technically possible" today.
 		- Converting existing PC or console games depends on rights holders and on how well AI-assisted porting works. A similar approach worked for Google's x86-to-Arm migration ([[2026-10-16-google-x86-arm-warehouse-scale-migration]]), but game engines are far less uniform than one company's codebase.
+- ## My X post: Build's U.S. launch and 824,700 new games in a day (added 2026-12-11)
+	- **Source**: my [quote post](https://x.com/hzhu_/status/2131089599921570118) (2026-12-10), tagged [[$RBLX]], of [@roterminal_co](https://x.com/roterminal_co/status/2131042016679104857).
+	- **Data point (@roterminal_co)**: **824,700** new Roblox games were created in one day (the day before its December 10 post), **3.5×** the daily average over the prior month. The jump started December 8, the day Roblox launched Build in the US and xQc streamed himself building a Roblox game.
+	- **My view**: as creating a Roblox game becomes as easy as making a short video on Instagram, games will become just as abundant, and Roblox will grow into an even more powerful aggregator alongside Meta and Google.

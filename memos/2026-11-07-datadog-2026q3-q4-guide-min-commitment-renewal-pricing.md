@@ -1,6 +1,6 @@
 tags:: [[$DDOG]], [[Datadog]], [[observability]], [[SaaS]], [[guidance]], [[customer-concentration]], [[OpenAI]], [[usage-based-pricing]], [[renewals]], [[AI-natives]], [[ai-model:Opus5.5]], [[ai-effort:medium]]
 file-created-at:: 2026-11-07
-file-updated-at:: 2026-11-07
+file-updated-at:: 2026-12-11
 
 - ## Datadog Q3 2026: a strong quarter, a Q4 guide that is low by design
 	- **Source**: FUNDA research note on Datadog's Q3 2026 results (excerpt: executive summary, results and the start of the guidance section). Growth rates and estimates are FUNDA's. The excerpt stops before listing the CFO's three factors in full, so the list below combines the summary with the section heading. Related: [[DDOG-2026-Q2]], [[DDOG-2026-Q1]], [[2026-09-16-repvue-observability-pricing-power]], [[2026-06-08-datadog-state-of-ai-engineering]].
@@ -26,3 +26,7 @@ file-updated-at:: 2026-11-07
 	- **Renewal pricing is the more important signal**: price cuts at early renewals fit RepVue's evidence of buyers pushing back on observability costs ([[2026-09-16-repvue-observability-pricing-power]]). If they are volume-for-price trades, they are healthy. If competitors (Grafana, open-source OpenTelemetry stacks, cloud-native tools) are forcing them, they are an early sign of pricing pressure on Datadog's largest accounts. The excerpt doesn't say which.
 	- **Concentration is the real risk**: Datadog's fastest growth and its biggest single risk are the same AI-native customers. Non-AI growth in the high 20s is the floor investors can count on. The AI lab's usage above its commitment is the upside that sits outside the guide.
 	- **What to check next quarter**: whether Q4 lands near FUNDA's ~34% or near the 25–26% guide, whether the largest customer's spend stays above its minimum, and whether net retention holds up after the lower-priced renewals.
+- ## My X post: OpenAI's pre-IPO revenue focus raises the odds of a Q4 beat (added 2026-12-11)
+	- **Source**: my [X post](https://x.com/hzhu_/status/2130078598384234707) (2026-12-07), tagged [[$DDOG]], on Bloomberg's report that [OpenAI told staff to target revenue as the north star before its IPO](https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo) (December 4, 2026).
+	- **View**: good news for Datadog. The Q4 2026 guide assumes only OpenAI's minimum committed usage, so the likelihood of significantly beating this sandbagged guidance is increasing.
+	- **Why**: before its IPO, OpenAI is less likely to put effort into observability cost optimization or into switching to another company's products. Both are at odds with service reliability, at least in the short term, and outages cost revenue.

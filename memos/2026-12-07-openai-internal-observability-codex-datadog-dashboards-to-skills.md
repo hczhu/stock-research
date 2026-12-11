@@ -1,6 +1,6 @@
 tags:: [[$DDOG]], [[Datadog]], [[OpenAI]], [[Codex]], [[ChatGPT-Work]], [[observability]], [[Databricks]], [[Grafana]], [[dashboards]], [[agentic-monitoring]], [[internal-tools]], [[skills]], [[build-vs-buy]], [[customer-concentration]], [[Pragmatic-Engineer]], [[Gergely-Orosz]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-07
-file-updated-at:: 2026-12-07
+file-updated-at:: 2026-12-11
 
 - ## OpenAI's Internal Observability: Codex Queries Datadog Directly, and Hand-Built Dashboards Give Way to Skills
 	- **Source**: Gergely Orosz, The Pragmatic Engineer, ["Inside OpenAI's agentic software factory"](https://newsletter.pragmaticengineer.com/p/openai-software-factory), September 15, 2026. It is based on interviews with seven OpenAI staff. The section "Observability: hand-built internal tools slowly replaced by Codex" is behind the paywall, and the user supplied it as a screenshot. The pipeline details come from the free part of the article.
@@ -35,3 +35,6 @@ file-updated-at:: 2026-12-07
 	- **Agents may query more**: per-change deployment monitoring, Perf Factory and Sevbot all run more queries over more signals than humans did. Under usage-based pricing that could raise query and data volume even as interface use falls. This is the argument in the Ben Congdon memo.
 	- **Datadog's own response**: whether Datadog's agent products and integrations (Bits AI, its MCP server) keep it as the layer agents query, or whether customers like OpenAI connect their own agents directly to cheaper stores.
 	- **Read-across to other customers**: OpenAI is an early and extreme case, building with unlimited tokens. The same move from dashboards to skills at ordinary enterprises would take longer and depend on how good their coding agents are.
+- ## My X Post (added 2026-12-11)
+	- **Source**: my [quote post](https://x.com/hzhu_/status/2130086563073954129) (2026-12-07), tagged [[$DDOG]], quoting my [earlier post](https://x.com/hzhu_/status/2128244035651526964) that infra software will thrive because AI agents need its primitives.
+	- **View**: OpenAI's internal Codex illustrates that reasoning. AI agents need infra SaaS like Datadog and Databricks: Codex is connected to them, while purpose-built dashboards and tools are replaced by ones that coding agents generate on the spot. The earlier argument is in [[2026-07-27-vibe-coding-demand-destruction-vs-saas-operating-cost]].
