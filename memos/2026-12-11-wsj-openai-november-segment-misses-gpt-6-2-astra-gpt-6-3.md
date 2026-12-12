@@ -54,3 +54,7 @@ file-updated-at:: 2026-12-11
 	- **Advertising**: a near-20% miss and trouble keeping smaller advertisers fit the earlier evidence that advertiser returns on ChatGPT lag Google Search ([[2026-11-07-chatgpt-ads-advertiser-returns-vs-google-search]]).
 	- **What to watch**: whether GPT-6.3 Astra wins back GitHub, Jane Street and OpenRouter spending in December, and OpenAI's share on OpenRouter.
 	- **Caveats**: one month of internal figures seen by one newspaper. The targets themselves aren't disclosed. GPT-6.3 Astra's reception is unknown.
+- ## My X reply: bearish for Anthropic too; OpenAI should refocus on consumer
+	- **Source**: my [X reply](https://x.com/hzhu_/status/2131541687457783882) (2026-12-11) to [@jukan05](https://x.com/jukan05/status/2131533716837249419)'s summary of this WSJ article.
+	- **Read-across to [[$ANT]]**: this should be a bearish sign for Anthropic. Enterprise customers face no barriers to switching between models from different frontier labs, so a lukewarm model release is disruptive to the business.
+	- **OpenAI**: should refocus on its consumer business, which takes much longer to scale but has moats.
