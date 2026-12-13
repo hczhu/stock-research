@@ -1,6 +1,6 @@
 tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]], [[Datadog]], [[$NET]], [[Cloudflare]], [[$SNOW]], [[Snowflake]], [[$FIG]], [[Figma]], [[$ADBE]], [[Adobe]], [[Replit]], [[DataCat]]
 file-created-at:: 2026-07-27
-file-updated-at:: 2026-12-11
+file-updated-at:: 2026-12-12
 
 - ## Vibe-Coding Demand Destruction vs. the Operating Cost of SaaS
 	- **Source**: [Own X posts (@hzhu_), July 26–27, 2026](https://x.com/hzhu_/status/2081813745383374922), replying to [@levelsio](https://x.com/levelsio) on declining indie-hacker revenue and quoting [@thericebowlgirl](https://x.com/thericebowlgirl) on a vibe-coded Jira replacement. First-party analysis; the underlying third-party anecdotes are extracted separately.
@@ -45,6 +45,7 @@ file-updated-at:: 2026-12-11
 	- **Services for massive user bases are less exposed**, especially high-stakes ones: they require running a service reliably 24/7 and keeping user data safe and durable.
 		- Figma ([[$FIG]]) is the example: its rise came from supporting coordinated work among designers, which Adobe ([[$ADBE]]) products didn't handle well. CRM software may fall into this category as well.
 	- **Infra software may thrive**: AI agents and AI-coded software need the primitives infra companies provide: app hosting, web search, OLTP, OLAP, monitoring and communication. Cloudflare, Datadog and Snowflake are in this category. Even the disruptors, OpenAI and Anthropic, use them.
+	- **Follow-up reply (2026-12-12)** ([link](https://x.com/hzhu_/status/2131813508086137029)): quoting this post in reply to [@gdb](https://x.com/gdb/status/2131686169880809662) ("software is becoming disposable, and taste is becoming the moat"), I said that only applies to single-user, purely client-side software.
 	- **Follow-up (2026-12-07)**: my [quote post](https://x.com/hzhu_/status/2130086563073954129) cites OpenAI's internal Codex, connected to Datadog and Databricks, as an illustration. See [[2026-12-07-openai-internal-observability-codex-datadog-dashboards-to-skills]].
 
 - ## The economic gravity of third-party SaaS (added 2026-12-11)
