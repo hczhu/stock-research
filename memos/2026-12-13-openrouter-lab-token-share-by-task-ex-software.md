@@ -3,7 +3,7 @@ file-created-at:: 2026-12-13
 file-updated-at:: 2026-12-13
 
 - ## OpenRouter: what each lab's tokens are used for, with and without software
-	- **Source**: chart "What each lab's tokens are used for: Share of each lab's tokens by task." Source: OpenRouter, data through November 30, 2026. The investor supplied the image. The publisher and the start of the time window aren't shown. The task categories are OpenRouter's classification of requests.
+	- **Source**: OpenRouter, [State of AI 2026](https://openrouter.ai/state-of-ai/2026?v=2#ch-1), chart "What each lab's tokens are used for: Share of each lab's tokens by task," data through November 30, 2026. The investor supplied the image and link. The start of the time window isn't shown on the chart. The task categories are OpenRouter's classification of requests.
 	- **Headline**: software is the largest use for most labs, and the most coding-heavy are Chinese labs and Meta: Moonshot **72%**, Xiaomi and Meta **67%**, MiniMax **61%**, DeepSeek **60%**. The general-purpose labs with the *least* software share are **Google (17%)**, **Qwen (33%)** and **OpenAI (36%)**. **OpenAI's largest category is data (38%)**, not software.
 	- **Specialists**: TypeSafe (99%) and Perplexity (97%) are almost entirely data, and Voyage AI is 100% retrieval.
 	- Related:
