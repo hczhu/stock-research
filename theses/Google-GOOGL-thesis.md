@@ -1,6 +1,6 @@
 tags:: [[$GOOGL]], [[search]], [[advertising]], [[YouTube]], [[Google-Cloud]], [[TPU]], [[Gemini]], [[Waymo]], [[AI]], [[agents]], [[$GOOG]], [[Google]], [[$UBER]], [[Uber]], [[$TSLA]], [[Tesla]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-11-17
-file-updated-at:: 2026-12-02
+file-updated-at:: 2026-12-13
 
 - **Company**: Alphabet / Google ($GOOGL, $GOOG)
 - **Date**: 2026-11-17 (converted from the owner's Google Doc "Google \$GOOG - investment thesis", exported as PDF)
@@ -47,6 +47,22 @@ file-updated-at:: 2026-12-02
 			- To [@iguptapankaj](https://x.com/iguptapankaj/status/2117450107381751918), who said upper-funnel AI Mode queries reward ads that help users compare options: "Exactly. It's expanding Google ad TAM." ([reply](https://x.com/hzhu_/status/2117656170181841049))
 			- To [@SnowballlNotes](https://x.com/SnowballlNotes/status/2117542733598658628), who compared today's AI-search worries with Facebook's post-IPO scare that mobile screens couldn't fit as many ads: an apt analogy. Facebook went through another, similar monetization lag when Instagram Stories didn't have enough ads for a time, which Ben Thompson highlighted recently. ([reply](https://x.com/hzhu_/status/2117657136012702052))
 		- **Follow-up reply (2026-11-22)** ([link](https://x.com/hzhu_/status/2124591439850148257)), to [@siyul](https://x.com/siyul/status/2124552497088065950)'s "Today's Google might be Microsoft 20 years ago": Google is not Microsoft 20 years ago; Azure wasn't even announced then. Google has a booming new business line in AI cloud + AI hardware and a promising long shot in Waymo, while its "legacy" businesses still grow double digits. Search revenue will very likely reaccelerate over the next few quarters once ads roll out in AI Overviews and AI Mode.
+	- **Less traffic to websites is good for Google (the investor's take, 2026-12-11)**: an unpopular view. Google sending less traffic to websites is good for Google, users and advertisers. The only losers are low-value websites whose owners have been complaining.
+		- **The journey for a monetizable query, before and after AI Mode**:
+		  | Step | Before AI Mode | With AI Mode |
+		  |---|---|---|
+		  | **1. Low-value clicks** | The user often clicks through a few low-value sites that somehow rank at the top of the SERP. Many just want 30 seconds of attention to monetize through annoying, low-quality ads | Removed |
+		  | **2. Research** | The user finds a few high-value sites, including advertisers' sponsored ones, clicks through their pages and does some research | More efficient and comprehensive, with no clicking through multiple sites |
+		  | **3. Action** | The user signs up or buys. The site, or the advertiser if the result was sponsored, gets a conversion | A higher conversion rate for advertisers |
+		- **Everyone who matters wins**:
+			- **Users** save time.
+			- **High-value websites** get higher-value traffic and more conversions.
+			- **Advertisers** get a higher conversion rate.
+			- **Google** keeps users on the SERP longer, and higher ad conversion rates lift ad prices.
+		- **The side effect**: less traffic to low-value websites, and to some degree to high-value ones. But what high-value websites really want is conversions (sign-ups or purchases), not visits.
+		- **Precedent: OTAs and the Flight Box (2011)**: Google's top-of-SERP Flight Box caused a similar shift. Consumers were the clear winners, with faster price comparison and more competition among airlines and OTAs. Google still makes billions a year from the major OTAs, and leaders like Expedia ([[$EXPE]]) and Booking ([[$BKNG]]) have thrived since, delivering fat returns to shareholders.
+		- **Counter to the Pre-Mortem risk**: this is the investor's answer to the "search gets disrupted" risk below. Fewer clicks out don't mean less monetization, as long as conversions and ad prices rise.
+		- **Source and follow-ups** (market share vs. market size, and whether content sites keep allowing Google to crawl): [[2026-12-11-x-post-google-ai-mode-less-traffic-good-for-google]].
 	- **TPU system "resale" business (2026Q3)**: Google sells TPU systems to large customers and deploys them in the customers' own data centers. A TPU system is hardware, system software and compilers, plus optical networking and other components, assembled as one system. Per the owner's X post summarizing the CFO's explanation, Google fronts the cash to build these systems **as inventory for sale** rather than keeping them as its own cloud infrastructure:
 		- 1. **Signed agreement**: added to backlog, not revenue.
 		  2. **Build the systems**: inventory rises and cash goes out.
