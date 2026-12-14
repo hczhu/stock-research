@@ -24,7 +24,7 @@ file-updated-at:: 2026-12-13
 	  | **YouTube is a phenomenal asset with futuristic implications no one is thinking through yet**: massive private training data for video generation, and much better ad creatives from AI models, which improves ad monetization | High | |
 	  | **Google eats Microsoft's productivity software market**: Google Workspace now holds ≈50% of the productivity software market by domain count vs. Microsoft 365 at ≈45% | Not rated | |
 	  | **Foundation AI + applications**: Waymo, [robotics](https://www.youtube.com/watch?v=4MvGnmmP3c0&ab_channel=GoogleDeepMind) | Mid | |
-	  | **Successfully transition from a search engine to an AI answer engine** | Mid | |
+	  | **Successfully transition from a search engine to an AI answer engine** | Mid | The investor's view: AI Mode sends fewer but higher-converting clicks, which is good for Google, users and advertisers. See "Less traffic to websites is good for Google" under Key Value Drivers |
 	  
 	  ---
 - ## Napkin Math
@@ -100,6 +100,7 @@ file-updated-at:: 2026-12-13
 	- | Risk | Metrics |
 	  |---|---|
 	  | Search gets disrupted by AI chatbots and agents | Search revenue growth |
+	- **The investor's counter-view on falling referral traffic**: fewer clicks to websites is not, by itself, a sign of disruption. What matters is whether conversions and ad prices rise, as the Flight Box precedent with OTAs suggests. Metrics to watch: search revenue growth, AI Mode ad coverage and paid-click pricing, not referral traffic. See "Less traffic to websites is good for Google" under Key Value Drivers.
 	  
 	  ---
 - ## Friendly to Shareholders?
