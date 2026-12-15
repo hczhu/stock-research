@@ -1,6 +1,6 @@
 tags:: [[$RBLX]], [[Roblox]], [[advertising]], [[pre-roll-ads]], [[video-ads]], [[developer-relations]], [[UGC]], [[Roblox-Plus]], [[X-post]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-14
-file-updated-at:: 2026-12-14
+file-updated-at:: 2026-12-15
 
 - ## Roblox's pre-roll ad test: one day's notice set off a developer panic that a better announcement would have avoided
 	- **Source**: [X post](https://x.com/EvanZir/status/2132653030977814614) by Roblox developer Evanbear1 (@EvanZir), December 14, 2026, about 13K views at the time of capture. It is an update quoting Evanbear1's own post from about 11 hours earlier, plus replies. The investor supplied the text.
@@ -37,7 +37,27 @@ file-updated-at:: 2026-12-14
 	- **Low-end devices**: video ads could crash devices with little RAM, given Roblox's memory leaks. A static image would be fine.
 	- **Format**: put ads in a corner rather than full screen. Use the slot to promote other Roblox games instead.
 	- **Kids' patience**: "Kids will have patience to see ads?"
-	- **Revenue share**: one developer doesn't want the ads in their game even with a "70% share" of revenue. The thread doesn't explain the split; it may refer to developers' share of the ad revenue.
+	- **Revenue share**: one developer doesn't want the ads in their game even with a "70% share" of revenue. A later post says this is developers' share of pre-roll ad revenue (see the pro-ad take below).
+- ## The Pro-Ad Take: "Literally Roblox developers' wet dream" (added 2026-12-15)
+	- **Source**: X post by Belt (@demonbelthd), December 15, 2026, about 31K views, quoting Evanbear1's original post, plus the replies (user-provided text).
+	- **Belt's case for the ads**:
+		- **Developers get paid**: developers receive **70% of the revenue** from the pre-roll ads. Belt says that's because 30% is Roblox's standard cut, and expects it to stay.
+		- **Paid per click**: games are paid per visit, so **good thumbnails matter even more**.
+		- **Helps low-monetization games**: games with little in-game monetization can now earn from traffic, which funds their development.
+		- **No extra wait**: the game loads behind the ad, so a player is "either staring at a black screen for 5s or watching an ad for 5s."
+		- **Ad quality**: each ad gets a manual review by a human.
+		- **Churn won't happen**: "Nobody is going to quit Roblox just because they added ads." Opponents are "Anti AI, Free schlep, #BringOldRobloxBack."
+		- **His one concession**, after pushback: developers should at least be able to **opt out**, though he thinks opting out would be unwise because they'd lose revenue.
+	- **Replies**:
+		- | Side | Argument |
+		  | --- | --- |
+		  | **For** | "Nobody quit the PS5. Nobody quit GTA. Nobody will quit Roblox." Even if a player leaves quickly, they still watch the ad, so **visit counts matter again**, and hopefully human-made thumbnails win. Roblox is "doing what is best for their platforms in the years to come" |
+		  | **Against** | No developer opt-out could be a "MASSIVE mistake": players may lose interest before entering a game a developer spent months polishing. Loading goes from ~3 to over 5 seconds. Players "leave instantly" on seeing an ad, for example when joining a PvP match in Blox Fruits. Ads irrelevant to players ("lawn mowers"); show other Roblox games instead. Fear of TikTok-style monetization drawing more government scrutiny |
+		  | **Practical** | Cutscenes and loading screens break, and developers wanted more time. Developers of drop-in minigame games ask whether they can skip their own loading screens for players who saw an ad |
+	- **What this adds**:
+		- **The revenue share**: it settles the earlier thread's "70% share": developers get **70% of pre-roll ad revenue**, per Belt, though this isn't confirmed by Roblox in the thread.
+		- **Developers are split**: some see new income from traffic that rewards discovery (visits and thumbnails), while others see a risk to first impressions and engagement.
+
 - ## Read-Through for \$RBLX (my framing)
 	- **The product looks reasonable; the communication failed**: per Roblox's own account, the test is small, pre-checked, adds little or no wait for most games and gives about 60 days to adapt. None of that was in the announcement. One day's notice with "no opt-out" read as a forced rollout, and the explanation came only privately, to one vocal developer.
 	- **A recurring pattern**: this is the second time pre-roll has drawn pushback. The earlier 30–45-second test was pulled. Roblox now has to manage developer trust as well as the ad format.
