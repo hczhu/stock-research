@@ -1,6 +1,6 @@
 tags:: [[X-post]], [[$GOOG]], [[Google]], [[google-search]], [[search]], [[advertising]], [[OTA]], [[$BKNG]], [[Booking-Holdings]], [[$EXPE]], [[Expedia]], [[$RDDT]], [[Reddit]], [[OpenAI]], [[ChatGPT]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-11
-file-updated-at:: 2026-12-12
+file-updated-at:: 2026-12-14
 
 - ## My unpopular take: Google sending less traffic to websites is good for Google, users and advertisers
 	- **Source**: my [X post](https://x.com/hzhu_/status/2131519810630725667) (2026-12-11) quoting [@DDBlakeFischer](https://x.com/DDBlakeFischer/status/2130209986429288617). An earlier copy of the post ([link](https://x.com/hzhu_/status/2131518123778113835)) was shared in a [reply](https://x.com/hzhu_/status/2131519103030681632) to [@01Core_Ben](https://x.com/01Core_Ben/status/2131466750420046006), who argued Google is deliberately "killing search" and that this shows its founder DNA.
@@ -26,3 +26,6 @@ file-updated-at:: 2026-12-12
 		- **Purely informational sites** (personal blogs, Reddit) are where incentives become an issue for Google. Google can buy its way out, a huge advantage over its unprofitable competitors; its content licensing deal with Reddit ([[$RDDT]]) is an example.
 		- **Most creators will still want to be referenced by Google AI**: billions of users seeing the ideas, services or products they advocate for. As long as people use Google Search, that incentive will be there.
 		- **Few can demand payment**: very few creators or platforms have the unique content and scale to demand payment from Google the way Reddit does.
+- ## Follow-up: do AI answers still cite the low-value sites?
+	- **Follow-up reply (2026-12-14)** ([link](https://x.com/hzhu_/status/2132501849949573275)) to [@iguptapankaj](https://x.com/iguptapankaj/status/2132446699503407352), who said the test is where the value lands: if AI Mode cites the sites it replaces, the traffic left but the source stayed; if not, the low-value label has to be checked per query, not per site.
+		- Google AI Overviews and AI Mode both cite low-value websites, extracting and summarizing the parts of those sites most relevant to the query.
