@@ -1,6 +1,6 @@
 tags:: [[$TSM]], [[TSMC]], [[semiconductors]], [[foundry]], [[CoWoS]], [[advanced-packaging]], [[AI infrastructure]], [[$NVDA]], [[$AAPL]], [[Taiwan]]
 file-created-at:: 2026-07-12
-file-updated-at:: 2026-11-21
+file-updated-at:: 2026-12-17
 
 - **Company**: Taiwan Semiconductor Manufacturing Company (TSM / 2330.TW)
 - **Date**: 2026-07-12
@@ -193,6 +193,14 @@ file-updated-at:: 2026-11-21
 		  | Marvell | 2 | 1 | 18 | 70 | 10% |
 		  | AMD | 1 | 7 | 40 | 60 | 8% |
 		  | AWS+Alchip | 0 | 9 | 16 | 18 | 2% |
+	- ### What "CoWoS" means: Chip on Wafer on Substrate
+		- **Source**: slide from 矽說台灣 (Silicon Talk Taiwan), "CoWoS 這個名字，講的就是這三層" ("the name CoWoS describes these three layers"). The investor supplied the image.
+		- | Layer (top to bottom) | Chinese | What it is |
+		  | --- | --- | --- |
+		  | **Chip** | 晶片 | The chips themselves, sitting side by side on the layer below |
+		  | **on Wafer** | 晶圓 | A "floor" made from a silicon wafer (晶圓做的地板) that the chips sit on |
+		  | **on Substrate** | 載板 | The package substrate that carries the whole stack |
+		- **Reading the diagram (my framing)**: the slide draws a dark compute die next to a striped stack of memory (HBM) on the wafer floor. The wafer floor is what the industry calls the **silicon interposer**, which wires the compute die and HBM together far more densely than the substrate could. That is why CoWoS capacity, not just leading-edge wafers, gates AI accelerator supply.
 	- ### Packaging technology roadmap (vs CoWoS)
 		- | Technology | Type | Key concept | Perf vs CoWoS | Cost |
 		  |---|---|---|---|---|
