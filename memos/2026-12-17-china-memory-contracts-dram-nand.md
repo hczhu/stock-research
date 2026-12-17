@@ -1,4 +1,4 @@
-tags:: [[DRAM]], [[NAND]], [[HBM]], [[LTA]], [[semiconductor]], [[China]], [[export-controls]], [[CXMT]], [[YMTC]], [[$000660.KS]], [[$005930.KS]], [[$BABA]], [[ByteDance]], [[$TCEHY]], [[$NVDA]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:medium]]
+tags:: [[DRAM]], [[NAND]], [[HBM]], [[LTA]], [[semiconductor]], [[China]], [[export-controls]], [[CXMT]], [[YMTC]], [[$000660.KS]], [[$005930.KS]], [[$MU]], [[$BABA]], [[ByteDance]], [[$TCEHY]], [[$NVDA]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:medium]]
 file-created-at:: 2026-12-17
 file-updated-at:: 2026-12-17
 
@@ -17,8 +17,21 @@ file-updated-at:: 2026-12-17
 	  | --- | --- | --- |
 	  | SK Hynix | 14 major customers signed deals typically lasting five years, covering more than half of production capacity for 2027 and 2028. | Required deposits give buyers an incentive to take delivery. The report gives no deposit amounts or terms for renegotiation. |
 	  | Samsung | 10 major customers signed multiyear agreements. Talks continued with 10 more. | The second group was still negotiating. The report gives no share of capacity covered. |
-	- SK Hynix’s China-based units booked **23.7% of company sales in the first nine months of 2026**. That geographic figure includes business beyond the three buyers and cannot quantify their contract exposure.
 	- JPMorgan analysts had expected a test of contract durability in **2H 2027**. China’s requests brought that question forward, even as the outcome remained uncertain.
+- ## How much revenue comes from China?
+	- **Source**: Liu’s report for SK Hynix’s first nine months of 2026. The investor supplied the other regional revenue figures separately. Amounts are rounded.
+	- | Supplier and geography | Reporting period | Regional revenue | Company revenue | Regional share |
+	  | --- | --- | --- | --- | --- |
+	  | SK Hynix · China | FY 2025 | ₩19.14T | ₩97.15T | 19.7% |
+	  | SK Hynix · China | Q3 2026 | ₩23.7T | ₩105T | 22.6% |
+	  | SK Hynix · China-based units | Jan–Sep 2026 | — | — | 23.7% |
+	  | SK Hynix · China | 12 months ended Sep 2026 | ₩63.53T | ₩269.34T | 23.6% |
+	  | Micron · Mainland China | FY 2026 ended Sep 3 | \$8.34B | \$133.19B | 6.26% vs 7.06% in FY 2025 |
+	  | Micron · Hong Kong | FY 2026 | \$6.29B | \$133.19B | 4.72% |
+	  | Micron · Mainland China + Hong Kong | FY 2026 | \$14.63B | \$133.19B | 10.98% vs 10.10% in FY 2025 |
+	  | Samsung Electronics · China | FY 2025 | ₩47.31T | ₩333.61T | 14.18% vs 14.60% in FY 2024 |
+	- **Geography changes the Micron trend.** Mainland China’s share fell 0.80 percentage points year over year. Hong Kong’s share rose from an implied 3.04% to 4.72%, lifting the combined share by 0.88 points.
+	- **Scope matters.** SK Hynix’s trailing China share rose 3.9 percentage points from FY 2025. The two periods overlap. Samsung’s figure covers the entire company, including businesses outside Device Solutions. None of these regional shares measures the value of memory contracts under renegotiation.
 - ## Where the displaced supply could go
 	- **Near term.** TrendForce reported that memory suppliers were already redirecting unwanted chips to U.S. customers. Microsoft and Google could gain access to more supply as Korean producers become more dependent on American buyers. The report identifies no specific allocation to either company.
 	- **Longer term.** People close to the Chinese producers attributed continued expansion despite falling prices to Beijing’s self-sufficiency goal. Reuters reported that both companies were adding plants that could at least double each producer’s capacity.
