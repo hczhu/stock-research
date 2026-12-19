@@ -1,6 +1,6 @@
-tags:: [[$GOOGL]], [[Google-DeepMind]], [[Gemini]], [[AI]], [[foundation-models]], [[post-training]], [[reinforcement-learning]], [[evals]], [[coding-agents]], [[agent-harness]], [[developer-sentiment]], [[Lennys-Podcast]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:high]]
+tags:: [[$GOOGL]], [[$GOOG]], [[Google]], [[$META]], [[Meta]], [[Muse]], [[Google-DeepMind]], [[Gemini]], [[AI]], [[foundation-models]], [[post-training]], [[reinforcement-learning]], [[evals]], [[coding-agents]], [[agent-harness]], [[developer-sentiment]], [[Lennys-Podcast]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:high]]
 file-created-at:: 2026-12-16
-file-updated-at:: 2026-12-16
+file-updated-at:: 2026-12-18
 
 - ## Google DeepMind's Secret Sauce Behind Gemini 4 Neon: The Model as a Product
 	- **Source**: [Lenny's Podcast — Google is cooking: Inside DeepMind’s non-stop push to win the frontier](https://www.lennysnewsletter.com/p/google-is-cooking), December 15, 2026. Interview with **Melvin Johnson**, head of post-training for Gemini at Google DeepMind, who has worked on Gemini since 1.0; based on the supplied transcript.
@@ -49,3 +49,11 @@ file-updated-at:: 2026-12-16
 	- **Prior real-world evidence**: [DHH's experience with Neon](https://x.com/dhh/status/2125114230525309241) illustrates the distinction: he praised the coding results but found the surrounding agent harness rough ([[2026-11-23-dhh-gemini-4-neon-coding-agent-harness]]).
 	- [[2026-11-23-google-gemini-neon-vs-opus-rauch-personal-eval]] records Guillermo Rauch's personal comparison: Neon won narrowly on his overall scorecard, particularly fewer corrections, while Opus was faster and had better tool reliability. That comparison was an uncontrolled, single-user study.
 	- [[2026-11-27-semianalysis-gdpx-gemini-neon-behavior-not-intelligence-caching]] records SemiAnalysis's independent observation that Neon was well liked despite trailing leading OpenAI and Anthropic models on most hard GDPx domains. This is consistent with Johnson's distinction between model behavior and raw capability.
+
+- ## My X post: style and behavior as the differentiator, good for Meta
+	- **Source**: my [X post](https://x.com/hzhu_/status/2133984002147258860) (2026-12-18) quoting [@cognition](https://x.com/cognition/status/2133643714304323878), which moved many Devin tasks previously routed to Opus 5.5 onto Gemini 4 Neon.
+	- **Benchmarks miss human–model fit**: Neon trails Claude Opus 5.5 in GDPx's software-engineering domain, yet Cognition reports that "working with a model whose style fits the job and the user's preferences directly improves how reliably work gets finished."
+	- **Neon's edge**: prioritizing a curated set of software-engineering behaviors in post-training, with behavioral metrics weighted above pass/fail capability scores on DeepMind's internal leaderboard (see the section above).
+	- **Feedback loops are decisive**: what counts as "desirable" or "harmful" behavior depends on collective user preferences, so tight feedback loops and rapid post-training iteration matter as much as raw capability.
+	- **Models as products**: frontier intelligence already suffices for most personal and professional tasks; differentiation shifts to style and behavior, and people will gravitate toward models they enjoy working with, as with a great teammate.
+	- **[[$META]] read-through**: good news for Meta — fast, data-driven product iteration is its home turf, and Meta will keep refining the model behind [[Muse]] to make the agent delightful to use. Tickers in the post: [[$META]], [[$GOOG]].
