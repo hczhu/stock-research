@@ -1,6 +1,6 @@
-tags:: [[$PLTR]], [[Databricks]], [[$SNOW]], [[SaaS]], [[data-engineering]], [[AI]], [[ontology]], [[customer-experience]], [[Reddit]], [[ai-model:GPT-6 Astra]], [[ai-effort:high]]
+tags:: [[$PLTR]], [[Palantir]], [[Databricks]], [[Apache-Spark]], [[$SNOW]], [[SaaS]], [[data-engineering]], [[AI]], [[ontology]], [[customer-experience]], [[Reddit]], [[ai-model:GPT-6 Astra]], [[ai-effort:high]]
 file-created-at:: 2026-11-15
-file-updated-at:: 2026-11-15
+file-updated-at:: 2026-12-18
 
 - ## Palantir user experiences: integration value versus implementation burden
 
@@ -47,6 +47,8 @@ file-updated-at:: 2026-11-15
 	  | Databricks data accessed from Foundry | Virtual tables expose data registered in Unity Catalog; supported paths can read/write underlying object storage. | Existing data/catalog use is not proof that every Foundry action invokes paid Databricks compute. |
 	  | Foundry authors pipelines; Databricks executes them | Compute pushdown uses Databricks compute, while Foundry supplies pipeline management, lineage, and security features. | A documented way for Databricks to do the processing underneath Palantir; commercial impact depends on actual usage and contract terms. |
 	- **The strongest support for the infrastructure thesis is explicit compute pushdown**: Palantir supports Databricks external pipelines through Pipeline Builder and Python transforms, including serverless or classic compute configurations. This is an optional customer architecture—not proof that it was used by any particular Reddit commenter. [Databricks connector](https://www.palantir.com/docs/foundry/available-connectors/databricks), [Python compute pushdown](https://www.palantir.com/docs/foundry/transforms-python/tables-databricks), [External pipelines](https://www.palantir.com/docs/foundry/building-pipelines/create-external-pipeline-pb).
+	- **My reply on Spark (2026-12-18)** ([link](https://x.com/hzhu_/status/2133792336165683203)): "Palantir extensively deploys Spark for its customers."
+		- Replying to [@glebmm](https://x.com/glebmm/status/2133692668844675179), who argued Databricks has ~18x Palantir's customers, ships faster, is closing in on the same run-rate, and is valued at ~30x revenue vs Palantir's ~45x; he also says Palantir's revenue is concentrated and that his firm is now working on several migrations off Palantir.
 	- **Integration is not frictionless or exclusive**: The external Pipeline Builder documentation lists limitations including branching, incremental computation, LLM features, and some expressions; capabilities differ by execution path. It also supports Snowflake, while other compute-pushdown paths support BigQuery. Therefore Palantir's openness creates a Databricks opportunity, not a captive downstream customer base.
 
 - ## Where each company can capture value
