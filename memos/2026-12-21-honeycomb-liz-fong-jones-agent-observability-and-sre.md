@@ -3,8 +3,7 @@ file-created-at:: 2026-12-21
 file-updated-at:: 2026-12-21
 
 - ## Honeycomb’s case for measuring reliability by the failures teams prevent
-	- **Source**: Supplied transcript of Informa TechTarget’s *ITOps Query* interview with Liz Fong-Jones, Honeycomb technical fellow and longtime site reliability engineer (SRE), late 2026.
-	- The [Apple Podcasts link supplied with the transcript](https://podcasts.apple.com/us/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/id958230465?i=1000806126614) opens a separate *20VC* interview with Steve Jurvetson. The comments below come from the transcript.
+	- **Source**: Informa TechTarget’s [ITOps Query interview with Liz Fong-Jones](https://podcasts.apple.com/us/podcast/it-ops-query/id1738281588?i=1000808011355), Honeycomb technical fellow and longtime site reliability engineer (SRE), late 2026.
 	- **Thesis**: Fong-Jones sees two distinct jobs for observability vendors. Agents can extend scarce reliability expertise to more engineering teams. Those agents also create a monitoring problem of their own because a long sequence of successful calls can consume money without completing the task.
 - ## Why “100 outages resolved” can reward the wrong behavior
 	- The host asked whether infrastructure teams are adopting agents as quickly as coding teams. Fong-Jones pointed out that vendors such as BigPanda were automating alert response years before coding agents took off. The harder question is what changes after an incident.
