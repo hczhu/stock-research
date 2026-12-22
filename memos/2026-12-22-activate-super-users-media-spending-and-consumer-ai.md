@@ -1,4 +1,4 @@
-tags:: [[Activate-Consulting]], [[Technology-and-Media-Outlook]], [[consumer-attention]], [[consumer-spending]], [[consumer-AI]], [[AI-subscriptions]], [[agentic-commerce]], [[ecommerce]], [[video-games]], [[music]], [[streaming]], [[advertising]], [[live-events]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:medium]]
+tags:: [[Activate-Consulting]], [[Technology-and-Media-Outlook]], [[consumer-attention]], [[consumer-spending]], [[consumer-AI]], [[AI-subscriptions]], [[agentic-commerce]], [[ecommerce]], [[video-games]], [[music]], [[streaming]], [[advertising]], [[live-events]], [[$SPOT]], [[$LYV]], [[$META]], [[$DIS]], [[ai-model:GPT-6.2 Sol]], [[ai-effort:medium]]
 file-created-at:: 2026-12-22
 file-updated-at:: 2026-12-22
 
@@ -58,5 +58,15 @@ file-updated-at:: 2026-12-22
 	  | Comfortable sharing data for discounts or rewards | 66% | 39% |
 	  | Comfortable sharing data for personalized recommendations and ads | 58% | 28% |
 	- Among early adopters, new features were the main draw (92% vs. 85%). Larger gaps appeared for exclusivity (80% vs. 66%) and being seen as tech-savvy (74% vs. 59%).
-	- The gap extends offline. Over the prior year, 70% of super users visited a theme park vs. 33% of others, 69% attended concerts or festivals vs. 39%, 63% attended professional sports vs. 32%, 53% saw comedy vs. 22%, and 52% saw theater vs. 29%.
+- ## Why are heavy media users also more likely to attend live events?
+	- **The measures cover different things.** Activate counts simultaneous activities separately, so an hour of gaming with music can add two hours to the 17h 11m daily total. One concert in an entire year is enough to count toward attendance. The survey tells us who went, not how often or for how long.
+	- | Attended at least once in the past 12 months | Super users | Other adults |
+	  | --- | --- | --- |
+	  | Theme or amusement park | 70% | 33% |
+	  | Concert or music festival | 69% | 39% |
+	  | Professional sporting event | 63% | 32% |
+	  | Comedy show | 53% | 22% |
+	  | Theater performance | 52% | 29% |
+	- **One possible explanation** is that super users are broader “super consumers.” Higher disposable income or a stronger appetite for new experiences could support both habits. The slides do not test either explanation.
+	- **Investment hypothesis** — Digital platforms and live venues may benefit from the same fans. Someone who discovers a band on Spotify might buy a concert ticket through Live Nation. A video on Instagram could inspire a trip to a Disney park. The survey cannot establish whether digital engagement drives live attendance or displaces some outings.
 	- Related — [[2026-12-10-activate-technology-media-outlook-2027-summary]] and [[2026-12-21-nber-consumer-ai-adoption-retention-and-pricing-power]].
