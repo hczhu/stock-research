@@ -27,8 +27,6 @@ file-updated-at:: 2026-12-19
 	- **AEO**: answer engine optimization, getting a brand into AI answers from ChatGPT, Perplexity, Google's AI Mode and similar tools. "Fragmented" means the demand is spread across many answer engines and prompts instead of one search term.
 	- **"60% of the performance"**: Khan doesn't define it. It most likely means 60% of spend or campaigns still earn back their cost (*my inference*).
 	- **"Cash cow to a dog"**: from the BCG growth-share matrix. A cash cow is a high-share business in a slow-growing market; a dog is a low-share business in a low-growth market.
-- ## Reply: The Bull Pushback
-	- **Aditya Perswal (@adiperswal)**: "What about release of **Neon**, owning entire stack unlike the labs so **better margins** there, and the rest of their ventures (robotics, bio, etc.)." Another reply, by @TeaWithRod, is cut off in the screenshots.
 - ## The Numbers (my math)
 	- **Searches per unit of demand**: searches down 30% while the category grew about 7–9% means each unit of category demand produced roughly **35% fewer** Google searches for the term (0.70 ÷ 1.07–1.09 ≈ 0.64–0.65).
 	- **How ">70%" could add up**: Khan doesn't show the calculation. One way to get there: two more years of 30% declines leaves 0.7 × 0.7 ≈ **49%** of today's volume. If only the 60% of spend that is still profitable survives, Google spend falls to about 0.49 × 0.6 ≈ **29%** of today's, a **71% cut**. This is my reconstruction, not Khan's.
@@ -42,6 +40,5 @@ file-updated-at:: 2026-12-19
 		- **Long-tail fragmentation**: buyers may search for specific models or features instead of the generic term.
 		- **Other channels**: TikTok, YouTube reviews and retailer apps besides Amazon.
 		- **One brand's view**: Raycon's own position in the category may have changed.
-	- **The bull reply**: Perswal's points (Gemini 4 Neon, owning the full stack from TPUs to models, Other Bets) speak to Google's AI position, not to Search ads. They argue that Google can win the AI answers that replace search. They don't address whether those answers monetize like search ads.
 	- **What to watch**: paid-click and cost-per-click trends in Alphabet's 10-Q; how AI Mode ads monetize relative to classic Search; commentary from other DTC and retail advertisers; Amazon ads growth; and any data on shopping queries in ChatGPT and other answer engines.
 	- **Caveats**: one advertiser, one category and one search term. Khan's own explanation is a guess ("no data to back up that statement"). The source of the search-volume figure (Google Keyword Planner or a third-party tool) isn't given. The post had little engagement.
