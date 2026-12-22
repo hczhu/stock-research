@@ -1,9 +1,9 @@
 tags:: [[Citadel-Securities]], [[Citrini-Research]], [[AI]], [[macro]], [[labor-market]], [[productivity]], [[AI-disruption]], [[software-jobs]], [[compute]], [[SaaS]], [[private-credit]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-15
-file-updated-at:: 2026-12-16
+file-updated-at:: 2026-12-21
 
 - ## Why Citadel doubts AI job losses would trigger an aggregate demand collapse
-	- **Source**: Frank Flight, Citadel Securities Global Macro Strategy, "[The 2026 Global Intelligence Crisis](https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/)," February 24, 2026.
+	- **Source**: Frank Flight, Citadel Securities Global Macro Strategy, "[The 2026 Global Intelligence Crisis](https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/2026-global-intelligence-crisis/)," February 24, 2026.
 	- **The scenario Flight challenges**: AI replaces white-collar workers, households cut spending, and weaker sales force another round of layoffs. The cycle feeds on itself, threatening economic and social stability.
 	- **Flight’s central objection**: Lost wages can depress household spending. A lasting collapse in economy-wide demand also requires that lower prices, new investment and government support all fail to offset the loss.
 - ## Why displacement could be slower and narrower than the scenario assumes
