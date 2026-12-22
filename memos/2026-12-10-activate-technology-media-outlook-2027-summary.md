@@ -50,7 +50,7 @@ file-updated-at:: 2026-12-22
 	  | US exhibitions market | — | **More than \$17B** |
 - ## Attention: AI Gets Most of the New Time
 	- The average US adult spends **more than 13 hours a day** on technology and media, counting multitasking. Video is largest, then audio and gaming.
-	- Activate expects only **19 more minutes a day by 2030**. Generative AI, excluding search, goes from **21 to 37 minutes**. That is 16 of the 19 minutes, or about 84% (*my math*).
+	- Activate expects non-search generative AI to account for **16 of the 19 additional daily minutes** from 2026 to 2030. Full category breakdown: [[2026-12-22-activate-us-consumer-attention-clock-generative-ai-2019-2030]].
 	- **Multitasking is falling for the first time** across most major activities. Activate reads this as people valuing immersive experiences more, which helps streaming, social video, games and live events.
 - ## Super Users: 29% of Adults, Most of the Spending
 	- Super Users spend **more than 17 hours a day** on technology and media, against 10 for everyone else. They are **3.1x** as likely to pay for generative AI and 2.7x as likely to adopt technology early.
