@@ -3,7 +3,7 @@ file-created-at:: 2026-12-22
 file-updated-at:: 2026-12-22
 
 - ## Activate's 2027 Outlook: AI takes most of the new consumer time, and advertising takes most of the new consumer internet and media revenue
-	- **Source**: Activate Consulting, [Technology & Media Outlook 2027](https://www.activate.com/insights/outlook-2027), “Our View of the Year Ahead” (pp. 6–10), “Growth Dollars” (slide 12) and “Advertising Spend by Channel, U.S., 2026E vs. 2030E.” Forecasts and survey findings are Activate's. See [[activate-insights]] for the firm's research page.
+	- **Source**: Activate Consulting, [Activate Technology and Media Outlook 2027 Unified Deck](https://www.activate.com/insights/outlook-2027), “Our View of the Year Ahead” (pp. 6–10), “Growth Dollars” (slide 12) and “Advertising Spend by Channel, U.S., 2026E vs. 2030E.” Forecasts and survey findings are Activate's. See [[activate-insights]] for the firm's research page.
 	- **Thesis (Activate's)**: consumers' technology and media time is close to its ceiling, so growth comes from new behaviors (generative AI, agentic shopping, prediction markets) and from the heaviest users. Streaming and video are maturing.
 - ## Advertising accounts for 54% of projected global consumer internet and media revenue growth
 	- Activate expects advertising to add the most revenue and generative AI to grow fastest. Together they account for **\$417B, or 73%**, of the projected increase in annual revenue from 2026 to 2030.
