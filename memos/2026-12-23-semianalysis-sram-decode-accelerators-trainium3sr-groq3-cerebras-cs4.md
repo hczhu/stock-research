@@ -1,4 +1,4 @@
-tags:: [[SemiAnalysis]], [[$AMZN]], [[AWS]], [[Trainium]], [[Trainium3SR]], [[Trainium3]], [[Trainium4]], [[HBM]], [[HBM4]], [[$NVDA]], [[Groq]], [[Cerebras]], [[$CBRS]], [[SRAM]], [[DRAM]], [[decode]], [[inference]], [[ASIC]], [[semiconductor]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[SemiAnalysis]], [[$AMZN]], [[AWS]], [[Trainium]], [[Trainium3SR]], [[Trainium3]], [[Trainium4]], [[HBM]], [[HBM4]], [[KV-cache]], [[vLLM]], [[SGLang]], [[$NVDA]], [[Groq]], [[Cerebras]], [[$CBRS]], [[SRAM]], [[DRAM]], [[decode]], [[inference]], [[ASIC]], [[semiconductor]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-23
 file-updated-at:: 2026-12-23
 
@@ -65,6 +65,20 @@ file-updated-at:: 2026-12-23
 		  | Trainium3 | ~57 GB HBM3E | (HBM is the capacity tier) |
 		  | Trainium4 | ~11.5 GB HBM4 | (HBM is the capacity tier) |
 		  | Trainium3SR | ~4 GB SRAM | ~246–492 GB DDR5 |
+
+- ## KV-cache offload from HBM to CPU DRAM is already standard in inference serving stacks
+	- **Two different flows**:
+		- **Prefill → decode handoff**: a request's KV normally goes **straight from HBM to HBM** over RDMA or NVLink, not through a DRAM pool. Examples: [DistServe](https://arxiv.org/abs/2401.09670) (OSDI '24), [Splitwise](https://arxiv.org/abs/2311.18677) (ISCA '24), and NIXL in vLLM's split prefill/decode setup.
+		- **Offload for reuse** (multi-turn chats, agents, shared prompt prefixes): KV is copied from HBM to **CPU DRAM**, then SSD. This is supported in every major open-source serving stack.
+	- | System | DRAM role | Reported result |
+	  | --- | --- | --- |
+	  | **Mooncake** (Moonshot AI / Kimi), [FAST '25 best paper](https://www.usenix.org/conference/fast25/presentation/qin) | Pools the GPU cluster's idle CPU, **DRAM**, SSD and network into a shared KV store | Kimi serves **115% / 107% more requests** on A800 / H800 clusters in production |
+	  | **vLLM OffloadingConnector** (native since v0.11), [vLLM blog](https://vllm.ai/blog/kv-offloading-connector) | Background GPU → **CPU DRAM** offload | Time to first token **2–22× lower** on CPU hits; throughput **up to 9×** |
+	  | **SGLang HiCache**, [LMSYS blog](https://lmsys.org/blog/2025-09-10-sglang-hicache) | KV tracked across GPU and **host memory**, with Mooncake, 3FS or file storage behind it | (none quoted) |
+	  | **NVIDIA Dynamo KV Block Manager**, [docs](https://docs.nvidia.com/dynamo/latest/architecture/kv_cache_manager.html) | Tiers: GPU HBM → **CPU memory within and across nodes** → SSD → remote storage | (none quoted) |
+	  | **CachedAttention**, [USENIX ATC '24](https://www.usenix.org/conference/atc24/presentation/gao-bin-cost) | Inactive conversations' KV kept in host memory and disk | Up to **70% lower inference cost** |
+	- **Adoption**: usually opt-in rather than on by default. Kimi's production use is the documented large-scale deployment. How widely other providers run it isn't public.
+	- **Relevance**: a second source of server-DRAM demand in inference. It applies to ordinary HBM GPU clusters, so it doesn't depend on SRAM decode racks gaining volume.
 
 - ## The investor's take: in decode-specialized racks, server DRAM replaces HBM as the capacity tier
 	- **View**: in Amazon's decode-specialized **Trainium3SR**, DDR5 replaces HBM as the capacity tier, at ~250–500 GB per FP4 PFLOP vs. ~57 → 11.5 GB of HBM per PFLOP on Trainium3 → Trainium4. **If SRAM decode racks gain volume, server DRAM gains bit share in inference.**
