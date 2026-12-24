@@ -1,4 +1,4 @@
-tags:: [[SemiAnalysis]], [[$AMZN]], [[AWS]], [[Trainium]], [[Trainium3SR]], [[$NVDA]], [[Groq]], [[Cerebras]], [[$CBRS]], [[SRAM]], [[DRAM]], [[decode]], [[inference]], [[ASIC]], [[semiconductor]], [[ai-model:Opus5.5]], [[ai-effort:high]]
+tags:: [[SemiAnalysis]], [[$AMZN]], [[AWS]], [[Trainium]], [[Trainium3SR]], [[Trainium3]], [[Trainium4]], [[HBM]], [[HBM4]], [[$NVDA]], [[Groq]], [[Cerebras]], [[$CBRS]], [[SRAM]], [[DRAM]], [[decode]], [[inference]], [[ASIC]], [[semiconductor]], [[ai-model:Opus5.5]], [[ai-effort:high]]
 file-created-at:: 2026-12-23
 file-updated-at:: 2026-12-23
 
@@ -42,3 +42,26 @@ file-updated-at:: 2026-12-23
 		- Trainium3 (HBM) inference economics: [[2026-12-04-semianalysis-trainium3-inference-perf-tco-vs-vera-rubin-gb300]].
 		- Trainium3SR at re:Invent: [[2026-12-21-the-circuit-aws-reinvent-enterprise-inference-neoclouds]].
 		- SRAM–HBM capacity gap: [[2026-12-17-asianometry-sram-hbm-gap-memory-hierarchy]].
+
+- ## Trainium4 vs. Trainium3: compute grows 10×, HBM capacity only 2×
+	- **Source**: SemiAnalysis table "Amazon Trainium4 vs Trainium3 Chip Specs", citing Amazon and SemiAnalysis (user-provided screenshot). Likely from the same re:Invent wrap article, whose subtitle covers Trainium4; not confirmed.
+	- | Spec (per chip) | Trainium3 | Trainium4 | Trainium4 vs. Trainium3 |
+	  | --- | --- | --- | --- |
+	  | Dense FP4 compute | 2.52 PFLOPS | ~25 PFLOPS | 10× |
+	  | FP4 FLOPs per byte of HBM bandwidth | ~514 | ~1,120 | 2.2× |
+	  | HBM generation | HBM3E | HBM4 | — |
+	  | HBM stacks | 4 × 12-hi | 8 × 12-hi | 2× |
+	  | HBM capacity | 144 GB | 288 GB | 2× |
+	  | HBM pin speed | ~9.6 Gbps | 11 Gbps | 1.15× |
+	  | Interface per stack | 1,024-bit | 2,048-bit | 2× |
+	  | Bandwidth per stack | ~1.2 TB/s | ~2.8 TB/s | 2.3× |
+	  | HBM bandwidth | 4.9 TB/s | ~22.5 TB/s | 4.6× |
+	  | *Derived:* **HBM GB per PFLOP FP4** | **~57** | **~11.5** | **0.2× (5× less)** |
+	- **Derived row**: HBM capacity ÷ dense FP4 compute (144 ÷ 2.52; 288 ÷ 25).
+	- **The source's figures are internally consistent**: per-stack bandwidth = interface width × pin speed (2,048 × 11 Gbps ≈ 2.8 TB/s), and FLOPs per byte = compute ÷ HBM bandwidth (25 PFLOPS ÷ 22.5 TB/s ≈ 1,110).
+	- **Memory per PFLOP FP4 across Amazon's three chips**, using the first table for Trainium3SR (8 chips per sled, so 2–4 TB of DDR5 ≈ 250–500 GB per chip):
+		- | Chip | Fast memory per PFLOP FP4 | Capacity tier per PFLOP FP4 |
+		  | --- | --- | --- |
+		  | Trainium3 | ~57 GB HBM3E | (HBM is the capacity tier) |
+		  | Trainium4 | ~11.5 GB HBM4 | (HBM is the capacity tier) |
+		  | Trainium3SR | ~4 GB SRAM | ~246–492 GB DDR5 |
