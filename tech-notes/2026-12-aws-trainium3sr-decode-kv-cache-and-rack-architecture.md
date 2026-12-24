@@ -32,6 +32,21 @@ file-updated-at:: 2026-12-23
 	  | Global attention | Trainium3SR | Trainium3; HBM holds the long-context KVs |
 	- **Why the split works for Amazon Ergo**: Its attention pattern is three windowed layers for every global layer. In UltraEfficient mode, only about one attention layer in four needs the HBM system. That ratio depends on model architecture.
 	- **Performance context**: Amazon demonstrated 2,200 output tokens/s per user on Ergo 1.0 (1.1T total parameters, 55B active), roughly 5× Trainium3 alone. The demonstration did not specify context length or turn count, so it does not establish sustained speed in a multi-turn agent loop.
+- ## Calculating KV traffic: prefill HBM → EFA → sled DDR5 → chip SRAM
+	- **Count each layer's retained tokens.** For equal-size keys and values, `KV bytes per layer = 2 × retained tokens × KV heads × head dimension × bytes per element`. The 2 counts K and V. Use KV heads, not query heads, and the cache precision, not the weight precision. Sum only the layers assigned to the destination. See [Hugging Face's KV sizing formula](https://huggingface.co/blog/kv-cache-quantization) and the transfer path on PDF pp. 12-15.
+	- **Illustrative cold request, not an Ergo specification.** Assume 8,192 prompt tokens, 8 KV heads of dimension 128, BF16 (2 bytes), and no replication, padding or compression. Each retained token costs `2 × 8 × 128 × 2 = 4,096 bytes` per layer.
+		- **16 global layers** retain every token: `16 × 8,192 × 4,096 = 512 MiB`.
+		- **48 sliding-window layers** retain only the latest 1,024 tokens: `48 × min(8,192, 1,024) × 4,096 = 192 MiB`.
+		- **UltraSpeed** sends both groups to Trainium3SR: **704 MiB**. **UltraEfficient** sends only **192 MiB** there if the global KVs stay on Trainium3. This excludes activation traffic between the two systems.
+	- **Follow the 704 MiB in UltraSpeed.** Assume each of 16 sleds owns one global and three windowed layers, with an even split across its four slices and eight chips.
+	- | Transfer or memory operation | Per request | How to count it |
+	  | --- | ---: | --- |
+	  | Prefill HBM read → EFA send | 704 MiB | One payload split across destinations, not 16 full copies |
+	  | Nitro EFA receive → DDR5 write | 44 MiB per sled | 32 MiB global + 12 MiB windowed, or 11 MiB per slice. This is the receiving side of the same network transfer. |
+	  | DDR5 read → SRAM fill | 5.5 MiB per chip | 44 MiB per sled again, now over local links. DDR5 handles 88 MiB per sled for the initial write and read combined. |
+	  | SRAM → DDR5 on pause, then DDR5 → SRAM on resume | 712 MiB each way across all sleds if copied in full | After 128 more cached tokens, global KVs grow by 8 MiB and the full windows roll forward. A local restore adds no EFA traffic for that prefix. |
+	- **Bandwidth**: Multiply payload by new requests per second. At 100 such prompts/s, aggregate EFA payload is **73.8 GB/s**, or **4.61 GB/s per sled**. Do not multiply the prompt handoff by output token count.
+	- **Transfer time**: Divide bytes by effective bytes/s on each path. At the sled's 1.6 Tb/s line rate (200 GB/s), 44 MiB takes at least **0.23 ms**. If all shards share one equally fast sender, sending 704 MiB takes at least **3.69 ms** even with 16 parallel receivers. For the local fill, divide 44 MiB by measured DDR5-to-SRAM bandwidth, not EFA or on-chip SRAM bandwidth. These estimates exclude protocol overhead and queuing.
 - ## How the decoder keeps multiple users moving
 	- **Across stages: pipeline parallelism.** Amazon's example (PDF p. 17) uses ten stages: embeddings, eight stages of two transformer layers each, then the language-model head. A token crosses from rack 0 to rack 1 and returns to rack 0 for the head. Different stages work on different microbatches at the same time.
 	- **Within a stage: tensor parallelism.** Four chips share the work in the example, with two stages per sled. AWS chooses the smallest group that can hold the stage's weights and KVs for all in-flight users while meeting the latency target. Smaller microbatches shorten each stage's execution time.
