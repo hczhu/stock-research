@@ -1,6 +1,6 @@
 tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]], [[Datadog]], [[$NET]], [[Cloudflare]], [[$SNOW]], [[Snowflake]], [[$FIG]], [[Figma]], [[$ADBE]], [[Adobe]], [[Replit]], [[DataCat]]
 file-created-at:: 2026-07-27
-file-updated-at:: 2026-12-12
+file-updated-at:: 2026-12-23
 
 - ## Vibe-Coding Demand Destruction vs. the Operating Cost of SaaS
 	- **Source**: [Own X posts (@hzhu_), July 26–27, 2026](https://x.com/hzhu_/status/2081813745383374922), replying to [@levelsio](https://x.com/levelsio) on declining indie-hacker revenue and quoting [@thericebowlgirl](https://x.com/thericebowlgirl) on a vibe-coded Jira replacement. First-party analysis; the underlying third-party anecdotes are extracted separately.
@@ -32,6 +32,7 @@ file-updated-at:: 2026-12-12
 		- **Below the line — genuinely destroyed demand**: single-user, disposable, no operational surface. A tool that runs on one laptop has no on-call, no permission model, no migration, no conflicting stakeholders. This is where the personally vibe-coded tools sit, and where indie-hacker revenue is most exposed.
 		- **Above the line — demand that returns to vendors**: multi-user, persistent, must evolve. The moment software acquires users who are not its author, it acquires support load, conflicting requirements, and reliability obligations — the costs AI does not remove.
 	- The mechanism is symmetric in time: AI raises the rate at which organizations *start* internal replacements while simultaneously shortening the time it takes them to discover the operating cost. Expect more build attempts **and** faster reversion, not a monotonic shift away from commercial SaaS.
+	- **Personal software serves only its builder (added 2026-12-23)**: my [X reply](https://x.com/hzhu_/status/2135858335626981750) (2026-12-23) to [@levelsio](https://x.com/levelsio/status/2135676731142926577), who observed that everyone now vibe-codes their own games but nobody really plays each other's. "That's exactly how personal software, games or tools, works. It serves only the person who builds it."
 	- What would falsify the bounded view: agents that absorb the *operating* burden — triaging support questions, diagnosing regressions, arbitrating feature conflicts — rather than only the authoring burden. That capability, not better code generation, is what would push the line upward into vendor territory.
 
 - ## SaaS reflexivity (added 2026-12-02)
@@ -61,3 +62,13 @@ file-updated-at:: 2026-12-12
 	- **Source**: my [X reply](https://x.com/hzhu_/status/2130908060185178344) (2026-12-10), tagged [[$DDOG]], to [@Replit](https://x.com/Replit/status/2122759176288190724). Replit said "the leading observability platform wants \$83,700/yr" and that agent swarms in Replit Missions rebuilt its features 1:1 as DataCat, which is free.
 	- **My view**: DataCat is a cosmetic copy of Datadog. It stores data in a single Postgres or ClickHouse instance in a Docker container, so it isn't durable and doesn't scale. It's only good for monitoring low-stakes software systems.
 	- **The market it serves**: vibe-coded infra SaaS tools do fill a gap there, but I don't see a way to monetize that market. The real money in infra SaaS is in enterprise. That's why all SaaS companies eventually move upmarket.
+
+- ## Mature vs. evolving SaaS (added 2026-12-23)
+	- **Source**: my [X reply](https://x.com/hzhu_/status/2135845345280274513) (2026-12-23) to [@dharmesh](https://x.com/dharmesh/status/2135808253212692874) (HubSpot co-founder, self-described as biased), who argued that buying SaaS beats a vibe-coded build because customers share (1) collective product ideas from other customers, (2) the vendor's security spend amortized across all customers ("security is going to be a really, really big deal in 2027"), and (3) R&D cost subsidized by many customers.
+	- **Two cases to distinguish**:
+		- **Mature SaaS**: AI coding agents are really good at this. It is brownfield development: an established product with time-tested features and an overall design for AI to follow. Maintenance costs are also low since the product doesn't change rapidly.
+		- **Evolving SaaS**: collective ideas are critical for a still-evolving product. An internal version built by a small company may very well remain a relatively suboptimal solution for a long time.
+
+- ## "We cut Datadog" turned out to be cost optimization (added 2026-12-23)
+	- **Source**: [@betashop](https://x.com/betashop/status/2134161850786783623) (2026-12-19) listed cancelled tools (Figma, Notion, Semrush, Lovable, Datadog, half the team) and said the only growing line item is Claude. I [asked](https://x.com/hzhu_/status/2134332795141107733) what replaced Datadog; my [later reply](https://x.com/hzhu_/status/2135846649092243650) (2026-12-23) to [@TwannsWorld](https://x.com/TwannsWorld/status/2134465888006860891) linked betashop's [answer](https://x.com/betashop/status/2134546260455518403).
+	- betashop's answer: "Still using datadog just more efficiently and cost effectively with ai." The headline "cut" of [[$DDOG]] was spend reduction on a retained platform, not churn.
