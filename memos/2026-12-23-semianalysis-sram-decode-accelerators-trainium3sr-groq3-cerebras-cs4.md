@@ -65,3 +65,8 @@ file-updated-at:: 2026-12-23
 		  | Trainium3 | ~57 GB HBM3E | (HBM is the capacity tier) |
 		  | Trainium4 | ~11.5 GB HBM4 | (HBM is the capacity tier) |
 		  | Trainium3SR | ~4 GB SRAM | ~246–492 GB DDR5 |
+
+- ## The investor's take: server DRAM is taking share from HBM in the inference stack
+	- **View**: the two tables show **server DRAM (DDR5) taking market share from HBM in inference**. The decode rack carries far more DRAM per PFLOP than the prefill stack.
+		- **Decode stack (Trainium3SR)**: ~246–492 GB of DDR5 per PFLOP FP4, with no HBM.
+		- **Prefill stack (HBM-based Trainium3 / Trainium4)**: ~57 GB of HBM per PFLOP FP4 on Trainium3, falling to ~11.5 GB on Trainium4.
