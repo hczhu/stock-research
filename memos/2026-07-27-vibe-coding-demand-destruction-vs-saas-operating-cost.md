@@ -1,6 +1,6 @@
 tags:: [[$TEAM]], [[$DDOG]], [[$GOOGL]], [[SaaS]], [[vibe-coding]], [[coding-agents]], [[observability]], [[developer-tools]], [[enterprise-software]], [[indie-hackers]], [[X-post]], [[$CRM]], [[Salesforce]], [[Datadog]], [[$NET]], [[Cloudflare]], [[$SNOW]], [[Snowflake]], [[$FIG]], [[Figma]], [[$ADBE]], [[Adobe]], [[Replit]], [[DataCat]]
 file-created-at:: 2026-07-27
-file-updated-at:: 2026-12-23
+file-updated-at:: 2026-12-27
 
 - ## Vibe-Coding Demand Destruction vs. the Operating Cost of SaaS
 	- **Source**: [Own X posts (@hzhu_), July 26–27, 2026](https://x.com/hzhu_/status/2081813745383374922), replying to [@levelsio](https://x.com/levelsio) on declining indie-hacker revenue and quoting [@thericebowlgirl](https://x.com/thericebowlgirl) on a vibe-coded Jira replacement. First-party analysis; the underlying third-party anecdotes are extracted separately.
@@ -33,6 +33,8 @@ file-updated-at:: 2026-12-23
 		- **Above the line — demand that returns to vendors**: multi-user, persistent, must evolve. The moment software acquires users who are not its author, it acquires support load, conflicting requirements, and reliability obligations — the costs AI does not remove.
 	- The mechanism is symmetric in time: AI raises the rate at which organizations *start* internal replacements while simultaneously shortening the time it takes them to discover the operating cost. Expect more build attempts **and** faster reversion, not a monotonic shift away from commercial SaaS.
 	- **Personal software serves only its builder (added 2026-12-23)**: my [X reply](https://x.com/hzhu_/status/2135858335626981750) (2026-12-23) to [@levelsio](https://x.com/levelsio/status/2135676731142926577), who observed that everyone now vibe-codes their own games but nobody really plays each other's. "That's exactly how personal software, games or tools, works. It serves only the person who builds it."
+	- **Niche personal tools will persist (added 2026-12-27)**: my [X reply](https://x.com/hzhu_/status/2137220698540232721) (2026-12-27) to [@kunchenguid](https://x.com/kunchenguid/status/2137081376025477282), who argued "everybody is building their own thing" will phase out in 1–3 years: the novelty wears off, tokens are subsidized (a \$200 Claude subscription buys more than \$10,000 of tokens at API pricing), and building remains a niche outside tech.
+		- My view: generally agree, but vibe-coding personal software tools for niche problems will become the norm. This has been an underserved market: before AI coding agents, a non-technical user either couldn't find a packaged solution for a specific pain point or had to pay for one from some random indie builder.
 	- What would falsify the bounded view: agents that absorb the *operating* burden — triaging support questions, diagnosing regressions, arbitrating feature conflicts — rather than only the authoring burden. That capability, not better code generation, is what would push the line upward into vendor territory.
 
 - ## SaaS reflexivity (added 2026-12-02)
