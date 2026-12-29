@@ -2,7 +2,7 @@ tags:: [[AI]], [[LLM]], [[tokenomics]], [[token-pricing]], [[tokenizer]], [[infe
 file-created-at:: 2026-12-29
 file-updated-at:: 2026-12-29
 
-- **Source**: Tibo (@thsottiaux), an OpenAI employee, [X post](https://x.com/thsottiaux/status/2137718503365054966), December 28, 2026 (about 148K views). This is a vendor's view: OpenAI sells by the token and benefits if buyers compare cost per task. Token counts were checked with OpenAI's open-source `tiktoken` library (memo calculation).
+- **Source**: Tibo (@thsottiaux), an OpenAI employee, [X post](https://x.com/thsottiaux/status/2137718503365054966), December 28, 2026 (about 148K views). This is a vendor's view, since OpenAI sells model access. Token counts were checked with OpenAI's open-source `tiktoken` library (memo calculation).
 	- Related: [[2026-07-13-benedict-evans-token-pricing-commodity-infrastructure]], [[2026-08-26-ainews-nvidia-q2-hf-confirmed-glm53-flash-economics]], [[2026-10-28-anthropic-s1-hacker-news-demand-product-moat-field-notes]], [[2026-11-30-expert-call-enterprise-token-optimization-claude-displacement-open-weight]], [[2026-12-21-the-circuit-aws-reinvent-enterprise-inference-neoclouds]].
 - ## The argument: price per million tokens is the wrong unit
 	- **There is no universal token.** Each model family splits text with its own tokenizer, so the same text costs a different number of tokens on different models. Comparing prices per million tokens across models compares different units.
